@@ -1,0 +1,1014 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>神话人物图谱 · v7</title>
+<script src="https://cdn.bootcdn.net/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, "Microsoft YaHei", sans-serif;
+         background: #0d1117; color: #e6edf3; overflow: hidden; }
+  #app { display: flex; height: 100vh; }
+
+  #sidebar { width: 340px; padding: 14px; background: #161b22;
+             overflow-y: auto; border-right: 1px solid #30363d; }
+  #sidebar h1 { font-size: 16px; margin-bottom: 10px; }
+  #sidebar h2 { font-size: 12px; color: #8b949e; margin: 12px 0 6px;
+                text-transform: uppercase; letter-spacing: 1px; }
+  #sidebar input[type="text"] { width: 100%; padding: 8px; background: #0d1117;
+                   border: 1px solid #30363d; color: #e6edf3;
+                   border-radius: 6px; font-size: 13px; }
+  #sidebar input[type="range"] { width: 100%; }
+  .slider-row { display: flex; align-items: center; gap: 8px;
+                font-size: 12px; color: #8b949e; }
+  .slider-row span { min-width: 40px; text-align: right; }
+
+  .chips { display: flex; flex-wrap: wrap; gap: 4px; }
+  .chip { padding: 4px 8px; border-radius: 12px; font-size: 12px;
+          border: 1px solid #30363d; background: #0d1117;
+          color: #8b949e; cursor: pointer; user-select: none; }
+  .chip:hover { border-color: #58a6ff; }
+  .chip.on { background: #1f6feb; color: #fff; border-color: #1f6feb; }
+
+  /* 时间轴 */
+  .time-wrap { padding: 6px 0; }
+  .time-ticks { display: flex; justify-content: space-between;
+                font-size: 11px; color: #8b949e; margin-top: 2px; }
+  .time-ticks span.active { color: #58a6ff; font-weight: 600; }
+  .time-label { font-size: 12px; color: #58a6ff; margin-top: 6px;
+                text-align: center; }
+
+  /* 搜索下拉 */
+  #search-drop { display: none; position: absolute; top: 100%; left: 0; right: 0;
+                 background: #21262d; border: 1px solid #30363d;
+                 border-radius: 6px; margin-top: 4px;
+                 max-height: 320px; overflow-y: auto; z-index: 100;
+                 box-shadow: 0 8px 24px rgba(0,0,0,0.5); }
+  #search-drop .drop-item { padding: 8px 10px; font-size: 13px;
+                            cursor: pointer; display: flex;
+                            align-items: center; gap: 6px; }
+  #search-drop .drop-item:hover,
+  #search-drop .drop-item.active { background: #1f6feb; }
+  #search-drop .drop-name { flex: 1; overflow: hidden;
+                            text-overflow: ellipsis; white-space: nowrap; }
+  #search-drop .drop-alias { color: #8b949e; font-size: 11px;
+                             max-width: 120px; overflow: hidden;
+                             text-overflow: ellipsis; white-space: nowrap; }
+  #search-drop .drop-empty { padding: 8px 10px; color: #8b949e; font-size: 12px; }
+
+  #list { margin-top: 6px; }
+  .item { padding: 6px 8px; border-radius: 6px; cursor: pointer;
+          font-size: 13px; white-space: nowrap; overflow: hidden;
+          text-overflow: ellipsis; display: flex; align-items: center; gap: 6px; }
+  .item:hover { background: #21262d; }
+  .item.active { background: #1f6feb; }
+  .dot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
+
+  #canvas-wrap { flex: 1; position: relative; }
+  canvas { display: block; width: 100%; height: 100%; cursor: grab; }
+  canvas.dragging { cursor: grabbing; }
+
+  #detail { position: absolute; top: 16px; right: 16px; width: 340px;
+            background: #161b22; border: 1px solid #30363d;
+            border-radius: 8px; padding: 14px; display: none;
+            font-size: 13px; max-height: 80vh; overflow-y: auto;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.5); }
+  #detail h2 { font-size: 16px; margin-bottom: 8px; }
+  #detail .field { margin-bottom: 5px; color: #8b949e; line-height: 1.5; }
+  #detail .field span { color: #e6edf3; }
+  #detail .close { float: right; cursor: pointer; color: #8b949e;
+                   font-size: 18px; line-height: 1; }
+  #detail .close:hover { color: #e6edf3; }
+
+  #hint { position: absolute; left: 16px; bottom: 16px; color: #8b949e;
+          font-size: 12px; background: rgba(22,27,34,0.85);
+          padding: 6px 10px; border-radius: 6px; }
+
+  #toolbar { position: absolute; top: 16px; left: 16px;
+             display: flex; gap: 6px; }
+  #toolbar button { padding: 6px 10px; background: #161b22;
+                    border: 1px solid #30363d; color: #e6edf3;
+                    border-radius: 6px; cursor: pointer; font-size: 12px; }
+  #toolbar button:hover { border-color: #58a6ff; }
+
+  #path-result { margin-top: 6px; font-size: 12px; color: #8b949e;
+                 word-break: break-all; line-height: 1.6; }
+
+  .nav-links { margin-bottom: 10px; font-size: 12px; }
+  .nav-links a { color: #58a6ff; text-decoration: none; margin-right: 10px; }
+  .nav-links a:hover { text-decoration: underline; }
+</style>
+</head>
+<body>
+<div id="app">
+  <div id="sidebar">
+    <div class="nav-links">
+      <a href="/stats.html">统计</a>
+      <a href="/sankey.html">Sankey</a>
+      <a href="/relations.html">关系权重</a>
+      <a href="/matrix.html">关系矩阵</a>
+    </div>
+    <h1>神话人物图谱</h1>
+
+    <div style="position:relative;">
+      <input id="search" type="text"
+             placeholder="搜索 name / 别名... (Enter 定位)"
+             autocomplete="off">
+      <div id="search-drop"></div>
+    </div>
+
+    <h2>时间轴</h2>
+    <div class="time-wrap">
+      <input id="time-slider" type="range" min="0" max="4" value="0" step="1">
+      <div class="time-ticks" id="time-ticks">
+        <span data-i="0" class="active">全部</span>
+        <span data-i="1">创世</span>
+        <span data-i="2">历史</span>
+        <span data-i="3">节令</span>
+        <span data-i="4">末世</span>
+      </div>
+      <div class="time-label" id="time-label">全部时间</div>
+    </div>
+
+    <h2>布局紧凑度</h2>
+    <div class="slider-row">
+      <input id="compact" type="range" min="150" max="1500" value="400" step="50">
+      <span id="compact-val">400</span>
+    </div>
+
+    <h2>边粗细</h2>
+    <div class="slider-row">
+      <input id="edge-scale" type="range" min="0" max="3" value="1" step="0.5">
+      <span id="edge-scale-val">1.0×</span>
+    </div>
+
+    <h2>阵营</h2>
+    <div class="chips" id="faction-chips">
+      <span class="chip" data-v="佛" style="border-color:#e0b84a">佛</span>
+      <span class="chip" data-v="道" style="border-color:#4db8b8">道</span>
+      <span class="chip" data-v="冥" style="border-color:#9b59b6">冥</span>
+      <span class="chip" data-v="民间" style="border-color:#58a6ff">民间</span>
+      <span class="chip" data-v="精怪" style="border-color:#3fb950">精怪</span>
+      <span class="chip" data-v="上古" style="border-color:#e67e22">上古</span>
+    </div>
+
+    <h2>生态位</h2>
+    <div class="chips" id="niche-chips">
+      <span class="chip" data-v="L1">L1</span>
+      <span class="chip" data-v="L2">L2</span>
+      <span class="chip" data-v="L3">L3</span>
+      <span class="chip" data-v="L4">L4</span>
+      <span class="chip" data-v="L5">L5</span>
+      <span class="chip" data-v="L6">L6</span>
+    </div>
+
+    <h2>来源</h2>
+    <div class="chips" id="source-chips">
+      <span class="chip" data-v="B">B 佛</span>
+      <span class="chip" data-v="D">D 道</span>
+      <span class="chip" data-v="M">M 民间</span>
+      <span class="chip" data-v="Y">Y 冥</span>
+      <span class="chip" data-v="H">H 史</span>
+      <span class="chip" data-v="J">J 精怪</span>
+      <span class="chip" data-v="搜">搜 搜山</span>
+    </div>
+
+    <h2>关系过滤</h2>
+    <div class="chips" id="rel-filter-chips">
+      <span class="chip" data-v="师承" style="border-color:#58a6ff">师承</span>
+      <span class="chip" data-v="部属" style="border-color:#3fb950">部属</span>
+      <span class="chip" data-v="配偶" style="border-color:#f778ba">配偶</span>
+      <span class="chip" data-v="敌对" style="border-color:#f85149">敌对</span>
+      <span class="chip" data-v="从属" style="border-color:#79c0ff">从属</span>
+      <span class="chip" data-v="并祀" style="border-color:#d29922">并祀</span>
+      <span class="chip" data-v="化身" style="border-color:#bc8cff">化身</span>
+    </div>
+
+    <h2>路径查询</h2>
+    <div style="display:flex;gap:6px;">
+      <input id="path-from" type="text" placeholder="起点"
+             style="flex:1;padding:6px;background:#0d1117;border:1px solid #30363d;
+                    color:#e6edf3;border-radius:6px;font-size:12px;">
+      <input id="path-to" type="text" placeholder="终点"
+             style="flex:1;padding:6px;background:#0d1117;border:1px solid #30363d;
+                    color:#e6edf3;border-radius:6px;font-size:12px;">
+      <button id="path-go"
+              style="padding:6px 10px;background:#1f6feb;border:none;color:#fff;
+                     border-radius:6px;cursor:pointer;font-size:12px;">→</button>
+    </div>
+    <div id="path-result"></div>
+
+    <h2>关系图例</h2>
+    <div class="chips" id="legend">
+      <span class="chip" style="border-color:#58a6ff;color:#58a6ff">师承</span>
+      <span class="chip" style="border-color:#3fb950;color:#3fb950">部属</span>
+      <span class="chip" style="border-color:#f778ba;color:#f778ba">配偶</span>
+      <span class="chip" style="border-color:#f85149;color:#f85149">敌对</span>
+      <span class="chip" style="border-color:#79c0ff;color:#79c0ff">从属</span>
+      <span class="chip" style="border-color:#d29922;color:#d29922">并祀</span>
+      <span class="chip" style="border-color:#bc8cff;color:#bc8cff">化身</span>
+    </div>
+
+    <h2>人物 <span id="count" style="color:#58a6ff"></span></h2>
+    <div id="list"></div>
+  </div>
+
+  <div id="canvas-wrap">
+    <canvas id="cv"></canvas>
+    <div id="toolbar">
+      <button id="btn-reset">重置视图</button>
+      <button id="btn-fit">适应窗口</button>
+    </div>
+    <div id="detail">
+      <span class="close" onclick="closeDetail()">×</span>
+      <div id="detail-body"></div>
+    </div>
+    <div id="hint">点击节点查看详情 · 点空白取消高亮 · 拖拽画布平移 · 滚轮缩放</div>
+  </div>
+</div>
+
+<script>
+// ============================================================
+// 全局
+// ============================================================
+const cv = document.getElementById('cv');
+const ctx = cv.getContext('2d');
+let W, H;
+function resize() {
+  W = cv.width = cv.clientWidth * devicePixelRatio;
+  H = cv.height = cv.clientHeight * devicePixelRatio;
+}
+resize();
+window.addEventListener('resize', () => {
+  resize();
+  if (simulation) {
+    simulation.force('center', d3.forceCenter(W / 2, H / 2));
+    simulation.alpha(0.3).restart();
+  }
+});
+
+// ============================================================
+// 颜色
+// ============================================================
+const FACTION_COLORS = {
+  '佛': '#e0b84a', '道': '#4db8b8', '冥': '#9b59b6',
+  '民间': '#58a6ff', '精怪': '#3fb950', '上古': '#e67e22',
+};
+
+const REL_COLORS = {
+  '师承': '#58a6ff', '部属': '#3fb950', '部将': '#3fb950',
+  '配偶': '#f778ba', '敌对': '#f85149', '从属': '#79c0ff',
+  '并祀': '#d29922', '并称': '#d29922', '同源': '#8b949e',
+  '化身': '#bc8cff', '同神': '#8b949e',
+};
+// ============ 关系类型距离（相对值，单位 = LINK_DIST 的倍数） ============
+const LINK_DISTANCE_RATIO = {
+  '配偶': 0.5,     // 最近
+  '同神': 0.4,
+  '化身': 0.6,
+  '师承': 0.9,
+  '部属': 0.8,
+  '部将': 0.8,
+  '同源': 0.7,
+  '并祀': 1.2,
+  '并称': 1.2,
+  '从属': 1.0,
+  '敌对': 2.4,     // 最远
+};
+
+// ============ 关系类型弹簧强度（0~1，越大越"硬"） ============
+const LINK_STRENGTH = {
+  '配偶': 0.9,
+  '同神': 0.95,
+  '化身': 0.8,
+  '师承': 0.7,
+  '部属': 0.65,
+  '部将': 0.65,
+  '同源': 0.6,
+  '并祀': 0.35,
+  '并称': 0.35,
+  '从属': 0.5,
+  '敌对': 0.08,    // 最软
+};
+// 关系权重（边粗细基准）
+const REL_WEIGHTS = {
+  '配偶': 3, '敌对': 3, '师承': 2.5,
+  '部属': 2, '部将': 2, '化身': 2,
+  '从属': 1.5, '并祀': 1.5, '并称': 1.5,
+  '同源': 1, '同神': 1,
+};
+
+// 时间标签顺序
+const TIME_ORDER = ['T创世', 'T历史', 'T节令', 'T末世'];
+
+function lighten(hex, amount = 60) {
+  const n = parseInt(hex.slice(1), 16);
+  const r = Math.min(255, ((n >> 16) & 255) + amount);
+  const g = Math.min(255, ((n >> 8) & 255) + amount);
+  const b = Math.min(255, (n & 255) + amount);
+  return `rgb(${r},${g},${b})`;
+}
+
+// ============================================================
+// 状态
+// ============================================================
+let allNodes = [], allEdges = [];
+let viewNodes = [], viewEdges = [];
+let nodeMap = {};
+let adj = {};
+
+let selected = null;
+let highlightSet = new Set();
+let highlightEdges = new Set();
+let pathResult = null;
+
+let zoom = 1;
+let panX = 0, panY = 0;
+
+// 过滤
+const factionFilter = new Set();
+const nicheFilter = new Set();
+const sourceFilter = new Set();
+const relFilter = new Set();
+let timeSliderVal = 0;           // 0=全部, 1=创世, 2=+历史, 3=+节令, 4=+末世
+
+// 边粗细
+let edgeScale = 1.0;
+
+// 力导向
+let K_REPULSION = 400;
+const LINK_DIST = 60;
+let simulation = null;
+
+// ============================================================
+// 加载
+// ============================================================
+async function bootstrap() {
+  try {
+    const g = await fetch('/api/graph?limit=3000').then(r => r.json());
+    allNodes = g.nodes || [];
+    allEdges = g.edges || [];
+    buildIndexes();
+    applyFilters();
+    bindUI();
+    loop();
+    console.log(`[boot] nodes=${allNodes.length} edges=${allEdges.length}`);
+  } catch (e) {
+    console.error('[boot] 加载失败:', e);
+    document.getElementById('hint').textContent = '加载失败：' + e.message;
+  }
+}
+
+function buildIndexes() {
+  nodeMap = {};
+  adj = {};
+  allNodes.forEach(n => {
+    nodeMap[n.id] = { ...n, x: 0, y: 0, vx: 0, vy: 0 };
+  });
+  allEdges.forEach(e => {
+    (adj[e.source] = adj[e.source] || []).push(e.target);
+    (adj[e.target] = adj[e.target] || []).push(e.source);
+  });
+}
+
+// ============================================================
+// 过滤
+// ============================================================
+function timeMatch(n) {
+  if (timeSliderVal === 0 || timeSliderVal === 4) return true;
+  const allowed = TIME_ORDER.slice(0, timeSliderVal);
+  const tags = n.time_tags || [];
+  if (!tags.length) return false;
+  return tags.some(t => allowed.includes(t));
+}
+
+function applyFilters() {
+  const keep = (n) => {
+    if (nicheFilter.size && !(n.niche || []).some(v => nicheFilter.has(v))) return false;
+    if (sourceFilter.size && !(n.sources || []).some(v => sourceFilter.has(v))) return false;
+    if (factionFilter.size) {
+      const fa = (n.faction_all && n.faction_all.length) ? n.faction_all : [n.faction];
+      if (!fa.some(f => factionFilter.has(f))) return false;
+    }
+    if (!timeMatch(n)) return false;
+    return true;
+  };
+
+  viewNodes = allNodes.filter(keep).map(n => nodeMap[n.id]);
+  const ids = new Set(viewNodes.map(n => n.id));
+  viewEdges = allEdges.filter(e => ids.has(e.source) && ids.has(e.target));
+
+  const cx = W / 2, cy = H / 2;
+  viewNodes.forEach((n, i) => {
+    if (!n._inited) {
+      const a = (i / Math.max(1, viewNodes.length)) * Math.PI * 2;
+      n.x = cx + Math.cos(a) * 220 * devicePixelRatio;
+      n.y = cy + Math.sin(a) * 220 * devicePixelRatio;
+      n._inited = true;
+    }
+    n.vx = 0; n.vy = 0;
+  });
+
+  zoom = 1; panX = 0; panY = 0;
+  pathResult = null;
+  document.getElementById('path-result').innerHTML = '';
+
+  rebuildSimulation();
+  renderList();
+}
+
+function rebuildSimulation() {
+  if (simulation) simulation.stop();
+  const links = viewEdges.map(e => ({
+    source: e.source, target: e.target, type: e.type,
+  }));
+  simulation = d3.forceSimulation(viewNodes)
+    .force('link', d3.forceLink(links)
+      .id(d => d.id)
+      .distance(d => {
+        const ratio = LINK_DISTANCE_RATIO[d.type] ?? 1.0;
+        return LINK_DIST * ratio * devicePixelRatio;
+      })
+      .strength(d => LINK_STRENGTH[d.type] ?? 0.4))
+    .force('charge', d3.forceManyBody()
+      .strength(-K_REPULSION * devicePixelRatio))
+    .force('center', d3.forceCenter(W / 2, H / 2))
+    .force('collide', d3.forceCollide(6 * devicePixelRatio));
+}
+
+// ============================================================
+// 坐标变换
+// ============================================================
+function worldToScreen(n) {
+  return {
+    x: (n.x - W / 2) * zoom + W / 2 + panX,
+    y: (n.y - H / 2) * zoom + H / 2 + panY,
+  };
+}
+
+// ============================================================
+// 绘制
+// ============================================================
+function arrowHead(x1, y1, x2, y2, size, color) {
+  const angle = Math.atan2(y2 - y1, x2 - x1);
+  const a1 = angle + Math.PI * 0.85;
+  const a2 = angle - Math.PI * 0.85;
+  ctx.beginPath();
+  ctx.moveTo(x2, y2);
+  ctx.lineTo(x2 + Math.cos(a1) * size, y2 + Math.sin(a1) * size);
+  ctx.lineTo(x2 + Math.cos(a2) * size, y2 + Math.sin(a2) * size);
+  ctx.closePath();
+  ctx.fillStyle = color;
+  ctx.fill();
+}
+
+function draw() {
+  ctx.clearRect(0, 0, W, H);
+
+  const hasSelection = selected !== null;
+  const hasPath = pathResult !== null;
+
+  // ---------- 边 ----------
+  for (const e of viewEdges) {
+    const a = nodeMap[e.source], b = nodeMap[e.target];
+    if (!a || !b) continue;
+    if (relFilter.size && !relFilter.has(e.type)) continue;
+
+    const key = `${e.source}|${e.target}`;
+    const inPath = hasPath && pathResult.edges.has(key);
+    const hot = highlightEdges.has(key) || inPath;
+    const baseColor = REL_COLORS[e.type] || 'rgba(139,148,158,0.25)';
+    const weight = REL_WEIGHTS[e.type] || 1;
+
+    let color = baseColor;
+    if (inPath) color = '#ffd33d';
+    else if (hot) color = '#ffffff';
+    else if (hasSelection || hasPath) color = 'rgba(139,148,158,0.08)';
+
+    ctx.strokeStyle = color;
+    // 边粗细 = 权重 × 全局倍率
+    const baseWidth = hot || inPath ? 2.5 : weight;
+    ctx.lineWidth = baseWidth * edgeScale * devicePixelRatio;
+
+    const sa = worldToScreen(a);
+    const sb = worldToScreen(b);
+
+    const dx = sb.x - sa.x, dy = sb.y - sa.y;
+    const d = Math.sqrt(dx * dx + dy * dy) || 1;
+    const r2 = 6 * devicePixelRatio * zoom;
+    const ex = sb.x - dx / d * r2;
+    const ey = sb.y - dy / d * r2;
+
+    ctx.beginPath();
+    ctx.moveTo(sa.x, sa.y);
+    ctx.lineTo(ex, ey);
+    ctx.stroke();
+
+    if (hot || inPath) {
+      arrowHead(sa.x, sa.y, ex, ey, 6 * devicePixelRatio, color);
+    }
+  }
+
+  // ---------- 节点 ----------
+  for (const n of viewNodes) {
+    const isSel = n.id === selected;
+    const isHl = highlightSet.has(n.id);
+    const inPath = hasPath && pathResult.nodes.has(n.id);
+
+    let r = 5 * devicePixelRatio * zoom;
+    if (isSel) r = 9 * devicePixelRatio * zoom;
+    else if (inPath) r = 7.5 * devicePixelRatio * zoom;
+    else if (isHl) r = 6.5 * devicePixelRatio * zoom;
+
+    const baseCol = FACTION_COLORS[n.faction] || '#58a6ff';
+    let fill = baseCol;
+    if (inPath) fill = '#ffd33d';
+    else if (isSel) fill = '#ffffff';
+    else if (isHl) fill = lighten(baseCol);
+    else if (hasSelection || hasPath) fill = 'rgba(139,148,158,0.18)';
+
+    const s = worldToScreen(n);
+
+    ctx.beginPath();
+    ctx.arc(s.x, s.y, r, 0, Math.PI * 2);
+    ctx.fillStyle = fill;
+    ctx.fill();
+
+    if (isSel || isHl || inPath ||
+        (!hasSelection && !hasPath && viewNodes.length <= 300 && zoom > 0.6)) {
+      ctx.fillStyle = isSel ? '#ffffff' : 'rgba(230,237,243,0.85)';
+      ctx.font = `${10 * devicePixelRatio}px sans-serif`;
+      ctx.textAlign = 'center';
+      ctx.fillText(n.name, s.x, s.y - r - 4);
+    }
+  }
+}
+
+function loop() { draw(); requestAnimationFrame(loop); }
+
+// ============================================================
+// 命中检测
+// ============================================================
+function hitTest(mx, my) {
+  const r = 12 * devicePixelRatio * zoom;
+  for (let i = viewNodes.length - 1; i >= 0; i--) {
+    const n = viewNodes[i];
+    const s = worldToScreen(n);
+    const dx = s.x - mx, dy = s.y - my;
+    if (dx * dx + dy * dy <= r * r) return n;
+  }
+  return null;
+}
+
+cv.addEventListener('click', (ev) => {
+  const rect = cv.getBoundingClientRect();
+  const mx = (ev.clientX - rect.left) * devicePixelRatio;
+  const my = (ev.clientY - rect.top) * devicePixelRatio;
+  const n = hitTest(mx, my);
+  if (!n) { clearHighlight(); return; }
+  selectNode(n.id);
+  centerOnNode(n);
+});
+
+function selectNode(id) {
+  selected = id;
+  highlightSet = new Set([id]);
+  highlightEdges = new Set();
+  for (const e of viewEdges) {
+    if (e.source === id) {
+      highlightSet.add(e.target);
+      highlightEdges.add(`${e.source}|${e.target}`);
+    } else if (e.target === id) {
+      highlightSet.add(e.source);
+      highlightEdges.add(`${e.source}|${e.target}`);
+    }
+  }
+  fetch(`/api/deities/${id}`).then(r => r.json()).then(showDetail).catch(() => {});
+  document.querySelectorAll('.item').forEach(el => {
+    el.classList.toggle('active', el.dataset.id === id);
+  });
+}
+
+function centerOnNode(node) {
+  const targetPanX = -(node.x - W / 2) * zoom;
+  const targetPanY = -(node.y - H / 2) * zoom;
+  const startX = panX, startY = panY;
+  const t0 = performance.now();
+  const dur = 350;
+  function step(now) {
+    const t = Math.min(1, (now - t0) / dur);
+    const ease = t < 0.5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2;
+    panX = startX + (targetPanX - startX) * ease;
+    panY = startY + (targetPanY - startY) * ease;
+    if (t < 1) requestAnimationFrame(step);
+  }
+  requestAnimationFrame(step);
+}
+
+function clearHighlight() {
+  selected = null;
+  highlightSet = new Set();
+  highlightEdges = new Set();
+  pathResult = null;
+  document.getElementById('path-result').innerHTML = '';
+  closeDetail();
+  document.querySelectorAll('.item').forEach(el => el.classList.remove('active'));
+}
+
+// ============================================================
+// 详情卡
+// ============================================================
+function showDetail(d) {
+  const box = document.getElementById('detail');
+  const body = document.getElementById('detail-body');
+  const facColor = FACTION_COLORS[d.faction] || '#58a6ff';
+  const others = (d.faction_all || []).filter(x => x !== d.faction);
+  const othersHtml = others.map(x =>
+    `<span style="color:${FACTION_COLORS[x] || '#8b949e'}">/${x}</span>`).join('');
+  const f = [
+    ['ID', d.id],
+    ['阵营', `<span style="color:${facColor}">${d.faction || '—'}</span> ${othersHtml}`],
+    ['别名', (d.aliases || []).join(' / ') || '—'],
+    ['生态位', (d.ecological_niche || []).join(', ') || '—'],
+    ['来源', (d.sources || []).join(', ') || '—'],
+    ['功能', (d.functions || []).join(', ') || '—'],
+    ['时间', (d.time_tags || []).join(', ') || '—'],
+    ['空间', (d.spaces || []).join(', ') || '—'],
+    ['祭祀', (d.worship_modes || []).join(', ') || '—'],
+    ['文献', (d.documentary_basis || []).join(', ') || '—'],
+    ['仪式', (d.rituals || []).join(', ') || '—'],
+    ['关系', (d.relations || []).map(r => `${r.type}→${r.target}`).join(', ') || '—'],
+    ['备注', d.notes || '—'],
+  ];
+  body.innerHTML = `<h2>${d.name}</h2>` +
+    f.map(([k, v]) => `<div class="field">${k}: <span>${v}</span></div>`).join('');
+  box.style.display = 'block';
+}
+
+function closeDetail() {
+  document.getElementById('detail').style.display = 'none';
+}
+
+// ============================================================
+// 列表
+// ============================================================
+function listItemHtml(n) {
+  const c = FACTION_COLORS[n.faction] || '#58a6ff';
+  return `<div class="item" data-id="${n.id}">
+    <span class="dot" style="background:${c}"></span>${n.name}
+  </div>`;
+}
+
+function bindListClicks(container) {
+  container.querySelectorAll('.item').forEach(el => {
+    el.onclick = () => {
+      const n = nodeMap[el.dataset.id];
+      if (n) { selectNode(el.dataset.id); centerOnNode(n); }
+    };
+  });
+}
+
+function renderList() {
+  const list = document.getElementById('list');
+  document.getElementById('count').textContent = `(${viewNodes.length})`;
+  list.innerHTML = viewNodes.slice(0, 400).map(listItemHtml).join('');
+  bindListClicks(list);
+}
+
+// ============================================================
+// 路径查询
+// ============================================================
+function resolveName(q) {
+  q = (q || '').trim();
+  if (!q) return null;
+  const ql = q.toLowerCase();
+  if (nodeMap[q]) return nodeMap[q];
+  for (const n of allNodes) if ((n.name || '').trim() === q) return nodeMap[n.id];
+  for (const n of allNodes) if ((n.name || '').toLowerCase() === ql) return nodeMap[n.id];
+  for (const n of allNodes)
+    if ((n.aliases || []).some(a => (a || '').trim() === q)) return nodeMap[n.id];
+  for (const n of allNodes)
+    if ((n.name || '').toLowerCase().includes(ql)) return nodeMap[n.id];
+  for (const n of allNodes)
+    if ((n.aliases || []).some(a => (a || '').toLowerCase().includes(ql)))
+      return nodeMap[n.id];
+  return null;
+}
+
+function bfsPath(startId, endId) {
+  if (startId === endId) return [startId];
+  const prev = new Map();
+  const queue = [startId];
+  const visited = new Set([startId]);
+  while (queue.length) {
+    const cur = queue.shift();
+    for (const nb of (adj[cur] || [])) {
+      if (visited.has(nb)) continue;
+      visited.add(nb);
+      prev.set(nb, cur);
+      if (nb === endId) {
+        const path = [endId];
+        let p = endId;
+        while (prev.has(p)) { p = prev.get(p); path.unshift(p); }
+        return path;
+      }
+      queue.push(nb);
+    }
+  }
+  return null;
+}
+
+function clearAllFilters() {
+  factionFilter.clear();
+  nicheFilter.clear();
+  sourceFilter.clear();
+  relFilter.clear();
+  timeSliderVal = 0;
+  document.querySelectorAll('.chip.on').forEach(el => el.classList.remove('on'));
+  document.getElementById('time-slider').value = 0;
+  updateTimeLabel();
+}
+
+function updateTimeLabel() {
+  const v = timeSliderVal;
+  const label = v === 0 ? '全部时间'
+              : v === 4 ? '全部时间'
+              : TIME_ORDER.slice(0, v).join(' + ');
+  document.getElementById('time-label').textContent = label;
+  document.querySelectorAll('#time-ticks span').forEach(el => {
+    el.classList.toggle('active', parseInt(el.dataset.i) === v);
+  });
+}
+
+function runPathQuery() {
+  const fromRaw = document.getElementById('path-from').value;
+  const toRaw = document.getElementById('path-to').value;
+  const box = document.getElementById('path-result');
+
+  const fromNode = resolveName(fromRaw);
+  const toNode = resolveName(toRaw);
+
+  if (!fromNode) {
+    box.style.color = '#f85149';
+    box.innerHTML = `❌ 起点未找到: "${fromRaw}"`;
+    pathResult = null;
+    return;
+  }
+  if (!toNode) {
+    box.style.color = '#f85149';
+    box.innerHTML = `❌ 终点未找到: "${toRaw}"`;
+    pathResult = null;
+    return;
+  }
+
+  const inView = new Set(viewNodes.map(n => n.id));
+  if (!inView.has(fromNode.id) || !inView.has(toNode.id)) {
+    clearAllFilters();
+    applyFilters();
+  }
+
+  const path = bfsPath(fromNode.id, toNode.id);
+  if (!path) {
+    box.style.color = '#f85149';
+    box.innerHTML = `❌ ${fromNode.name} 和 ${toNode.name} 之间无路径`;
+    pathResult = null;
+    return;
+  }
+
+  const nodes = new Set(path);
+  const edges = new Set();
+  for (let i = 0; i < path.length - 1; i++) {
+    edges.add(`${path[i]}|${path[i + 1]}`);
+    edges.add(`${path[i + 1]}|${path[i]}`);
+  }
+  pathResult = { nodes, edges };
+
+  const names = path.map(id => (nodeMap[id] && nodeMap[id].name) || id).join(' → ');
+  box.style.color = '#ffd33d';
+  box.innerHTML = `✅ 长度 ${path.length - 1}：<br>${names}`;
+
+  const firstNode = nodeMap[path[0]];
+  if (firstNode) centerOnNode(firstNode);
+}
+
+// ============================================================
+// 搜索
+// ============================================================
+function searchAll(q) {
+  q = (q || '').trim().toLowerCase();
+  if (!q) return [];
+  const score = (n) => {
+    const name = (n.name || '').toLowerCase();
+    if (name === q) return 100;
+    if (name.startsWith(q)) return 80;
+    if (name.includes(q)) return 60;
+    if ((n.aliases || []).some(a => (a || '').toLowerCase() === q)) return 50;
+    if ((n.aliases || []).some(a => (a || '').toLowerCase().includes(q))) return 30;
+    return 0;
+  };
+  return allNodes
+    .map(n => ({ n, s: score(n) }))
+    .filter(x => x.s > 0)
+    .sort((a, b) => b.s - a.s)
+    .slice(0, 20)
+    .map(x => x.n);
+}
+
+let dropHits = [];
+
+function renderDrop(hits) {
+  dropHits = hits;
+  const drop = document.getElementById('search-drop');
+  if (!hits.length) {
+    drop.innerHTML = '<div class="drop-empty">无匹配</div>';
+    drop.style.display = 'block';
+    return;
+  }
+  drop.innerHTML = hits.map((n, i) => {
+    const c = FACTION_COLORS[n.faction] || '#58a6ff';
+    const aliases = (n.aliases || []).slice(0, 3).join(' / ');
+    return `<div class="drop-item${i === 0 ? ' active' : ''}" data-id="${n.id}">
+      <span class="dot" style="background:${c}"></span>
+      <span class="drop-name">${n.name}</span>
+      <span class="drop-alias">${aliases}</span>
+    </div>`;
+  }).join('');
+  drop.style.display = 'block';
+
+  drop.querySelectorAll('.drop-item').forEach((el, i) => {
+    el.onmouseenter = () => {
+      drop.querySelectorAll('.drop-item').forEach(e => e.classList.remove('active'));
+      el.classList.add('active');
+    };
+    el.onclick = () => pickHit(i);
+  });
+}
+
+function pickHit(i) {
+  const n = dropHits[i];
+  if (!n) return;
+  const node = nodeMap[n.id];
+  document.getElementById('search').value = n.name;
+  document.getElementById('search-drop').style.display = 'none';
+
+  const inView = new Set(viewNodes.map(x => x.id));
+  if (!inView.has(n.id)) {
+    clearAllFilters();
+    applyFilters();
+  }
+
+  selectNode(n.id);
+  centerOnNode(node);
+  const li = document.querySelector(`.item[data-id="${n.id}"]`);
+  if (li) li.scrollIntoView({ block: 'center', behavior: 'smooth' });
+}
+
+// ============================================================
+// UI
+// ============================================================
+function bindUI() {
+  const compact = document.getElementById('compact');
+  const compactVal = document.getElementById('compact-val');
+  compact.addEventListener('input', (e) => {
+    K_REPULSION = parseInt(e.target.value, 10);
+    compactVal.textContent = K_REPULSION;
+    if (simulation) {
+      simulation.force('charge').strength(-K_REPULSION * devicePixelRatio);
+      simulation.alpha(0.5).restart();
+    }
+  });
+
+  // 边粗细
+  const edgeScaleEl = document.getElementById('edge-scale');
+  const edgeScaleVal = document.getElementById('edge-scale-val');
+  edgeScaleEl.addEventListener('input', (e) => {
+    edgeScale = parseFloat(e.target.value);
+    edgeScaleVal.textContent = edgeScale.toFixed(1) + '×';
+  });
+
+  // 时间轴
+  const timeSlider = document.getElementById('time-slider');
+  timeSlider.addEventListener('input', (e) => {
+    timeSliderVal = parseInt(e.target.value, 10);
+    updateTimeLabel();
+    applyFilters();
+  });
+
+  function bindChips(selector, set, onChange) {
+    document.querySelectorAll(selector + ' .chip').forEach(el => {
+      el.onclick = () => {
+        const v = el.dataset.v;
+        if (set.has(v)) { set.delete(v); el.classList.remove('on'); }
+        else { set.add(v); el.classList.add('on'); }
+        if (onChange) onChange();
+      };
+    });
+  }
+  bindChips('#faction-chips', factionFilter, applyFilters);
+  bindChips('#niche-chips', nicheFilter, applyFilters);
+  bindChips('#source-chips', sourceFilter, applyFilters);
+  bindChips('#rel-filter-chips', relFilter, null);
+
+  // 路径
+  document.getElementById('path-go').onclick = runPathQuery;
+  document.getElementById('path-from').addEventListener('keydown', (e) => {
+    if (e.key === 'Enter') runPathQuery();
+  });
+  document.getElementById('path-to').addEventListener('keydown', (e) => {
+    if (e.key === 'Enter') runPathQuery();
+  });
+
+  // 搜索
+  const inp = document.getElementById('search');
+  const drop = document.getElementById('search-drop');
+  inp.addEventListener('input', () => {
+    const q = inp.value.trim();
+    if (!q) { drop.style.display = 'none'; return; }
+    renderDrop(searchAll(q));
+  });
+  inp.addEventListener('keydown', (e) => {
+    const items = [...drop.querySelectorAll('.drop-item')];
+    if (e.key === 'Enter') {
+      e.preventDefault();
+      const active = drop.querySelector('.drop-item.active');
+      const idx = active ? items.indexOf(active) : 0;
+      pickHit(idx < 0 ? 0 : idx);
+    } else if (e.key === 'Escape') {
+      drop.style.display = 'none';
+    } else if ((e.key === 'ArrowDown' || e.key === 'ArrowUp') && items.length) {
+      e.preventDefault();
+      let idx = items.findIndex(el => el.classList.contains('active'));
+      if (e.key === 'ArrowDown') idx = (idx + 1) % items.length;
+      else idx = (idx - 1 + items.length) % items.length;
+      items.forEach(el => el.classList.remove('active'));
+      items[idx].classList.add('active');
+      items[idx].scrollIntoView({ block: 'nearest' });
+    }
+  });
+  document.addEventListener('click', (e) => {
+    if (!e.target.closest('#search') && !e.target.closest('#search-drop')) {
+      drop.style.display = 'none';
+    }
+  });
+
+  document.getElementById('btn-reset').onclick = () => {
+    zoom = 1; panX = 0; panY = 0;
+    if (simulation) simulation.alpha(0.5).restart();
+  };
+
+  document.getElementById('btn-fit').onclick = () => {
+    if (!viewNodes.length) return;
+    let minX = Infinity, minY = Infinity, maxX = -Infinity, maxY = -Infinity;
+    for (const n of viewNodes) {
+      if (n.x < minX) minX = n.x;
+      if (n.x > maxX) maxX = n.x;
+      if (n.y < minY) minY = n.y;
+      if (n.y > maxY) maxY = n.y;
+    }
+    const w = maxX - minX || 1, h = maxY - minY || 1;
+    const fitZoom = Math.min((W - 100) / w, (H - 100) / h);
+    zoom = fitZoom;
+    const cx = (minX + maxX) / 2, cy = (minY + maxY) / 2;
+    panX = -(cx - W / 2) * zoom;
+    panY = -(cy - H / 2) * zoom;
+  };
+}
+
+// ============================================================
+// 拖拽/缩放
+// ============================================================
+let dragging = false, dragStart = null, panStart = { x: 0, y: 0 };
+cv.addEventListener('mousedown', (e) => {
+  dragging = true;
+  cv.classList.add('dragging');
+  dragStart = { x: e.clientX, y: e.clientY };
+  panStart = { x: panX, y: panY };
+});
+cv.addEventListener('mousemove', (e) => {
+  if (!dragging) return;
+  panX = panStart.x + (e.clientX - dragStart.x) * devicePixelRatio;
+  panY = panStart.y + (e.clientY - dragStart.y) * devicePixelRatio;
+});
+window.addEventListener('mouseup', () => {
+  dragging = false;
+  cv.classList.remove('dragging');
+});
+
+cv.addEventListener('wheel', (e) => {
+  e.preventDefault();
+  const rect = cv.getBoundingClientRect();
+  const mx = (e.clientX - rect.left) * devicePixelRatio;
+  const my = (e.clientY - rect.top) * devicePixelRatio;
+  const factor = e.deltaY < 0 ? 1.1 : 0.9;
+  const newZoom = Math.max(0.1, Math.min(5, zoom * factor));
+  const wx = (mx - W / 2 - panX) / zoom + W / 2;
+  const wy = (my - H / 2 - panY) / zoom + H / 2;
+  panX = mx - W / 2 - (wx - W / 2) * newZoom;
+  panY = my - H / 2 - (wy - H / 2) * newZoom;
+  zoom = newZoom;
+}, { passive: false });
+
+bootstrap();
+</script>
+</body>
+</html>

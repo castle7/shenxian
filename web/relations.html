@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>神话人物图谱 · 关系权重</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, "Microsoft YaHei", sans-serif;
+         background: #0d1117; color: #e6edf3; padding: 24px; }
+  h1 { font-size: 22px; margin-bottom: 4px; }
+  h2 { font-size: 16px; margin: 24px 0 12px; color: #8b949e;
+       text-transform: uppercase; letter-spacing: 1px; }
+  .links { margin: 4px 0 20px; font-size: 13px; }
+  .links a { color: #58a6ff; text-decoration: none; margin-right: 12px; }
+  .links a:hover { text-decoration: underline; }
+
+  .top { display: flex; gap: 12px; flex-wrap: wrap; margin: 16px 0 24px; }
+  .card { background: #161b22; border: 1px solid #30363d;
+          border-radius: 8px; padding: 16px 20px; min-width: 140px; }
+  .card .num { font-size: 28px; font-weight: 600; color: #58a6ff; }
+  .card .label { font-size: 12px; color: #8b949e; margin-top: 4px; }
+
+  .bar-row { display: flex; align-items: center; margin-bottom: 6px;
+             font-size: 13px; }
+  .bar-label { width: 100px; color: #8b949e; }
+  .bar-track { flex: 1; background: #21262d; height: 20px;
+               border-radius: 4px; overflow: hidden; }
+  .bar-fill { height: 100%; transition: width .3s; }
+  .bar-num { width: 60px; text-align: right; color: #8b949e;
+             padding-left: 8px; }
+
+  /* 矩阵 */
+  table.matrix { border-collapse: collapse; font-size: 12px; }
+  table.matrix th, table.matrix td {
+    border: 1px solid #30363d; padding: 6px 10px; text-align: center;
+  }
+  table.matrix th { color: #8b949e; font-weight: normal; }
+  table.matrix td { color: #e6edf3; }
+  table.matrix th.row-h { text-align: right; }
+  table.matrix td.zero { color: #30363d; }
+
+  /* 排行 */
+  table.rank { border-collapse: collapse; font-size: 13px; min-width: 420px; }
+  table.rank th, table.rank td { padding: 5px 10px;
+                                  border-bottom: 1px solid #21262d;
+                                  text-align: left; }
+  table.rank th { color: #8b949e; font-weight: normal; }
+  table.rank td.num { text-align: right; color: #58a6ff; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
+</style>
+</head>
+<body>
+
+<h1>神话人物图谱 · 关系权重</h1>
+<div class="links">
+  <a href="/">← 返回图谱</a>
+  <a href="/stats.html">→ 数据统计</a>
+  <a href="/sankey.html">→ Sankey</a>
+  <a href="/matrix.html">→ 关系矩阵</a>
+</div>
+
+<div class="top" id="top-cards"></div>
+
+<h2>关系类型分布</h2>
+<div id="type-bars"></div>
+
+<h2>阵营 × 阵营 关系矩阵</h2>
+<p style="font-size:12px;color:#8b949e;margin-bottom:8px;">
+  行 = 源神明阵营，列 = 目标神明阵营，单元格 = 关系数
+</p>
+<table class="matrix" id="matrix"></table>
+
+<h2>TOP 关系枢纽</h2>
+<div class="grid2">
+  <div>
+    <p style="font-size:12px;color:#8b949e;margin-bottom:8px;">出度（指向别人的关系数）</p>
+    <table class="rank" id="rank-out"></table>
+  </div>
+  <div>
+    <p style="font-size:12px;color:#8b949e;margin-bottom:8px;">入度（被别人指向的关系数）</p>
+    <table class="rank" id="rank-in"></table>
+  </div>
+</div>
+
+<script>
+const FACTION_COLORS = {
+  '佛': '#e0b84a', '道': '#4db8b8', '冥': '#9b59b6',
+  '民间': '#58a6ff', '精怪': '#3fb950', '上古': '#e67e22',
+};
+
+const REL_COLORS = {
+  '师承': '#58a6ff', '部属': '#3fb950', '部将': '#3fb950',
+  '配偶': '#f778ba', '敌对': '#f85149', '从属': '#79c0ff',
+  '并祀': '#d29922', '并称': '#d29922', '同源': '#8b949e',
+  '化身': '#bc8cff', '同神': '#8b949e',
+};
+
+async function bootstrap() {
+  const [deities, relations] = await Promise.all([
+    fetch('/data/deities_full.json').then(r => r.json()),
+    fetch('/data/relations_full.json').then(r => r.json()),
+  ]);
+
+  const deityMap = {};
+  deities.forEach(d => { deityMap[d.id] = d; });
+
+  // ============ 顶部卡片 ============
+  const factions = new Set(deities.map(d => d.faction));
+  const types = new Set(relations.map(r => r.type));
+  const sources = new Set(relations.map(r => r.source));
+  const targets = new Set(relations.map(r => r.target));
+
+  document.getElementById('top-cards').innerHTML = `
+    <div class="card"><div class="num">${relations.length}</div>
+      <div class="label">关系总数</div></div>
+    <div class="card"><div class="num">${types.size}</div>
+      <div class="label">关系类型</div></div>
+    <div class="card"><div class="num">${sources.size}</div>
+      <div class="label">有出度的神明</div></div>
+    <div class="card"><div class="num">${targets.size}</div>
+      <div class="label">有入度的神明</div></div>
+  `;
+
+  // ============ 关系类型分布 ============
+  const typeCount = {};
+  relations.forEach(r => { typeCount[r.type] = (typeCount[r.type] || 0) + 1; });
+  const typeEntries = Object.entries(typeCount).sort((a, b) => b[1] - a[1]);
+  const maxType = typeEntries[0]?.[1] || 1;
+
+  document.getElementById('type-bars').innerHTML = typeEntries.map(([k, v]) => {
+    const pct = (v / maxType * 100).toFixed(1);
+    const color = REL_COLORS[k] || '#58a6ff';
+    return `<div class="bar-row">
+      <div class="bar-label">${k}</div>
+      <div class="bar-track"><div class="bar-fill" style="width:${pct}%;background:${color}"></div></div>
+      <div class="bar-num">${v}</div>
+    </div>`;
+  }).join('');
+
+  // ============ 阵营矩阵 ============
+  const factionList = ['佛', '道', '冥', '民间', '精怪', '上古'];
+  const matrix = {};
+  factionList.forEach(f => {
+    matrix[f] = {};
+    factionList.forEach(f2 => { matrix[f][f2] = 0; });
+  });
+
+  relations.forEach(r => {
+    const s = deityMap[r.source];
+    const t = deityMap[r.target];
+    if (!s || !t) return;
+    const sf = s.faction, tf = t.faction;
+    if (matrix[sf] && matrix[sf][tf] !== undefined) {
+      matrix[sf][tf]++;
+    }
+  });
+
+  const maxCell = Math.max(...factionList.flatMap(sf =>
+    factionList.map(tf => matrix[sf][tf])));
+
+  let matrixHtml = '<tr><th></th>';
+  factionList.forEach(f => {
+    matrixHtml += `<th style="color:${FACTION_COLORS[f]}">${f}</th>`;
+  });
+  matrixHtml += '<th style="color:#8b949e">合计</th></tr>';
+
+  factionList.forEach(sf => {
+    const rowSum = factionList.reduce((sum, tf) => sum + matrix[sf][tf], 0);
+    matrixHtml += `<tr>
+      <th class="row-h" style="color:${FACTION_COLORS[sf]}">${sf}</th>`;
+    factionList.forEach(tf => {
+      const v = matrix[sf][tf];
+      const alpha = maxCell ? (v / maxCell) : 0;
+      const bg = v === 0 ? 'transparent'
+                        : `rgba(31,111,235,${(0.15 + alpha * 0.75).toFixed(2)})`;
+      matrixHtml += `<td style="background:${bg}" class="${v === 0 ? 'zero' : ''}">${v || ''}</td>`;
+    });
+    matrixHtml += `<td style="color:#8b949e">${rowSum}</td></tr>`;
+  });
+
+  // 列合计
+  matrixHtml += '<tr><th class="row-h" style="color:#8b949e">合计</th>';
+  factionList.forEach(tf => {
+    const colSum = factionList.reduce((sum, sf) => sum + matrix[sf][tf], 0);
+    matrixHtml += `<td style="color:#8b949e">${colSum}</td>`;
+  });
+  matrixHtml += `<td style="color:#58a6ff;font-weight:600">${relations.length}</td></tr>`;
+
+  document.getElementById('matrix').innerHTML = matrixHtml;
+
+  // ============ 出度排行 ============
+  const outCount = {};
+  relations.forEach(r => { outCount[r.source] = (outCount[r.source] || 0) + 1; });
+  const outTop = Object.entries(outCount).sort((a, b) => b[1] - a[1]).slice(0, 20);
+
+  document.getElementById('rank-out').innerHTML = `
+    <tr><th>排名</th><th>神明</th><th>阵营</th><th style="text-align:right">出度</th></tr>
+    ${outTop.map(([id, n], i) => {
+      const d = deityMap[id];
+      if (!d) return '';
+      const c = FACTION_COLORS[d.faction] || '#8b949e';
+      return `<tr>
+        <td style="color:#8b949e">${i + 1}</td>
+        <td>${d.name}</td>
+        <td style="color:${c}">${d.faction}</td>
+        <td class="num">${n}</td>
+      </tr>`;
+    }).join('')}
+  `;
+
+  // ============ 入度排行 ============
+  const inCount = {};
+  relations.forEach(r => { inCount[r.target] = (inCount[r.target] || 0) + 1; });
+  const inTop = Object.entries(inCount).sort((a, b) => b[1] - a[1]).slice(0, 20);
+
+  document.getElementById('rank-in').innerHTML = `
+    <tr><th>排名</th><th>神明</th><th>阵营</th><th style="text-align:right">入度</th></tr>
+    ${inTop.map(([id, n], i) => {
+      const d = deityMap[id];
+      if (!d) return '';
+      const c = FACTION_COLORS[d.faction] || '#8b949e';
+      return `<tr>
+        <td style="color:#8b949e">${i + 1}</td>
+        <td>${d.name}</td>
+        <td style="color:${c}">${d.faction}</td>
+        <td class="num">${n}</td>
+      </tr>`;
+    }).join('')}
+  `;
+}
+
+bootstrap();
+</script>
+</body>
+</html>

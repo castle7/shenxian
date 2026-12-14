@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# IDE / 工具
+.idea/
+.vscode/
+.chainguard/
+.codebuddy/
+
+# 临时 / 备份
+*.bak*
+*.tmp
+*.log
+
+# OS
+.DS_Store
+Thumbs.db

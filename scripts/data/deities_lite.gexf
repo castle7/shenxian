@@ -1,0 +1,2816 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gexf xmlns="http://www.gexf.net/1.3"
+      xmlns:viz="http://www.gexf.net/1.3/viz"
+      version="1.3">
+  <graph mode="static" defaultedgetype="directed">
+    <attributes class="node">
+      <attribute id="faction" title="阵营" type="string"/>
+      <attribute id="niche" title="生态位" type="string"/>
+      <attribute id="time_tags" title="时间" type="string"/>
+      <attribute id="degree" title="度数" type="integer"/>
+    </attributes>
+    <attributes class="edge">
+      <attribute id="rel_type" title="关系类型" type="string"/>
+    </attributes>
+    <nodes count="198">
+    <node id="S010" label="伽蓝菩萨">
+      <attvalues>
+        <attvalue for="faction" value="佛"/>
+        <attvalue for="niche" value="L2|L4"/>
+        <attvalue for="time_tags" value="T历史|T节令"/>
+        <attvalue for="degree" value="2"/>
+      </attvalues>
+      <viz:color r="224" g="184" b="74"/>
+      <viz:size value="15.12"/>
+    </node>
+    <node id="S011" label="二郎神">
+      <attvalues>
+        <attvalue for="faction" value="民间"/>
+        <attvalue for="niche" value="L2"/>
+        <attvalue for="time_tags" value="T历史|T节令"/>
+        <attvalue for="degree" value="5"/>
+      </attvalues>
+      <viz:color r="88" g="166" b="255"/>
+      <viz:size value="20.88"/>
+    </node>
+    <node id="S013" label="王灵官">
+      <attvalues>
+        <attvalue for="faction" value="道"/>
+        <attvalue for="niche" value="L2"/>
+        <attvalue for="time_tags" value="T节令"/>
+        <attvalue for="degree" value="2"/>
+      </attvalues>
+      <viz:color r="77" g="184" b="184"/>
+      <viz:size value="15.12"/>
+    </node>
+    <node id="S015" label="六丁六甲">
+      <attvalues>
+        <attvalue for="faction" value="道"/>
+        <attvalue for="niche" value="L2"/>
+        <attvalue for="time_tags" value="—"/>
+        <attvalue for="degree" value="2"/>
+      </attvalues>
+      <viz:color r="77" g="184" b="184"/>
+      <viz:size value="15.12"/>
+    </node>
+    <node id="S016" label="哪吒">
+      <attvalues>
+        <attvalue for="faction" value="佛"/>
+        <attvalue for="niche" value="L2"/>
+        <attvalue for="time_tags" value="T节令"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="224" g="184" b="74"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S020" label="地藏王">
+      <attvalues>
+        <attvalue for="faction" value="冥"/>
+        <attvalue for="niche" value="L3"/>
+        <attvalue for="time_tags" value="T末世"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="155" g="89" b="182"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S022" label="东岳大帝">
+      <attvalues>
+        <attvalue for="faction" value="冥"/>
+        <attvalue for="niche" value="L1|L3"/>
+        <attvalue for="time_tags" value="T末世|T节令"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="155" g="89" b="182"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S023" label="十殿阎王">
+      <attvalues>
+        <attvalue for="faction" value="冥"/>
+        <attvalue for="niche" value="L3"/>
+        <attvalue for="time_tags" value="T末世"/>
+        <attvalue for="degree" value="3"/>
+      </attvalues>
+      <viz:color r="155" g="89" b="182"/>
+      <viz:size value="17.51"/>
+    </node>
+    <node id="S028" label="判官">
+      <attvalues>
+        <attvalue for="faction" value="冥"/>
+        <attvalue for="niche" value="L3"/>
+        <attvalue for="time_tags" value="T末世"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="155" g="89" b="182"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S040" label="观音">
+      <attvalues>
+        <attvalue for="faction" value="佛"/>
+        <attvalue for="niche" value="L1|L4"/>
+        <attvalue for="time_tags" value="T节令"/>
+        <attvalue for="degree" value="13"/>
+      </attvalues>
+      <viz:color r="224" g="184" b="74"/>
+      <viz:size value="27.91"/>
+    </node>
+    <node id="S041" label="财神">
+      <attvalues>
+        <attvalue for="faction" value="民间"/>
+        <attvalue for="niche" value="L4"/>
+        <attvalue for="time_tags" value="T节令"/>
+        <attvalue for="degree" value="3"/>
+      </attvalues>
+      <viz:color r="88" g="166" b="255"/>
+      <viz:size value="17.51"/>
+    </node>
+    <node id="S047" label="妈祖">
+      <attvalues>
+        <attvalue for="faction" value="民间"/>
+        <attvalue for="niche" value="L4"/>
+        <attvalue for="time_tags" value="T节令"/>
+        <attvalue for="degree" value="7"/>
+      </attvalues>
+      <viz:color r="88" g="166" b="255"/>
+      <viz:size value="23.27"/>
+    </node>
+    <node id="S050" label="太上老君">
+      <attvalues>
+        <attvalue for="faction" value="上古"/>
+        <attvalue for="niche" value="L1|L4|L5"/>
+        <attvalue for="time_tags" value="T创世|T历史|T节令"/>
+        <attvalue for="degree" value="6"/>
+      </attvalues>
+      <viz:color r="230" g="126" b="34"/>
+      <viz:size value="22.16"/>
+    </node>
+    <node id="S061" label="吕洞宾">
+      <attvalues>
+        <attvalue for="faction" value="民间"/>
+        <attvalue for="niche" value="L4|L5"/>
+        <attvalue for="time_tags" value="T历史|T节令"/>
+        <attvalue for="degree" value="2"/>
+      </attvalues>
+      <viz:color r="88" g="166" b="255"/>
+      <viz:size value="15.12"/>
+    </node>
+    <node id="S062" label="张道陵">
+      <attvalues>
+        <attvalue for="faction" value="上古"/>
+        <attvalue for="niche" value="L2|L5"/>
+        <attvalue for="time_tags" value="T历史|T节令"/>
+        <attvalue for="degree" value="7"/>
+      </attvalues>
+      <viz:color r="230" g="126" b="34"/>
+      <viz:size value="23.27"/>
+    </node>
+    <node id="S065" label="西王母">
+      <attvalues>
+        <attvalue for="faction" value="民间"/>
+        <attvalue for="niche" value="L1|L5"/>
+        <attvalue for="time_tags" value="T创世|T节令"/>
+        <attvalue for="degree" value="5"/>
+      </attvalues>
+      <viz:color r="88" g="166" b="255"/>
+      <viz:size value="20.88"/>
+    </node>
+    <node id="S066" label="葛洪">
+      <attvalues>
+        <attvalue for="faction" value="上古"/>
+        <attvalue for="niche" value="L4|L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="5"/>
+      </attvalues>
+      <viz:color r="230" g="126" b="34"/>
+      <viz:size value="20.88"/>
+    </node>
+    <node id="S067" label="许逊">
+      <attvalues>
+        <attvalue for="faction" value="上古"/>
+        <attvalue for="niche" value="L2|L5"/>
+        <attvalue for="time_tags" value="T历史|T节令"/>
+        <attvalue for="degree" value="7"/>
+      </attvalues>
+      <viz:color r="230" g="126" b="34"/>
+      <viz:size value="23.27"/>
+    </node>
+    <node id="S068" label="尹喜">
+      <attvalues>
+        <attvalue for="faction" value="上古"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="3"/>
+      </attvalues>
+      <viz:color r="230" g="126" b="34"/>
+      <viz:size value="17.51"/>
+    </node>
+    <node id="S069" label="木公">
+      <attvalues>
+        <attvalue for="faction" value="民间"/>
+        <attvalue for="niche" value="L1|L5"/>
+        <attvalue for="time_tags" value="T创世"/>
+        <attvalue for="degree" value="4"/>
+      </attvalues>
+      <viz:color r="88" g="166" b="255"/>
+      <viz:size value="19.36"/>
+    </node>
+    <node id="S071" label="赤松子">
+      <attvalues>
+        <attvalue for="faction" value="上古"/>
+        <attvalue for="niche" value="L2|L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="230" g="126" b="34"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S072" label="容成公">
+      <attvalues>
+        <attvalue for="faction" value="上古"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="2"/>
+      </attvalues>
+      <viz:color r="230" g="126" b="34"/>
+      <viz:size value="15.12"/>
+    </node>
+    <node id="S073" label="广成子">
+      <attvalues>
+        <attvalue for="faction" value="上古"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史|T节令"/>
+        <attvalue for="degree" value="2"/>
+      </attvalues>
+      <viz:color r="230" g="126" b="34"/>
+      <viz:size value="15.12"/>
+    </node>
+    <node id="S074" label="黄帝">
+      <attvalues>
+        <attvalue for="faction" value="上古"/>
+        <attvalue for="niche" value="L1|L5"/>
+        <attvalue for="time_tags" value="T创世|T历史"/>
+        <attvalue for="degree" value="6"/>
+      </attvalues>
+      <viz:color r="230" g="126" b="34"/>
+      <viz:size value="22.16"/>
+    </node>
+    <node id="S087" label="王子乔">
+      <attvalues>
+        <attvalue for="faction" value="上古"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="2"/>
+      </attvalues>
+      <viz:color r="230" g="126" b="34"/>
+      <viz:size value="15.12"/>
+    </node>
+    <node id="S092" label="亢仓子">
+      <attvalues>
+        <attvalue for="faction" value="上古"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="230" g="126" b="34"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S096" label="王伟玄">
+      <attvalues>
+        <attvalue for="faction" value="道"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="77" g="184" b="184"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S099" label="列子">
+      <attvalues>
+        <attvalue for="faction" value="上古"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="230" g="126" b="34"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S100" label="庄子">
+      <attvalues>
+        <attvalue for="faction" value="上古"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="230" g="126" b="34"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S107" label="宋伦">
+      <attvalues>
+        <attvalue for="faction" value="道"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="77" g="184" b="184"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S115" label="浮丘伯">
+      <attvalues>
+        <attvalue for="faction" value="道"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="77" g="184" b="184"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S117" label="皇太姥">
+      <attvalues>
+        <attvalue for="faction" value="民间"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T创世"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="88" g="166" b="255"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S123" label="黄石公">
+      <attvalues>
+        <attvalue for="faction" value="上古"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="2"/>
+      </attvalues>
+      <viz:color r="230" g="126" b="34"/>
+      <viz:size value="15.12"/>
+    </node>
+    <node id="S127" label="茅濛">
+      <attvalues>
+        <attvalue for="faction" value="道"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="77" g="184" b="184"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S129" label="萧史">
+      <attvalues>
+        <attvalue for="faction" value="上古"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="2"/>
+      </attvalues>
+      <viz:color r="230" g="126" b="34"/>
+      <viz:size value="15.12"/>
+    </node>
+    <node id="S130" label="弄玉">
+      <attvalues>
+        <attvalue for="faction" value="上古"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="2"/>
+      </attvalues>
+      <viz:color r="230" g="126" b="34"/>
+      <viz:size value="15.12"/>
+    </node>
+    <node id="S131" label="刘海蟾">
+      <attvalues>
+        <attvalue for="faction" value="民间"/>
+        <attvalue for="niche" value="L4|L5"/>
+        <attvalue for="time_tags" value="T历史|T节令"/>
+        <attvalue for="degree" value="5"/>
+      </attvalues>
+      <viz:color r="88" g="166" b="255"/>
+      <viz:size value="20.88"/>
+    </node>
+    <node id="S136" label="杜宇">
+      <attvalues>
+        <attvalue for="faction" value="民间"/>
+        <attvalue for="niche" value="L4|L5"/>
+        <attvalue for="time_tags" value="T历史|T节令"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="88" g="166" b="255"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S137" label="安期生">
+      <attvalues>
+        <attvalue for="faction" value="上古"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="2"/>
+      </attvalues>
+      <viz:color r="230" g="126" b="34"/>
+      <viz:size value="15.12"/>
+    </node>
+    <node id="S138" label="河上公">
+      <attvalues>
+        <attvalue for="faction" value="上古"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="3"/>
+      </attvalues>
+      <viz:color r="230" g="126" b="34"/>
+      <viz:size value="17.51"/>
+    </node>
+    <node id="S142" label="武夷君">
+      <attvalues>
+        <attvalue for="faction" value="民间"/>
+        <attvalue for="niche" value="L4|L5"/>
+        <attvalue for="time_tags" value="T历史|T节令"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="88" g="166" b="255"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S143" label="茅盈">
+      <attvalues>
+        <attvalue for="faction" value="上古"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="8"/>
+      </attvalues>
+      <viz:color r="230" g="126" b="34"/>
+      <viz:size value="24.24"/>
+    </node>
+    <node id="S144" label="茅固">
+      <attvalues>
+        <attvalue for="faction" value="上古"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="3"/>
+      </attvalues>
+      <viz:color r="230" g="126" b="34"/>
+      <viz:size value="17.51"/>
+    </node>
+    <node id="S145" label="茅衷">
+      <attvalues>
+        <attvalue for="faction" value="上古"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="3"/>
+      </attvalues>
+      <viz:color r="230" g="126" b="34"/>
+      <viz:size value="17.51"/>
+    </node>
+    <node id="S154" label="刘安">
+      <attvalues>
+        <attvalue for="faction" value="上古"/>
+        <attvalue for="niche" value="L4|L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="2"/>
+      </attvalues>
+      <viz:color r="230" g="126" b="34"/>
+      <viz:size value="15.12"/>
+    </node>
+    <node id="S155" label="八公">
+      <attvalues>
+        <attvalue for="faction" value="上古"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="2"/>
+      </attvalues>
+      <viz:color r="230" g="126" b="34"/>
+      <viz:size value="15.12"/>
+    </node>
+    <node id="S168" label="医神华佗">
+      <attvalues>
+        <attvalue for="faction" value="民间"/>
+        <attvalue for="niche" value="L4"/>
+        <attvalue for="time_tags" value="T节令"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="88" g="166" b="255"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S174" label="送子观音">
+      <attvalues>
+        <attvalue for="faction" value="佛"/>
+        <attvalue for="niche" value="L1|L4"/>
+        <attvalue for="time_tags" value="T节令"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="224" g="184" b="74"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S195" label="后土皇地祇">
+      <attvalues>
+        <attvalue for="faction" value="民间"/>
+        <attvalue for="niche" value="L1"/>
+        <attvalue for="time_tags" value="T创世"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="88" g="166" b="255"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S208" label="浮丘公">
+      <attvalues>
+        <attvalue for="faction" value="上古"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="3"/>
+      </attvalues>
+      <viz:color r="230" g="126" b="34"/>
+      <viz:size value="17.51"/>
+    </node>
+    <node id="S214" label="左慈">
+      <attvalues>
+        <attvalue for="faction" value="上古"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="3"/>
+      </attvalues>
+      <viz:color r="230" g="126" b="34"/>
+      <viz:size value="17.51"/>
+    </node>
+    <node id="S215" label="葛玄">
+      <attvalues>
+        <attvalue for="faction" value="上古"/>
+        <attvalue for="niche" value="L2|L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="4"/>
+      </attvalues>
+      <viz:color r="230" g="126" b="34"/>
+      <viz:size value="19.36"/>
+    </node>
+    <node id="S216" label="郑隐">
+      <attvalues>
+        <attvalue for="faction" value="上古"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="4"/>
+      </attvalues>
+      <viz:color r="230" g="126" b="34"/>
+      <viz:size value="19.36"/>
+    </node>
+    <node id="S217" label="陶弘景">
+      <attvalues>
+        <attvalue for="faction" value="上古"/>
+        <attvalue for="niche" value="L4|L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="4"/>
+      </attvalues>
+      <viz:color r="230" g="126" b="34"/>
+      <viz:size value="19.36"/>
+    </node>
+    <node id="S218" label="寇谦之">
+      <attvalues>
+        <attvalue for="faction" value="上古"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="3"/>
+      </attvalues>
+      <viz:color r="230" g="126" b="34"/>
+      <viz:size value="17.51"/>
+    </node>
+    <node id="S219" label="陆修静">
+      <attvalues>
+        <attvalue for="faction" value="上古"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="230" g="126" b="34"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S220" label="司马承祯">
+      <attvalues>
+        <attvalue for="faction" value="上古"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="230" g="126" b="34"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S223" label="陈抟">
+      <attvalues>
+        <attvalue for="faction" value="上古"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="230" g="126" b="34"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S224" label="张伯端">
+      <attvalues>
+        <attvalue for="faction" value="道"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="3"/>
+      </attvalues>
+      <viz:color r="77" g="184" b="184"/>
+      <viz:size value="17.51"/>
+    </node>
+    <node id="S225" label="王重阳">
+      <attvalues>
+        <attvalue for="faction" value="上古"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="17"/>
+      </attvalues>
+      <viz:color r="230" g="126" b="34"/>
+      <viz:size value="30.00"/>
+    </node>
+    <node id="S226" label="丘处机">
+      <attvalues>
+        <attvalue for="faction" value="上古"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="2"/>
+      </attvalues>
+      <viz:color r="230" g="126" b="34"/>
+      <viz:size value="15.12"/>
+    </node>
+    <node id="S227" label="白玉蟾">
+      <attvalues>
+        <attvalue for="faction" value="道"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="2"/>
+      </attvalues>
+      <viz:color r="77" g="184" b="184"/>
+      <viz:size value="15.12"/>
+    </node>
+    <node id="S228" label="孙不二">
+      <attvalues>
+        <attvalue for="faction" value="道"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="3"/>
+      </attvalues>
+      <viz:color r="77" g="184" b="184"/>
+      <viz:size value="17.51"/>
+    </node>
+    <node id="S283" label="紫微北极大帝">
+      <attvalues>
+        <attvalue for="faction" value="道"/>
+        <attvalue for="niche" value="L1"/>
+        <attvalue for="time_tags" value="T创世"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="77" g="184" b="184"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S289" label="斗姆元君">
+      <attvalues>
+        <attvalue for="faction" value="道"/>
+        <attvalue for="niche" value="L1|L2"/>
+        <attvalue for="time_tags" value="T创世"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="77" g="184" b="184"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S290" label="东极青华大帝">
+      <attvalues>
+        <attvalue for="faction" value="道"/>
+        <attvalue for="niche" value="L1|L3"/>
+        <attvalue for="time_tags" value="T末世"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="77" g="184" b="184"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S298" label="千里眼">
+      <attvalues>
+        <attvalue for="faction" value="民间"/>
+        <attvalue for="niche" value="L2|L4"/>
+        <attvalue for="time_tags" value="T节令"/>
+        <attvalue for="degree" value="2"/>
+      </attvalues>
+      <viz:color r="88" g="166" b="255"/>
+      <viz:size value="15.12"/>
+    </node>
+    <node id="S299" label="顺风耳">
+      <attvalues>
+        <attvalue for="faction" value="民间"/>
+        <attvalue for="niche" value="L2|L4"/>
+        <attvalue for="time_tags" value="T节令"/>
+        <attvalue for="degree" value="2"/>
+      </attvalues>
+      <viz:color r="88" g="166" b="255"/>
+      <viz:size value="15.12"/>
+    </node>
+    <node id="S306" label="萨守坚">
+      <attvalues>
+        <attvalue for="faction" value="道"/>
+        <attvalue for="niche" value="L2|L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="4"/>
+      </attvalues>
+      <viz:color r="77" g="184" b="184"/>
+      <viz:size value="19.36"/>
+    </node>
+    <node id="S307" label="张虚靖">
+      <attvalues>
+        <attvalue for="faction" value="上古"/>
+        <attvalue for="niche" value="L2|L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="2"/>
+      </attvalues>
+      <viz:color r="230" g="126" b="34"/>
+      <viz:size value="15.12"/>
+    </node>
+    <node id="S309" label="黄巾力士">
+      <attvalues>
+        <attvalue for="faction" value="民间"/>
+        <attvalue for="niche" value="L2"/>
+        <attvalue for="time_tags" value="T节令"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="88" g="166" b="255"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S313" label="二郎神部将">
+      <attvalues>
+        <attvalue for="faction" value="民间"/>
+        <attvalue for="niche" value="L2"/>
+        <attvalue for="time_tags" value="T节令"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="88" g="166" b="255"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S337" label="汉钟离">
+      <attvalues>
+        <attvalue for="faction" value="民间"/>
+        <attvalue for="niche" value="L4|L5"/>
+        <attvalue for="time_tags" value="T历史|T节令"/>
+        <attvalue for="degree" value="8"/>
+      </attvalues>
+      <viz:color r="88" g="166" b="255"/>
+      <viz:size value="24.24"/>
+    </node>
+    <node id="S338" label="八仙师承">
+      <attvalues>
+        <attvalue for="faction" value="道"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="3"/>
+      </attvalues>
+      <viz:color r="77" g="184" b="184"/>
+      <viz:size value="17.51"/>
+    </node>
+    <node id="S339" label="铁拐李">
+      <attvalues>
+        <attvalue for="faction" value="民间"/>
+        <attvalue for="niche" value="L4|L5"/>
+        <attvalue for="time_tags" value="T历史|T节令"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="88" g="166" b="255"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S340" label="韩湘子">
+      <attvalues>
+        <attvalue for="faction" value="民间"/>
+        <attvalue for="niche" value="L4|L5"/>
+        <attvalue for="time_tags" value="T历史|T节令"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="88" g="166" b="255"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S341" label="曹国舅">
+      <attvalues>
+        <attvalue for="faction" value="民间"/>
+        <attvalue for="niche" value="L4|L5"/>
+        <attvalue for="time_tags" value="T历史|T节令"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="88" g="166" b="255"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S342" label="蓝采和">
+      <attvalues>
+        <attvalue for="faction" value="民间"/>
+        <attvalue for="niche" value="L4|L5"/>
+        <attvalue for="time_tags" value="T历史|T节令"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="88" g="166" b="255"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S343" label="何仙姑">
+      <attvalues>
+        <attvalue for="faction" value="民间"/>
+        <attvalue for="niche" value="L4|L5"/>
+        <attvalue for="time_tags" value="T历史|T节令"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="88" g="166" b="255"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S347" label="全真七子">
+      <attvalues>
+        <attvalue for="faction" value="上古"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="230" g="126" b="34"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S357" label="关平">
+      <attvalues>
+        <attvalue for="faction" value="民间"/>
+        <attvalue for="niche" value="L2|L4"/>
+        <attvalue for="time_tags" value="T节令"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="88" g="166" b="255"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S358" label="周仓">
+      <attvalues>
+        <attvalue for="faction" value="民间"/>
+        <attvalue for="niche" value="L2|L4"/>
+        <attvalue for="time_tags" value="T节令"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="88" g="166" b="255"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S360" label="嫘祖">
+      <attvalues>
+        <attvalue for="faction" value="民间"/>
+        <attvalue for="niche" value="L4"/>
+        <attvalue for="time_tags" value="T节令"/>
+        <attvalue for="degree" value="2"/>
+      </attvalues>
+      <viz:color r="88" g="166" b="255"/>
+      <viz:size value="15.12"/>
+    </node>
+    <node id="S372" label="妈祖部将">
+      <attvalues>
+        <attvalue for="faction" value="民间"/>
+        <attvalue for="niche" value="L4"/>
+        <attvalue for="time_tags" value="T节令"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="88" g="166" b="255"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S373" label="财神部属">
+      <attvalues>
+        <attvalue for="faction" value="民间"/>
+        <attvalue for="niche" value="L4"/>
+        <attvalue for="time_tags" value="T节令"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="88" g="166" b="255"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S374" label="招财童子">
+      <attvalues>
+        <attvalue for="faction" value="民间"/>
+        <attvalue for="niche" value="L4"/>
+        <attvalue for="time_tags" value="T节令"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="88" g="166" b="255"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S375" label="进宝童子">
+      <attvalues>
+        <attvalue for="faction" value="民间"/>
+        <attvalue for="niche" value="L4"/>
+        <attvalue for="time_tags" value="T节令"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="88" g="166" b="255"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S408" label="南宗五祖">
+      <attvalues>
+        <attvalue for="faction" value="道"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="77" g="184" b="184"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S410" label="南宗祖师">
+      <attvalues>
+        <attvalue for="faction" value="道"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="77" g="184" b="184"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S413" label="马钰">
+      <attvalues>
+        <attvalue for="faction" value="上古"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="3"/>
+      </attvalues>
+      <viz:color r="230" g="126" b="34"/>
+      <viz:size value="17.51"/>
+    </node>
+    <node id="S414" label="谭处端">
+      <attvalues>
+        <attvalue for="faction" value="上古"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="2"/>
+      </attvalues>
+      <viz:color r="230" g="126" b="34"/>
+      <viz:size value="15.12"/>
+    </node>
+    <node id="S415" label="刘处玄">
+      <attvalues>
+        <attvalue for="faction" value="上古"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="2"/>
+      </attvalues>
+      <viz:color r="230" g="126" b="34"/>
+      <viz:size value="15.12"/>
+    </node>
+    <node id="S416" label="王处一">
+      <attvalues>
+        <attvalue for="faction" value="上古"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="2"/>
+      </attvalues>
+      <viz:color r="230" g="126" b="34"/>
+      <viz:size value="15.12"/>
+    </node>
+    <node id="S417" label="郝大通">
+      <attvalues>
+        <attvalue for="faction" value="上古"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="2"/>
+      </attvalues>
+      <viz:color r="230" g="126" b="34"/>
+      <viz:size value="15.12"/>
+    </node>
+    <node id="S422" label="神农">
+      <attvalues>
+        <attvalue for="faction" value="民间"/>
+        <attvalue for="niche" value="L1"/>
+        <attvalue for="time_tags" value="T创世"/>
+        <attvalue for="degree" value="2"/>
+      </attvalues>
+      <viz:color r="88" g="166" b="255"/>
+      <viz:size value="15.12"/>
+    </node>
+    <node id="S517" label="嫦娥">
+      <attvalues>
+        <attvalue for="faction" value="民间"/>
+        <attvalue for="niche" value="L4|L5"/>
+        <attvalue for="time_tags" value="T节令"/>
+        <attvalue for="degree" value="2"/>
+      </attvalues>
+      <viz:color r="88" g="166" b="255"/>
+      <viz:size value="15.12"/>
+    </node>
+    <node id="S518" label="后羿">
+      <attvalues>
+        <attvalue for="faction" value="上古"/>
+        <attvalue for="niche" value="L4|L5"/>
+        <attvalue for="time_tags" value="T节令"/>
+        <attvalue for="degree" value="2"/>
+      </attvalues>
+      <viz:color r="230" g="126" b="34"/>
+      <viz:size value="15.12"/>
+    </node>
+    <node id="S526" label="太阴星君">
+      <attvalues>
+        <attvalue for="faction" value="民间"/>
+        <attvalue for="niche" value="L2"/>
+        <attvalue for="time_tags" value="T节令"/>
+        <attvalue for="degree" value="2"/>
+      </attvalues>
+      <viz:color r="88" g="166" b="255"/>
+      <viz:size value="15.12"/>
+    </node>
+    <node id="S527" label="太阳星君">
+      <attvalues>
+        <attvalue for="faction" value="民间"/>
+        <attvalue for="niche" value="L2"/>
+        <attvalue for="time_tags" value="T节令"/>
+        <attvalue for="degree" value="2"/>
+      </attvalues>
+      <viz:color r="88" g="166" b="255"/>
+      <viz:size value="15.12"/>
+    </node>
+    <node id="S561" label="雷神">
+      <attvalues>
+        <attvalue for="faction" value="民间"/>
+        <attvalue for="niche" value="L2"/>
+        <attvalue for="time_tags" value="T节令"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="88" g="166" b="255"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S563" label="电母">
+      <attvalues>
+        <attvalue for="faction" value="民间"/>
+        <attvalue for="niche" value="L2"/>
+        <attvalue for="time_tags" value="T节令"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="88" g="166" b="255"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S567" label="骊山老母">
+      <attvalues>
+        <attvalue for="faction" value="民间"/>
+        <attvalue for="niche" value="L1|L5"/>
+        <attvalue for="time_tags" value="T创世|T历史|T节令"/>
+        <attvalue for="degree" value="2"/>
+      </attvalues>
+      <viz:color r="88" g="166" b="255"/>
+      <viz:size value="15.12"/>
+    </node>
+    <node id="S585" label="李筌">
+      <attvalues>
+        <attvalue for="faction" value="上古"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="2"/>
+      </attvalues>
+      <viz:color r="230" g="126" b="34"/>
+      <viz:size value="15.12"/>
+    </node>
+    <node id="S610" label="王褒">
+      <attvalues>
+        <attvalue for="faction" value="上古"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="230" g="126" b="34"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S662" label="卫叔卿">
+      <attvalues>
+        <attvalue for="faction" value="上古"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="2"/>
+      </attvalues>
+      <viz:color r="230" g="126" b="34"/>
+      <viz:size value="15.12"/>
+    </node>
+    <node id="S663" label="卫度世">
+      <attvalues>
+        <attvalue for="faction" value="上古"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="2"/>
+      </attvalues>
+      <viz:color r="230" g="126" b="34"/>
+      <viz:size value="15.12"/>
+    </node>
+    <node id="S666" label="阴长生">
+      <attvalues>
+        <attvalue for="faction" value="上古"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="2"/>
+      </attvalues>
+      <viz:color r="230" g="126" b="34"/>
+      <viz:size value="15.12"/>
+    </node>
+    <node id="S667" label="马明生">
+      <attvalues>
+        <attvalue for="faction" value="上古"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="2"/>
+      </attvalues>
+      <viz:color r="230" g="126" b="34"/>
+      <viz:size value="15.12"/>
+    </node>
+    <node id="S669" label="王长">
+      <attvalues>
+        <attvalue for="faction" value="上古"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="2"/>
+      </attvalues>
+      <viz:color r="230" g="126" b="34"/>
+      <viz:size value="15.12"/>
+    </node>
+    <node id="S670" label="赵昇">
+      <attvalues>
+        <attvalue for="faction" value="上古"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="2"/>
+      </attvalues>
+      <viz:color r="230" g="126" b="34"/>
+      <viz:size value="15.12"/>
+    </node>
+    <node id="S672" label="王远">
+      <attvalues>
+        <attvalue for="faction" value="上古"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="2"/>
+      </attvalues>
+      <viz:color r="230" g="126" b="34"/>
+      <viz:size value="15.12"/>
+    </node>
+    <node id="S673" label="蔡经">
+      <attvalues>
+        <attvalue for="faction" value="上古"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="2"/>
+      </attvalues>
+      <viz:color r="230" g="126" b="34"/>
+      <viz:size value="15.12"/>
+    </node>
+    <node id="S674" label="董奉">
+      <attvalues>
+        <attvalue for="faction" value="上古"/>
+        <attvalue for="niche" value="L4|L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="230" g="126" b="34"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S677" label="张鲁">
+      <attvalues>
+        <attvalue for="faction" value="上古"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="230" g="126" b="34"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S693" label="陈安世">
+      <attvalues>
+        <attvalue for="faction" value="道"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="77" g="184" b="184"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S694" label="庄伯微">
+      <attvalues>
+        <attvalue for="faction" value="道"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="77" g="184" b="184"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S698" label="刘根">
+      <attvalues>
+        <attvalue for="faction" value="道"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="77" g="184" b="184"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S711" label="钟离简">
+      <attvalues>
+        <attvalue for="faction" value="道"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="77" g="184" b="184"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S719" label="黄初平">
+      <attvalues>
+        <attvalue for="faction" value="民间"/>
+        <attvalue for="niche" value="L4|L5"/>
+        <attvalue for="time_tags" value="T历史|T节令"/>
+        <attvalue for="degree" value="2"/>
+      </attvalues>
+      <viz:color r="88" g="166" b="255"/>
+      <viz:size value="15.12"/>
+    </node>
+    <node id="S720" label="黄初起">
+      <attvalues>
+        <attvalue for="faction" value="道"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="2"/>
+      </attvalues>
+      <viz:color r="77" g="184" b="184"/>
+      <viz:size value="15.12"/>
+    </node>
+    <node id="S721" label="兰公">
+      <attvalues>
+        <attvalue for="faction" value="道"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="2"/>
+      </attvalues>
+      <viz:color r="77" g="184" b="184"/>
+      <viz:size value="15.12"/>
+    </node>
+    <node id="S722" label="谌姆">
+      <attvalues>
+        <attvalue for="faction" value="道"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="4"/>
+      </attvalues>
+      <viz:color r="77" g="184" b="184"/>
+      <viz:size value="19.36"/>
+    </node>
+    <node id="S723" label="费长房">
+      <attvalues>
+        <attvalue for="faction" value="上古"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="2"/>
+      </attvalues>
+      <viz:color r="230" g="126" b="34"/>
+      <viz:size value="15.12"/>
+    </node>
+    <node id="S724" label="壶公">
+      <attvalues>
+        <attvalue for="faction" value="道"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="2"/>
+      </attvalues>
+      <viz:color r="77" g="184" b="184"/>
+      <viz:size value="15.12"/>
+    </node>
+    <node id="S727" label="施岑">
+      <attvalues>
+        <attvalue for="faction" value="上古"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="230" g="126" b="34"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S728" label="甘戟">
+      <attvalues>
+        <attvalue for="faction" value="上古"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="230" g="126" b="34"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S729" label="肝烈">
+      <attvalues>
+        <attvalue for="faction" value="上古"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="230" g="126" b="34"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S730" label="吴猛">
+      <attvalues>
+        <attvalue for="faction" value="上古"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="230" g="126" b="34"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S731" label="吴彩鸾">
+      <attvalues>
+        <attvalue for="faction" value="上古"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="2"/>
+      </attvalues>
+      <viz:color r="230" g="126" b="34"/>
+      <viz:size value="15.12"/>
+    </node>
+    <node id="S732" label="文箫">
+      <attvalues>
+        <attvalue for="faction" value="道"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="2"/>
+      </attvalues>
+      <viz:color r="77" g="184" b="184"/>
+      <viz:size value="15.12"/>
+    </node>
+    <node id="S734" label="鲍靓">
+      <attvalues>
+        <attvalue for="faction" value="上古"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="3"/>
+      </attvalues>
+      <viz:color r="230" g="126" b="34"/>
+      <viz:size value="17.51"/>
+    </node>
+    <node id="S735" label="鲍姑">
+      <attvalues>
+        <attvalue for="faction" value="上古"/>
+        <attvalue for="niche" value="L4|L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="4"/>
+      </attvalues>
+      <viz:color r="230" g="126" b="34"/>
+      <viz:size value="19.36"/>
+    </node>
+    <node id="S742" label="许迈">
+      <attvalues>
+        <attvalue for="faction" value="上古"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="2"/>
+      </attvalues>
+      <viz:color r="230" g="126" b="34"/>
+      <viz:size value="15.12"/>
+    </node>
+    <node id="S743" label="许穆">
+      <attvalues>
+        <attvalue for="faction" value="上古"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="2"/>
+      </attvalues>
+      <viz:color r="230" g="126" b="34"/>
+      <viz:size value="15.12"/>
+    </node>
+    <node id="S744" label="许翙">
+      <attvalues>
+        <attvalue for="faction" value="上古"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="230" g="126" b="34"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S745" label="刘纲">
+      <attvalues>
+        <attvalue for="faction" value="道"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="3"/>
+      </attvalues>
+      <viz:color r="77" g="184" b="184"/>
+      <viz:size value="17.51"/>
+    </node>
+    <node id="S746" label="樊夫人">
+      <attvalues>
+        <attvalue for="faction" value="道"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="2"/>
+      </attvalues>
+      <viz:color r="77" g="184" b="184"/>
+      <viz:size value="15.12"/>
+    </node>
+    <node id="S747" label="东陵圣母">
+      <attvalues>
+        <attvalue for="faction" value="民间"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史|T节令"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="88" g="166" b="255"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S749" label="孟钦">
+      <attvalues>
+        <attvalue for="faction" value="上古"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="2"/>
+      </attvalues>
+      <viz:color r="230" g="126" b="34"/>
+      <viz:size value="15.12"/>
+    </node>
+    <node id="S750" label="范豹">
+      <attvalues>
+        <attvalue for="faction" value="上古"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="3"/>
+      </attvalues>
+      <viz:color r="230" g="126" b="34"/>
+      <viz:size value="17.51"/>
+    </node>
+    <node id="S751" label="陈志">
+      <attvalues>
+        <attvalue for="faction" value="道"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="2"/>
+      </attvalues>
+      <viz:color r="77" g="184" b="184"/>
+      <viz:size value="15.12"/>
+    </node>
+    <node id="S753" label="王玄甫">
+      <attvalues>
+        <attvalue for="faction" value="上古"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="2"/>
+      </attvalues>
+      <viz:color r="230" g="126" b="34"/>
+      <viz:size value="15.12"/>
+    </node>
+    <node id="S754" label="邓伯元">
+      <attvalues>
+        <attvalue for="faction" value="上古"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="3"/>
+      </attvalues>
+      <viz:color r="230" g="126" b="34"/>
+      <viz:size value="17.51"/>
+    </node>
+    <node id="S756" label="马俭">
+      <attvalues>
+        <attvalue for="faction" value="道"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="2"/>
+      </attvalues>
+      <viz:color r="77" g="184" b="184"/>
+      <viz:size value="15.12"/>
+    </node>
+    <node id="S757" label="孙彻">
+      <attvalues>
+        <attvalue for="faction" value="道"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="2"/>
+      </attvalues>
+      <viz:color r="77" g="184" b="184"/>
+      <viz:size value="15.12"/>
+    </node>
+    <node id="S761" label="麻衣子">
+      <attvalues>
+        <attvalue for="faction" value="上古"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="2"/>
+      </attvalues>
+      <viz:color r="230" g="126" b="34"/>
+      <viz:size value="15.12"/>
+    </node>
+    <node id="S762" label="列仙全传卷五·十二龙">
+      <attvalues>
+        <attvalue for="faction" value="道"/>
+        <attvalue for="niche" value="L2"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="2"/>
+      </attvalues>
+      <viz:color r="77" g="184" b="184"/>
+      <viz:size value="15.12"/>
+    </node>
+    <node id="S768" label="桓闿">
+      <attvalues>
+        <attvalue for="faction" value="道"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="2"/>
+      </attvalues>
+      <viz:color r="77" g="184" b="184"/>
+      <viz:size value="15.12"/>
+    </node>
+    <node id="S770" label="成功兴">
+      <attvalues>
+        <attvalue for="faction" value="道"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="2"/>
+      </attvalues>
+      <viz:color r="77" g="184" b="184"/>
+      <viz:size value="15.12"/>
+    </node>
+    <node id="S771" label="韦节">
+      <attvalues>
+        <attvalue for="faction" value="道"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="2"/>
+      </attvalues>
+      <viz:color r="77" g="184" b="184"/>
+      <viz:size value="15.12"/>
+    </node>
+    <node id="S773" label="王知远">
+      <attvalues>
+        <attvalue for="faction" value="上古"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="230" g="126" b="34"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S778" label="韦昉">
+      <attvalues>
+        <attvalue for="faction" value="道"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="2"/>
+      </attvalues>
+      <viz:color r="77" g="184" b="184"/>
+      <viz:size value="15.12"/>
+    </node>
+    <node id="S779" label="龙女">
+      <attvalues>
+        <attvalue for="faction" value="佛"/>
+        <attvalue for="niche" value="L2"/>
+        <attvalue for="time_tags" value="T创世|T历史"/>
+        <attvalue for="degree" value="2"/>
+      </attvalues>
+      <viz:color r="224" g="184" b="74"/>
+      <viz:size value="15.12"/>
+    </node>
+    <node id="S783" label="杨羲">
+      <attvalues>
+        <attvalue for="faction" value="道"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="77" g="184" b="184"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S785" label="王延">
+      <attvalues>
+        <attvalue for="faction" value="道"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="2"/>
+      </attvalues>
+      <viz:color r="77" g="184" b="184"/>
+      <viz:size value="15.12"/>
+    </node>
+    <node id="S786" label="焦旷真人">
+      <attvalues>
+        <attvalue for="faction" value="道"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="2"/>
+      </attvalues>
+      <viz:color r="77" g="184" b="184"/>
+      <viz:size value="15.12"/>
+    </node>
+    <node id="S800" label="匡智">
+      <attvalues>
+        <attvalue for="faction" value="道"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="2"/>
+      </attvalues>
+      <viz:color r="77" g="184" b="184"/>
+      <viz:size value="15.12"/>
+    </node>
+    <node id="S801" label="匡大郎">
+      <attvalues>
+        <attvalue for="faction" value="道"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="2"/>
+      </attvalues>
+      <viz:color r="77" g="184" b="184"/>
+      <viz:size value="15.12"/>
+    </node>
+    <node id="S918" label="彭耜">
+      <attvalues>
+        <attvalue for="faction" value="道"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="77" g="184" b="184"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S993" label="长桑公子">
+      <attvalues>
+        <attvalue for="faction" value="上古"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="230" g="126" b="34"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S1315" label="圣观音">
+      <attvalues>
+        <attvalue for="faction" value="佛"/>
+        <attvalue for="niche" value="L1"/>
+        <attvalue for="time_tags" value="T创世"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="224" g="184" b="74"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S1316" label="千手千眼观音">
+      <attvalues>
+        <attvalue for="faction" value="佛"/>
+        <attvalue for="niche" value="L1|L4"/>
+        <attvalue for="time_tags" value="T创世|T节令"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="224" g="184" b="74"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S1317" label="十一面观音">
+      <attvalues>
+        <attvalue for="faction" value="佛"/>
+        <attvalue for="niche" value="L1"/>
+        <attvalue for="time_tags" value="T创世"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="224" g="184" b="74"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S1318" label="不空羂索观音">
+      <attvalues>
+        <attvalue for="faction" value="佛"/>
+        <attvalue for="niche" value="L1"/>
+        <attvalue for="time_tags" value="T创世"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="224" g="184" b="74"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S1319" label="马头观音">
+      <attvalues>
+        <attvalue for="faction" value="佛"/>
+        <attvalue for="niche" value="L1"/>
+        <attvalue for="time_tags" value="T创世"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="224" g="184" b="74"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S1320" label="如意轮观音">
+      <attvalues>
+        <attvalue for="faction" value="佛"/>
+        <attvalue for="niche" value="L1"/>
+        <attvalue for="time_tags" value="T创世"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="224" g="184" b="74"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S1321" label="准胝观音">
+      <attvalues>
+        <attvalue for="faction" value="佛"/>
+        <attvalue for="niche" value="L1|L4"/>
+        <attvalue for="time_tags" value="T创世|T节令"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="224" g="184" b="74"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S1322" label="数珠手观音">
+      <attvalues>
+        <attvalue for="faction" value="佛"/>
+        <attvalue for="niche" value="L1"/>
+        <attvalue for="time_tags" value="T创世"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="224" g="184" b="74"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S1323" label="水月观音">
+      <attvalues>
+        <attvalue for="faction" value="佛"/>
+        <attvalue for="niche" value="L1"/>
+        <attvalue for="time_tags" value="T创世"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="224" g="184" b="74"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S1324" label="马郎妇观音">
+      <attvalues>
+        <attvalue for="faction" value="佛"/>
+        <attvalue for="niche" value="L1"/>
+        <attvalue for="time_tags" value="T创世"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="224" g="184" b="74"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S1325" label="杨枝观音">
+      <attvalues>
+        <attvalue for="faction" value="佛"/>
+        <attvalue for="niche" value="L1"/>
+        <attvalue for="time_tags" value="T创世"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="224" g="184" b="74"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S1326" label="白衣观音">
+      <attvalues>
+        <attvalue for="faction" value="佛"/>
+        <attvalue for="niche" value="L1"/>
+        <attvalue for="time_tags" value="T创世"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="224" g="184" b="74"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S1387" label="善无畏">
+      <attvalues>
+        <attvalue for="faction" value="佛"/>
+        <attvalue for="niche" value="L4|L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="224" g="184" b="74"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S1491" label="情鬼部">
+      <attvalues>
+        <attvalue for="faction" value="冥"/>
+        <attvalue for="niche" value="L6"/>
+        <attvalue for="time_tags" value="T末世"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="155" g="89" b="182"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S1553" label="金刚智">
+      <attvalues>
+        <attvalue for="faction" value="佛"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="2"/>
+      </attvalues>
+      <viz:color r="224" g="184" b="74"/>
+      <viz:size value="15.12"/>
+    </node>
+    <node id="S1554" label="不空">
+      <attvalues>
+        <attvalue for="faction" value="佛"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="224" g="184" b="74"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S1555" label="一行">
+      <attvalues>
+        <attvalue for="faction" value="佛"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="2"/>
+      </attvalues>
+      <viz:color r="224" g="184" b="74"/>
+      <viz:size value="15.12"/>
+    </node>
+    <node id="S1559" label="情债鬼">
+      <attvalues>
+        <attvalue for="faction" value="冥"/>
+        <attvalue for="niche" value="L6"/>
+        <attvalue for="time_tags" value="T末世"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="155" g="89" b="182"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S1599" label="青山王">
+      <attvalues>
+        <attvalue for="faction" value="民间"/>
+        <attvalue for="niche" value="L4"/>
+        <attvalue for="time_tags" value="T节令"/>
+        <attvalue for="degree" value="2"/>
+      </attvalues>
+      <viz:color r="88" g="166" b="255"/>
+      <viz:size value="15.12"/>
+    </node>
+    <node id="S1600" label="法主公">
+      <attvalues>
+        <attvalue for="faction" value="民间"/>
+        <attvalue for="niche" value="L2|L4"/>
+        <attvalue for="time_tags" value="T节令"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="88" g="166" b="255"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S1601" label="有应公">
+      <attvalues>
+        <attvalue for="faction" value="冥"/>
+        <attvalue for="niche" value="L3|L4"/>
+        <attvalue for="time_tags" value="T节令"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="155" g="89" b="182"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S1602" label="地基主">
+      <attvalues>
+        <attvalue for="faction" value="民间"/>
+        <attvalue for="niche" value="L4"/>
+        <attvalue for="time_tags" value="T节令"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="88" g="166" b="255"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S1603" label="龙神">
+      <attvalues>
+        <attvalue for="faction" value="民间"/>
+        <attvalue for="niche" value="L4"/>
+        <attvalue for="time_tags" value="T节令"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="88" g="166" b="255"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S1604" label="田神">
+      <attvalues>
+        <attvalue for="faction" value="民间"/>
+        <attvalue for="niche" value="L4"/>
+        <attvalue for="time_tags" value="T节令"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="88" g="166" b="255"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S1605" label="谷神">
+      <attvalues>
+        <attvalue for="faction" value="民间"/>
+        <attvalue for="niche" value="L4"/>
+        <attvalue for="time_tags" value="T节令"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="88" g="166" b="255"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S1811" label="妈祖部将千里眼">
+      <attvalues>
+        <attvalue for="faction" value="民间"/>
+        <attvalue for="niche" value="L4"/>
+        <attvalue for="time_tags" value="T节令"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="88" g="166" b="255"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S1812" label="妈祖部将顺风耳">
+      <attvalues>
+        <attvalue for="faction" value="民间"/>
+        <attvalue for="niche" value="L4"/>
+        <attvalue for="time_tags" value="T节令"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="88" g="166" b="255"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S2071" label="灵安尊王妃">
+      <attvalues>
+        <attvalue for="faction" value="民间"/>
+        <attvalue for="niche" value="L4"/>
+        <attvalue for="time_tags" value="T节令"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="88" g="166" b="255"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S2074" label="青山王夫人">
+      <attvalues>
+        <attvalue for="faction" value="民间"/>
+        <attvalue for="niche" value="L4"/>
+        <attvalue for="time_tags" value="T节令"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="88" g="166" b="255"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S2075" label="法主公夫人">
+      <attvalues>
+        <attvalue for="faction" value="民间"/>
+        <attvalue for="niche" value="L4"/>
+        <attvalue for="time_tags" value="T节令"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="88" g="166" b="255"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S2076" label="有应公夫人">
+      <attvalues>
+        <attvalue for="faction" value="冥"/>
+        <attvalue for="niche" value="L3|L4"/>
+        <attvalue for="time_tags" value="T节令"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="155" g="89" b="182"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S2077" label="地基主夫人">
+      <attvalues>
+        <attvalue for="faction" value="民间"/>
+        <attvalue for="niche" value="L4"/>
+        <attvalue for="time_tags" value="T节令"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="88" g="166" b="255"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S2078" label="龙神夫人">
+      <attvalues>
+        <attvalue for="faction" value="民间"/>
+        <attvalue for="niche" value="L4"/>
+        <attvalue for="time_tags" value="T节令"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="88" g="166" b="255"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S2079" label="田神夫人">
+      <attvalues>
+        <attvalue for="faction" value="民间"/>
+        <attvalue for="niche" value="L4"/>
+        <attvalue for="time_tags" value="T节令"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="88" g="166" b="255"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S2080" label="谷神夫人">
+      <attvalues>
+        <attvalue for="faction" value="民间"/>
+        <attvalue for="niche" value="L4"/>
+        <attvalue for="time_tags" value="T节令"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="88" g="166" b="255"/>
+      <viz:size value="11.76"/>
+    </node>
+    <node id="S2412" label="董永">
+      <attvalues>
+        <attvalue for="faction" value="上古"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="2"/>
+      </attvalues>
+      <viz:color r="230" g="126" b="34"/>
+      <viz:size value="15.12"/>
+    </node>
+    <node id="S2413" label="七仙女">
+      <attvalues>
+        <attvalue for="faction" value="上古"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="2"/>
+      </attvalues>
+      <viz:color r="230" g="126" b="34"/>
+      <viz:size value="15.12"/>
+    </node>
+    <node id="S2422" label="张良">
+      <attvalues>
+        <attvalue for="faction" value="上古"/>
+        <attvalue for="niche" value="L5"/>
+        <attvalue for="time_tags" value="T历史"/>
+        <attvalue for="degree" value="1"/>
+      </attvalues>
+      <viz:color r="230" g="126" b="34"/>
+      <viz:size value="11.76"/>
+    </node>
+    </nodes>
+    <edges count="204">
+    <edge id="e0" source="S011" target="S015" label="部将">
+      <attvalues><attvalue for="rel_type" value="部将"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e1" source="S013" target="S306" label="师承">
+      <attvalues><attvalue for="rel_type" value="师承"/></attvalues>
+      <viz:color r="88" g="166" b="255"/>
+    </edge>
+    <edge id="e2" source="S015" target="S011" label="部将">
+      <attvalues><attvalue for="rel_type" value="部将"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e3" source="S016" target="S011" label="部将">
+      <attvalues><attvalue for="rel_type" value="部将"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e4" source="S020" target="S023" label="部属">
+      <attvalues><attvalue for="rel_type" value="部属"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e5" source="S022" target="S023" label="部属">
+      <attvalues><attvalue for="rel_type" value="部属"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e6" source="S028" target="S023" label="部属">
+      <attvalues><attvalue for="rel_type" value="部属"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e7" source="S047" target="S298" label="部将">
+      <attvalues><attvalue for="rel_type" value="部将"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e8" source="S047" target="S299" label="部将">
+      <attvalues><attvalue for="rel_type" value="部将"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e9" source="S050" target="S068" label="师承">
+      <attvalues><attvalue for="rel_type" value="师承"/></attvalues>
+      <viz:color r="88" g="166" b="255"/>
+    </edge>
+    <edge id="e10" source="S061" target="S337" label="师承">
+      <attvalues><attvalue for="rel_type" value="师承"/></attvalues>
+      <viz:color r="88" g="166" b="255"/>
+    </edge>
+    <edge id="e11" source="S062" target="S050" label="师承">
+      <attvalues><attvalue for="rel_type" value="师承"/></attvalues>
+      <viz:color r="88" g="166" b="255"/>
+    </edge>
+    <edge id="e12" source="S062" target="S669" label="部属">
+      <attvalues><attvalue for="rel_type" value="部属"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e13" source="S062" target="S670" label="部属">
+      <attvalues><attvalue for="rel_type" value="部属"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e14" source="S065" target="S069" label="配偶">
+      <attvalues><attvalue for="rel_type" value="配偶"/></attvalues>
+      <viz:color r="247" g="120" b="186"/>
+    </edge>
+    <edge id="e15" source="S066" target="S216" label="师承">
+      <attvalues><attvalue for="rel_type" value="师承"/></attvalues>
+      <viz:color r="88" g="166" b="255"/>
+    </edge>
+    <edge id="e16" source="S066" target="S735" label="配偶">
+      <attvalues><attvalue for="rel_type" value="配偶"/></attvalues>
+      <viz:color r="247" g="120" b="186"/>
+    </edge>
+    <edge id="e17" source="S067" target="S722" label="师承">
+      <attvalues><attvalue for="rel_type" value="师承"/></attvalues>
+      <viz:color r="88" g="166" b="255"/>
+    </edge>
+    <edge id="e18" source="S068" target="S050" label="师承">
+      <attvalues><attvalue for="rel_type" value="师承"/></attvalues>
+      <viz:color r="88" g="166" b="255"/>
+    </edge>
+    <edge id="e19" source="S069" target="S337" label="师承">
+      <attvalues><attvalue for="rel_type" value="师承"/></attvalues>
+      <viz:color r="88" g="166" b="255"/>
+    </edge>
+    <edge id="e20" source="S069" target="S065" label="配偶">
+      <attvalues><attvalue for="rel_type" value="配偶"/></attvalues>
+      <viz:color r="247" g="120" b="186"/>
+    </edge>
+    <edge id="e21" source="S071" target="S422" label="部属">
+      <attvalues><attvalue for="rel_type" value="部属"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e22" source="S072" target="S074" label="部属">
+      <attvalues><attvalue for="rel_type" value="部属"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e23" source="S073" target="S074" label="部属">
+      <attvalues><attvalue for="rel_type" value="部属"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e24" source="S074" target="S072" label="师承">
+      <attvalues><attvalue for="rel_type" value="师承"/></attvalues>
+      <viz:color r="88" g="166" b="255"/>
+    </edge>
+    <edge id="e25" source="S074" target="S073" label="师承">
+      <attvalues><attvalue for="rel_type" value="师承"/></attvalues>
+      <viz:color r="88" g="166" b="255"/>
+    </edge>
+    <edge id="e26" source="S074" target="S360" label="配偶">
+      <attvalues><attvalue for="rel_type" value="配偶"/></attvalues>
+      <viz:color r="247" g="120" b="186"/>
+    </edge>
+    <edge id="e27" source="S087" target="S208" label="师承">
+      <attvalues><attvalue for="rel_type" value="师承"/></attvalues>
+      <viz:color r="88" g="166" b="255"/>
+    </edge>
+    <edge id="e28" source="S092" target="S050" label="师承">
+      <attvalues><attvalue for="rel_type" value="师承"/></attvalues>
+      <viz:color r="88" g="166" b="255"/>
+    </edge>
+    <edge id="e29" source="S099" target="S068" label="师承">
+      <attvalues><attvalue for="rel_type" value="师承"/></attvalues>
+      <viz:color r="88" g="166" b="255"/>
+    </edge>
+    <edge id="e30" source="S100" target="S050" label="师承">
+      <attvalues><attvalue for="rel_type" value="师承"/></attvalues>
+      <viz:color r="88" g="166" b="255"/>
+    </edge>
+    <edge id="e31" source="S115" target="S208" label="同源">
+      <attvalues><attvalue for="rel_type" value="同源"/></attvalues>
+      <viz:color r="139" g="148" b="158"/>
+    </edge>
+    <edge id="e32" source="S117" target="S142" label="部属">
+      <attvalues><attvalue for="rel_type" value="部属"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e33" source="S123" target="S422" label="部属">
+      <attvalues><attvalue for="rel_type" value="部属"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e34" source="S127" target="S143" label="部属">
+      <attvalues><attvalue for="rel_type" value="部属"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e35" source="S129" target="S130" label="配偶">
+      <attvalues><attvalue for="rel_type" value="配偶"/></attvalues>
+      <viz:color r="247" g="120" b="186"/>
+    </edge>
+    <edge id="e36" source="S130" target="S129" label="配偶">
+      <attvalues><attvalue for="rel_type" value="配偶"/></attvalues>
+      <viz:color r="247" g="120" b="186"/>
+    </edge>
+    <edge id="e37" source="S131" target="S337" label="师承">
+      <attvalues><attvalue for="rel_type" value="师承"/></attvalues>
+      <viz:color r="88" g="166" b="255"/>
+    </edge>
+    <edge id="e38" source="S131" target="S225" label="部属">
+      <attvalues><attvalue for="rel_type" value="部属"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e39" source="S136" target="S138" label="部属">
+      <attvalues><attvalue for="rel_type" value="部属"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e40" source="S137" target="S138" label="师承">
+      <attvalues><attvalue for="rel_type" value="师承"/></attvalues>
+      <viz:color r="88" g="166" b="255"/>
+    </edge>
+    <edge id="e41" source="S138" target="S137" label="部属">
+      <attvalues><attvalue for="rel_type" value="部属"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e42" source="S143" target="S065" label="师承">
+      <attvalues><attvalue for="rel_type" value="师承"/></attvalues>
+      <viz:color r="88" g="166" b="255"/>
+    </edge>
+    <edge id="e43" source="S143" target="S144" label="部属">
+      <attvalues><attvalue for="rel_type" value="部属"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e44" source="S143" target="S145" label="部属">
+      <attvalues><attvalue for="rel_type" value="部属"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e45" source="S144" target="S143" label="师承">
+      <attvalues><attvalue for="rel_type" value="师承"/></attvalues>
+      <viz:color r="88" g="166" b="255"/>
+    </edge>
+    <edge id="e46" source="S144" target="S143" label="部属">
+      <attvalues><attvalue for="rel_type" value="部属"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e47" source="S145" target="S143" label="师承">
+      <attvalues><attvalue for="rel_type" value="师承"/></attvalues>
+      <viz:color r="88" g="166" b="255"/>
+    </edge>
+    <edge id="e48" source="S145" target="S143" label="部属">
+      <attvalues><attvalue for="rel_type" value="部属"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e49" source="S154" target="S155" label="部属">
+      <attvalues><attvalue for="rel_type" value="部属"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e50" source="S155" target="S154" label="部属">
+      <attvalues><attvalue for="rel_type" value="部属"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e51" source="S174" target="S040" label="化身">
+      <attvalues><attvalue for="rel_type" value="化身"/></attvalues>
+      <viz:color r="188" g="140" b="255"/>
+    </edge>
+    <edge id="e52" source="S195" target="S096" label="配偶">
+      <attvalues><attvalue for="rel_type" value="配偶"/></attvalues>
+      <viz:color r="247" g="120" b="186"/>
+    </edge>
+    <edge id="e53" source="S208" target="S087" label="部属">
+      <attvalues><attvalue for="rel_type" value="部属"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e54" source="S214" target="S215" label="部属">
+      <attvalues><attvalue for="rel_type" value="部属"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e55" source="S215" target="S214" label="师承">
+      <attvalues><attvalue for="rel_type" value="师承"/></attvalues>
+      <viz:color r="88" g="166" b="255"/>
+    </edge>
+    <edge id="e56" source="S215" target="S216" label="部属">
+      <attvalues><attvalue for="rel_type" value="部属"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e57" source="S216" target="S215" label="师承">
+      <attvalues><attvalue for="rel_type" value="师承"/></attvalues>
+      <viz:color r="88" g="166" b="255"/>
+    </edge>
+    <edge id="e58" source="S216" target="S066" label="部属">
+      <attvalues><attvalue for="rel_type" value="部属"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e59" source="S217" target="S768" label="部属">
+      <attvalues><attvalue for="rel_type" value="部属"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e60" source="S217" target="S771" label="部属">
+      <attvalues><attvalue for="rel_type" value="部属"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e61" source="S218" target="S770" label="师承">
+      <attvalues><attvalue for="rel_type" value="师承"/></attvalues>
+      <viz:color r="88" g="166" b="255"/>
+    </edge>
+    <edge id="e62" source="S219" target="S750" label="部属">
+      <attvalues><attvalue for="rel_type" value="部属"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e63" source="S220" target="S754" label="师承">
+      <attvalues><attvalue for="rel_type" value="师承"/></attvalues>
+      <viz:color r="88" g="166" b="255"/>
+    </edge>
+    <edge id="e64" source="S223" target="S224" label="部属">
+      <attvalues><attvalue for="rel_type" value="部属"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e65" source="S224" target="S131" label="师承">
+      <attvalues><attvalue for="rel_type" value="师承"/></attvalues>
+      <viz:color r="88" g="166" b="255"/>
+    </edge>
+    <edge id="e66" source="S224" target="S408" label="部属">
+      <attvalues><attvalue for="rel_type" value="部属"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e67" source="S225" target="S131" label="师承">
+      <attvalues><attvalue for="rel_type" value="师承"/></attvalues>
+      <viz:color r="88" g="166" b="255"/>
+    </edge>
+    <edge id="e68" source="S225" target="S226" label="部属">
+      <attvalues><attvalue for="rel_type" value="部属"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e69" source="S225" target="S228" label="部属">
+      <attvalues><attvalue for="rel_type" value="部属"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e70" source="S225" target="S413" label="部属">
+      <attvalues><attvalue for="rel_type" value="部属"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e71" source="S225" target="S414" label="部属">
+      <attvalues><attvalue for="rel_type" value="部属"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e72" source="S225" target="S415" label="部属">
+      <attvalues><attvalue for="rel_type" value="部属"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e73" source="S225" target="S416" label="部属">
+      <attvalues><attvalue for="rel_type" value="部属"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e74" source="S225" target="S417" label="部属">
+      <attvalues><attvalue for="rel_type" value="部属"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e75" source="S226" target="S225" label="师承">
+      <attvalues><attvalue for="rel_type" value="师承"/></attvalues>
+      <viz:color r="88" g="166" b="255"/>
+    </edge>
+    <edge id="e76" source="S227" target="S410" label="师承">
+      <attvalues><attvalue for="rel_type" value="师承"/></attvalues>
+      <viz:color r="88" g="166" b="255"/>
+    </edge>
+    <edge id="e77" source="S228" target="S225" label="师承">
+      <attvalues><attvalue for="rel_type" value="师承"/></attvalues>
+      <viz:color r="88" g="166" b="255"/>
+    </edge>
+    <edge id="e78" source="S228" target="S413" label="配偶">
+      <attvalues><attvalue for="rel_type" value="配偶"/></attvalues>
+      <viz:color r="247" g="120" b="186"/>
+    </edge>
+    <edge id="e79" source="S283" target="S290" label="部属">
+      <attvalues><attvalue for="rel_type" value="部属"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e80" source="S289" target="S107" label="部属">
+      <attvalues><attvalue for="rel_type" value="部属"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e81" source="S298" target="S047" label="部将">
+      <attvalues><attvalue for="rel_type" value="部将"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e82" source="S299" target="S047" label="部将">
+      <attvalues><attvalue for="rel_type" value="部将"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e83" source="S306" target="S307" label="师承">
+      <attvalues><attvalue for="rel_type" value="师承"/></attvalues>
+      <viz:color r="88" g="166" b="255"/>
+    </edge>
+    <edge id="e84" source="S306" target="S013" label="部属">
+      <attvalues><attvalue for="rel_type" value="部属"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e85" source="S307" target="S306" label="部属">
+      <attvalues><attvalue for="rel_type" value="部属"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e86" source="S309" target="S011" label="部将">
+      <attvalues><attvalue for="rel_type" value="部将"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e87" source="S313" target="S011" label="部将">
+      <attvalues><attvalue for="rel_type" value="部将"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e88" source="S337" target="S069" label="师承">
+      <attvalues><attvalue for="rel_type" value="师承"/></attvalues>
+      <viz:color r="88" g="166" b="255"/>
+    </edge>
+    <edge id="e89" source="S337" target="S061" label="部属">
+      <attvalues><attvalue for="rel_type" value="部属"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e90" source="S337" target="S131" label="部属">
+      <attvalues><attvalue for="rel_type" value="部属"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e91" source="S339" target="S050" label="师承">
+      <attvalues><attvalue for="rel_type" value="师承"/></attvalues>
+      <viz:color r="88" g="166" b="255"/>
+    </edge>
+    <edge id="e92" source="S340" target="S338" label="师承">
+      <attvalues><attvalue for="rel_type" value="师承"/></attvalues>
+      <viz:color r="88" g="166" b="255"/>
+    </edge>
+    <edge id="e93" source="S341" target="S338" label="师承">
+      <attvalues><attvalue for="rel_type" value="师承"/></attvalues>
+      <viz:color r="88" g="166" b="255"/>
+    </edge>
+    <edge id="e94" source="S342" target="S337" label="师承">
+      <attvalues><attvalue for="rel_type" value="师承"/></attvalues>
+      <viz:color r="88" g="166" b="255"/>
+    </edge>
+    <edge id="e95" source="S343" target="S338" label="师承">
+      <attvalues><attvalue for="rel_type" value="师承"/></attvalues>
+      <viz:color r="88" g="166" b="255"/>
+    </edge>
+    <edge id="e96" source="S347" target="S225" label="师承">
+      <attvalues><attvalue for="rel_type" value="师承"/></attvalues>
+      <viz:color r="88" g="166" b="255"/>
+    </edge>
+    <edge id="e97" source="S357" target="S010" label="部将">
+      <attvalues><attvalue for="rel_type" value="部将"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e98" source="S358" target="S010" label="部将">
+      <attvalues><attvalue for="rel_type" value="部将"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e99" source="S360" target="S074" label="配偶">
+      <attvalues><attvalue for="rel_type" value="配偶"/></attvalues>
+      <viz:color r="247" g="120" b="186"/>
+    </edge>
+    <edge id="e100" source="S372" target="S047" label="部将">
+      <attvalues><attvalue for="rel_type" value="部将"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e101" source="S373" target="S041" label="部属">
+      <attvalues><attvalue for="rel_type" value="部属"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e102" source="S374" target="S041" label="部属">
+      <attvalues><attvalue for="rel_type" value="部属"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e103" source="S375" target="S041" label="部属">
+      <attvalues><attvalue for="rel_type" value="部属"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e104" source="S413" target="S225" label="师承">
+      <attvalues><attvalue for="rel_type" value="师承"/></attvalues>
+      <viz:color r="88" g="166" b="255"/>
+    </edge>
+    <edge id="e105" source="S414" target="S225" label="师承">
+      <attvalues><attvalue for="rel_type" value="师承"/></attvalues>
+      <viz:color r="88" g="166" b="255"/>
+    </edge>
+    <edge id="e106" source="S415" target="S225" label="师承">
+      <attvalues><attvalue for="rel_type" value="师承"/></attvalues>
+      <viz:color r="88" g="166" b="255"/>
+    </edge>
+    <edge id="e107" source="S416" target="S225" label="师承">
+      <attvalues><attvalue for="rel_type" value="师承"/></attvalues>
+      <viz:color r="88" g="166" b="255"/>
+    </edge>
+    <edge id="e108" source="S417" target="S225" label="师承">
+      <attvalues><attvalue for="rel_type" value="师承"/></attvalues>
+      <viz:color r="88" g="166" b="255"/>
+    </edge>
+    <edge id="e109" source="S517" target="S518" label="配偶">
+      <attvalues><attvalue for="rel_type" value="配偶"/></attvalues>
+      <viz:color r="247" g="120" b="186"/>
+    </edge>
+    <edge id="e110" source="S518" target="S517" label="配偶">
+      <attvalues><attvalue for="rel_type" value="配偶"/></attvalues>
+      <viz:color r="247" g="120" b="186"/>
+    </edge>
+    <edge id="e111" source="S526" target="S527" label="配偶">
+      <attvalues><attvalue for="rel_type" value="配偶"/></attvalues>
+      <viz:color r="247" g="120" b="186"/>
+    </edge>
+    <edge id="e112" source="S527" target="S526" label="配偶">
+      <attvalues><attvalue for="rel_type" value="配偶"/></attvalues>
+      <viz:color r="247" g="120" b="186"/>
+    </edge>
+    <edge id="e113" source="S563" target="S561" label="配偶">
+      <attvalues><attvalue for="rel_type" value="配偶"/></attvalues>
+      <viz:color r="247" g="120" b="186"/>
+    </edge>
+    <edge id="e114" source="S567" target="S585" label="部属">
+      <attvalues><attvalue for="rel_type" value="部属"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e115" source="S585" target="S567" label="师承">
+      <attvalues><attvalue for="rel_type" value="师承"/></attvalues>
+      <viz:color r="88" g="166" b="255"/>
+    </edge>
+    <edge id="e116" source="S610" target="S065" label="师承">
+      <attvalues><attvalue for="rel_type" value="师承"/></attvalues>
+      <viz:color r="88" g="166" b="255"/>
+    </edge>
+    <edge id="e117" source="S662" target="S663" label="部属">
+      <attvalues><attvalue for="rel_type" value="部属"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e118" source="S663" target="S662" label="部属">
+      <attvalues><attvalue for="rel_type" value="部属"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e119" source="S666" target="S667" label="师承">
+      <attvalues><attvalue for="rel_type" value="师承"/></attvalues>
+      <viz:color r="88" g="166" b="255"/>
+    </edge>
+    <edge id="e120" source="S667" target="S666" label="部属">
+      <attvalues><attvalue for="rel_type" value="部属"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e121" source="S669" target="S062" label="师承">
+      <attvalues><attvalue for="rel_type" value="师承"/></attvalues>
+      <viz:color r="88" g="166" b="255"/>
+    </edge>
+    <edge id="e122" source="S670" target="S062" label="师承">
+      <attvalues><attvalue for="rel_type" value="师承"/></attvalues>
+      <viz:color r="88" g="166" b="255"/>
+    </edge>
+    <edge id="e123" source="S672" target="S673" label="师承">
+      <attvalues><attvalue for="rel_type" value="师承"/></attvalues>
+      <viz:color r="88" g="166" b="255"/>
+    </edge>
+    <edge id="e124" source="S673" target="S672" label="师承">
+      <attvalues><attvalue for="rel_type" value="师承"/></attvalues>
+      <viz:color r="88" g="166" b="255"/>
+    </edge>
+    <edge id="e125" source="S674" target="S062" label="师承">
+      <attvalues><attvalue for="rel_type" value="师承"/></attvalues>
+      <viz:color r="88" g="166" b="255"/>
+    </edge>
+    <edge id="e126" source="S677" target="S062" label="师承">
+      <attvalues><attvalue for="rel_type" value="师承"/></attvalues>
+      <viz:color r="88" g="166" b="255"/>
+    </edge>
+    <edge id="e127" source="S693" target="S694" label="师承">
+      <attvalues><attvalue for="rel_type" value="师承"/></attvalues>
+      <viz:color r="88" g="166" b="255"/>
+    </edge>
+    <edge id="e128" source="S711" target="S337" label="部属">
+      <attvalues><attvalue for="rel_type" value="部属"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e129" source="S719" target="S720" label="部属">
+      <attvalues><attvalue for="rel_type" value="部属"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e130" source="S720" target="S719" label="部属">
+      <attvalues><attvalue for="rel_type" value="部属"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e131" source="S721" target="S722" label="部属">
+      <attvalues><attvalue for="rel_type" value="部属"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e132" source="S722" target="S721" label="师承">
+      <attvalues><attvalue for="rel_type" value="师承"/></attvalues>
+      <viz:color r="88" g="166" b="255"/>
+    </edge>
+    <edge id="e133" source="S722" target="S067" label="部属">
+      <attvalues><attvalue for="rel_type" value="部属"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e134" source="S723" target="S724" label="师承">
+      <attvalues><attvalue for="rel_type" value="师承"/></attvalues>
+      <viz:color r="88" g="166" b="255"/>
+    </edge>
+    <edge id="e135" source="S724" target="S723" label="部属">
+      <attvalues><attvalue for="rel_type" value="部属"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e136" source="S727" target="S067" label="师承">
+      <attvalues><attvalue for="rel_type" value="师承"/></attvalues>
+      <viz:color r="88" g="166" b="255"/>
+    </edge>
+    <edge id="e137" source="S728" target="S067" label="师承">
+      <attvalues><attvalue for="rel_type" value="师承"/></attvalues>
+      <viz:color r="88" g="166" b="255"/>
+    </edge>
+    <edge id="e138" source="S729" target="S067" label="师承">
+      <attvalues><attvalue for="rel_type" value="师承"/></attvalues>
+      <viz:color r="88" g="166" b="255"/>
+    </edge>
+    <edge id="e139" source="S730" target="S067" label="部属">
+      <attvalues><attvalue for="rel_type" value="部属"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e140" source="S731" target="S732" label="配偶">
+      <attvalues><attvalue for="rel_type" value="配偶"/></attvalues>
+      <viz:color r="247" g="120" b="186"/>
+    </edge>
+    <edge id="e141" source="S732" target="S731" label="配偶">
+      <attvalues><attvalue for="rel_type" value="配偶"/></attvalues>
+      <viz:color r="247" g="120" b="186"/>
+    </edge>
+    <edge id="e142" source="S734" target="S066" label="部属">
+      <attvalues><attvalue for="rel_type" value="部属"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e143" source="S734" target="S735" label="部属">
+      <attvalues><attvalue for="rel_type" value="部属"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e144" source="S735" target="S734" label="部属">
+      <attvalues><attvalue for="rel_type" value="部属"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e145" source="S735" target="S066" label="配偶">
+      <attvalues><attvalue for="rel_type" value="配偶"/></attvalues>
+      <viz:color r="247" g="120" b="186"/>
+    </edge>
+    <edge id="e146" source="S742" target="S067" label="部属">
+      <attvalues><attvalue for="rel_type" value="部属"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e147" source="S743" target="S742" label="部属">
+      <attvalues><attvalue for="rel_type" value="部属"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e148" source="S744" target="S743" label="部属">
+      <attvalues><attvalue for="rel_type" value="部属"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e149" source="S745" target="S746" label="配偶">
+      <attvalues><attvalue for="rel_type" value="配偶"/></attvalues>
+      <viz:color r="247" g="120" b="186"/>
+    </edge>
+    <edge id="e150" source="S746" target="S745" label="配偶">
+      <attvalues><attvalue for="rel_type" value="配偶"/></attvalues>
+      <viz:color r="247" g="120" b="186"/>
+    </edge>
+    <edge id="e151" source="S747" target="S745" label="师承">
+      <attvalues><attvalue for="rel_type" value="师承"/></attvalues>
+      <viz:color r="88" g="166" b="255"/>
+    </edge>
+    <edge id="e152" source="S749" target="S214" label="师承">
+      <attvalues><attvalue for="rel_type" value="师承"/></attvalues>
+      <viz:color r="88" g="166" b="255"/>
+    </edge>
+    <edge id="e153" source="S749" target="S698" label="师承">
+      <attvalues><attvalue for="rel_type" value="师承"/></attvalues>
+      <viz:color r="88" g="166" b="255"/>
+    </edge>
+    <edge id="e154" source="S750" target="S751" label="部属">
+      <attvalues><attvalue for="rel_type" value="部属"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e155" source="S751" target="S750" label="师承">
+      <attvalues><attvalue for="rel_type" value="师承"/></attvalues>
+      <viz:color r="88" g="166" b="255"/>
+    </edge>
+    <edge id="e156" source="S753" target="S754" label="师承">
+      <attvalues><attvalue for="rel_type" value="师承"/></attvalues>
+      <viz:color r="88" g="166" b="255"/>
+    </edge>
+    <edge id="e157" source="S754" target="S753" label="师承">
+      <attvalues><attvalue for="rel_type" value="师承"/></attvalues>
+      <viz:color r="88" g="166" b="255"/>
+    </edge>
+    <edge id="e158" source="S756" target="S757" label="师承">
+      <attvalues><attvalue for="rel_type" value="师承"/></attvalues>
+      <viz:color r="88" g="166" b="255"/>
+    </edge>
+    <edge id="e159" source="S757" target="S756" label="部属">
+      <attvalues><attvalue for="rel_type" value="部属"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e160" source="S761" target="S762" label="部属">
+      <attvalues><attvalue for="rel_type" value="部属"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e161" source="S762" target="S761" label="部属">
+      <attvalues><attvalue for="rel_type" value="部属"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e162" source="S768" target="S217" label="师承">
+      <attvalues><attvalue for="rel_type" value="师承"/></attvalues>
+      <viz:color r="88" g="166" b="255"/>
+    </edge>
+    <edge id="e163" source="S770" target="S218" label="部属">
+      <attvalues><attvalue for="rel_type" value="部属"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e164" source="S771" target="S218" label="师承">
+      <attvalues><attvalue for="rel_type" value="师承"/></attvalues>
+      <viz:color r="88" g="166" b="255"/>
+    </edge>
+    <edge id="e165" source="S773" target="S217" label="师承">
+      <attvalues><attvalue for="rel_type" value="师承"/></attvalues>
+      <viz:color r="88" g="166" b="255"/>
+    </edge>
+    <edge id="e166" source="S778" target="S779" label="配偶">
+      <attvalues><attvalue for="rel_type" value="配偶"/></attvalues>
+      <viz:color r="247" g="120" b="186"/>
+    </edge>
+    <edge id="e167" source="S779" target="S778" label="配偶">
+      <attvalues><attvalue for="rel_type" value="配偶"/></attvalues>
+      <viz:color r="247" g="120" b="186"/>
+    </edge>
+    <edge id="e168" source="S783" target="S065" label="师承">
+      <attvalues><attvalue for="rel_type" value="师承"/></attvalues>
+      <viz:color r="88" g="166" b="255"/>
+    </edge>
+    <edge id="e169" source="S785" target="S786" label="师承">
+      <attvalues><attvalue for="rel_type" value="师承"/></attvalues>
+      <viz:color r="88" g="166" b="255"/>
+    </edge>
+    <edge id="e170" source="S786" target="S785" label="部属">
+      <attvalues><attvalue for="rel_type" value="部属"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e171" source="S800" target="S801" label="部属">
+      <attvalues><attvalue for="rel_type" value="部属"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e172" source="S801" target="S800" label="部属">
+      <attvalues><attvalue for="rel_type" value="部属"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e173" source="S918" target="S227" label="师承">
+      <attvalues><attvalue for="rel_type" value="师承"/></attvalues>
+      <viz:color r="88" g="166" b="255"/>
+    </edge>
+    <edge id="e174" source="S993" target="S168" label="部属">
+      <attvalues><attvalue for="rel_type" value="部属"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e175" source="S1315" target="S040" label="化身">
+      <attvalues><attvalue for="rel_type" value="化身"/></attvalues>
+      <viz:color r="188" g="140" b="255"/>
+    </edge>
+    <edge id="e176" source="S1316" target="S040" label="化身">
+      <attvalues><attvalue for="rel_type" value="化身"/></attvalues>
+      <viz:color r="188" g="140" b="255"/>
+    </edge>
+    <edge id="e177" source="S1317" target="S040" label="化身">
+      <attvalues><attvalue for="rel_type" value="化身"/></attvalues>
+      <viz:color r="188" g="140" b="255"/>
+    </edge>
+    <edge id="e178" source="S1318" target="S040" label="化身">
+      <attvalues><attvalue for="rel_type" value="化身"/></attvalues>
+      <viz:color r="188" g="140" b="255"/>
+    </edge>
+    <edge id="e179" source="S1319" target="S040" label="化身">
+      <attvalues><attvalue for="rel_type" value="化身"/></attvalues>
+      <viz:color r="188" g="140" b="255"/>
+    </edge>
+    <edge id="e180" source="S1320" target="S040" label="化身">
+      <attvalues><attvalue for="rel_type" value="化身"/></attvalues>
+      <viz:color r="188" g="140" b="255"/>
+    </edge>
+    <edge id="e181" source="S1321" target="S040" label="化身">
+      <attvalues><attvalue for="rel_type" value="化身"/></attvalues>
+      <viz:color r="188" g="140" b="255"/>
+    </edge>
+    <edge id="e182" source="S1322" target="S040" label="化身">
+      <attvalues><attvalue for="rel_type" value="化身"/></attvalues>
+      <viz:color r="188" g="140" b="255"/>
+    </edge>
+    <edge id="e183" source="S1323" target="S040" label="化身">
+      <attvalues><attvalue for="rel_type" value="化身"/></attvalues>
+      <viz:color r="188" g="140" b="255"/>
+    </edge>
+    <edge id="e184" source="S1324" target="S040" label="化身">
+      <attvalues><attvalue for="rel_type" value="化身"/></attvalues>
+      <viz:color r="188" g="140" b="255"/>
+    </edge>
+    <edge id="e185" source="S1325" target="S040" label="化身">
+      <attvalues><attvalue for="rel_type" value="化身"/></attvalues>
+      <viz:color r="188" g="140" b="255"/>
+    </edge>
+    <edge id="e186" source="S1326" target="S040" label="化身">
+      <attvalues><attvalue for="rel_type" value="化身"/></attvalues>
+      <viz:color r="188" g="140" b="255"/>
+    </edge>
+    <edge id="e187" source="S1554" target="S1553" label="师承">
+      <attvalues><attvalue for="rel_type" value="师承"/></attvalues>
+      <viz:color r="88" g="166" b="255"/>
+    </edge>
+    <edge id="e188" source="S1555" target="S1387" label="师承">
+      <attvalues><attvalue for="rel_type" value="师承"/></attvalues>
+      <viz:color r="88" g="166" b="255"/>
+    </edge>
+    <edge id="e189" source="S1555" target="S1553" label="师承">
+      <attvalues><attvalue for="rel_type" value="师承"/></attvalues>
+      <viz:color r="88" g="166" b="255"/>
+    </edge>
+    <edge id="e190" source="S1559" target="S1491" label="同源">
+      <attvalues><attvalue for="rel_type" value="同源"/></attvalues>
+      <viz:color r="139" g="148" b="158"/>
+    </edge>
+    <edge id="e191" source="S1811" target="S047" label="部将">
+      <attvalues><attvalue for="rel_type" value="部将"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e192" source="S1812" target="S047" label="部将">
+      <attvalues><attvalue for="rel_type" value="部将"/></attvalues>
+      <viz:color r="63" g="185" b="80"/>
+    </edge>
+    <edge id="e193" source="S2071" target="S1599" label="配偶">
+      <attvalues><attvalue for="rel_type" value="配偶"/></attvalues>
+      <viz:color r="247" g="120" b="186"/>
+    </edge>
+    <edge id="e194" source="S2074" target="S1599" label="配偶">
+      <attvalues><attvalue for="rel_type" value="配偶"/></attvalues>
+      <viz:color r="247" g="120" b="186"/>
+    </edge>
+    <edge id="e195" source="S2075" target="S1600" label="配偶">
+      <attvalues><attvalue for="rel_type" value="配偶"/></attvalues>
+      <viz:color r="247" g="120" b="186"/>
+    </edge>
+    <edge id="e196" source="S2076" target="S1601" label="配偶">
+      <attvalues><attvalue for="rel_type" value="配偶"/></attvalues>
+      <viz:color r="247" g="120" b="186"/>
+    </edge>
+    <edge id="e197" source="S2077" target="S1602" label="配偶">
+      <attvalues><attvalue for="rel_type" value="配偶"/></attvalues>
+      <viz:color r="247" g="120" b="186"/>
+    </edge>
+    <edge id="e198" source="S2078" target="S1603" label="配偶">
+      <attvalues><attvalue for="rel_type" value="配偶"/></attvalues>
+      <viz:color r="247" g="120" b="186"/>
+    </edge>
+    <edge id="e199" source="S2079" target="S1604" label="配偶">
+      <attvalues><attvalue for="rel_type" value="配偶"/></attvalues>
+      <viz:color r="247" g="120" b="186"/>
+    </edge>
+    <edge id="e200" source="S2080" target="S1605" label="配偶">
+      <attvalues><attvalue for="rel_type" value="配偶"/></attvalues>
+      <viz:color r="247" g="120" b="186"/>
+    </edge>
+    <edge id="e201" source="S2412" target="S2413" label="配偶">
+      <attvalues><attvalue for="rel_type" value="配偶"/></attvalues>
+      <viz:color r="247" g="120" b="186"/>
+    </edge>
+    <edge id="e202" source="S2413" target="S2412" label="配偶">
+      <attvalues><attvalue for="rel_type" value="配偶"/></attvalues>
+      <viz:color r="247" g="120" b="186"/>
+    </edge>
+    <edge id="e203" source="S2422" target="S123" label="师承">
+      <attvalues><attvalue for="rel_type" value="师承"/></attvalues>
+      <viz:color r="88" g="166" b="255"/>
+    </edge>
+    </edges>
+  </graph>
+</gexf>

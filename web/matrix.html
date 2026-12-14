@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>神话人物图谱 · 关系矩阵</title>
+<script src="https://cdn.bootcdn.net/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, "Microsoft YaHei", sans-serif;
+         background: #0d1117; color: #e6edf3; padding: 24px; }
+  h1 { font-size: 22px; margin-bottom: 4px; }
+  .links { margin: 4px 0 16px; font-size: 13px; }
+  .links a { color: #58a6ff; text-decoration: none; margin-right: 12px; }
+  .links a:hover { text-decoration: underline; }
+
+  .controls { display: flex; gap: 12px; align-items: center;
+              margin: 16px 0 20px; flex-wrap: wrap; font-size: 13px; }
+  .controls label { color: #8b949e; }
+  .controls button {
+    background: #161b22; color: #e6edf3; border: 1px solid #30363d;
+    padding: 6px 12px; border-radius: 6px; font-size: 13px; cursor: pointer;
+  }
+  .controls button:hover { border-color: #58a6ff; }
+  .controls button.on { background: #1f6feb; border-color: #1f6feb; }
+
+  #matrix { background: #161b22; border: 1px solid #30363d;
+            border-radius: 8px; padding: 16px; display: inline-block; }
+  svg { display: block; }
+
+  .cell { cursor: pointer; transition: opacity 0.15s; }
+  .cell:hover { opacity: 0.8; }
+  .cell-text { font-size: 11px; pointer-events: none;
+               user-select: none; text-anchor: middle;
+               dominant-baseline: middle; }
+  .axis-label { font-size: 12px;
+                pointer-events: none; user-select: none; }
+  .axis-title { font-size: 13px; fill: #8b949e; font-weight: 600;
+                letter-spacing: 1px; text-anchor: middle; }
+  .diag { stroke: #d29922; stroke-width: 2; fill: none;
+          pointer-events: none; }
+  .row-hl { stroke: #58a6ff; stroke-width: 1.5; fill: none;
+            pointer-events: none; }
+  .col-hl { stroke: #58a6ff; stroke-width: 1.5; fill: none;
+            pointer-events: none; }
+
+  #legend { margin-top: 16px; font-size: 12px; color: #8b949e; }
+  .legend-scale { display: inline-flex; align-items: center; gap: 2px;
+                  vertical-align: middle; }
+  .legend-swatch { width: 22px; height: 14px; border-radius: 2px; }
+
+  #tip { position: fixed; pointer-events: none; background: #1f6feb;
+         color: #fff; padding: 6px 10px; border-radius: 4px;
+         font-size: 12px; display: none; z-index: 999;
+         box-shadow: 0 4px 12px rgba(0,0,0,0.5); line-height: 1.5; }
+
+  #stat { margin-top: 12px; font-size: 12px; color: #8b949e; }
+
+  #error { color: #f85149; padding: 20px; }
+</style>
+</head>
+<body>
+
+<h1>神话人物图谱 · 关系矩阵</h1>
+<div class="links">
+  <a href="/">← 返回图谱</a>
+  <a href="/stats.html">→ 数据统计</a>
+  <a href="/relations.html">→ 关系权重</a>
+  <a href="/sankey.html">→ Sankey</a>
+</div>
+
+<div class="controls">
+  <label>维度：</label>
+  <button class="mode on" data-mode="faction">阵营 × 阵营</button>
+  <button class="mode" data-mode="niche">生态位 × 生态位</button>
+  <button class="mode" data-mode="type">关系类型</button>
+  <button class="mode" data-mode="faction-time">阵营 × 时间</button>
+  <button class="mode" data-mode="source">来源 × 来源</button>
+</div>
+
+<div id="matrix"></div>
+<div id="legend">
+  <span>色阶：</span>
+  <span class="legend-scale" id="legend-scale"></span>
+  <span id="legend-range"></span>
+</div>
+<div id="stat"></div>
+<div id="tip"></div>
+
+<script>
+const FACTION_COLORS = {
+  '佛': '#e0b84a', '道': '#4db8b8', '冥': '#9b59b6',
+  '民间': '#58a6ff', '精怪': '#3fb950', '上古': '#e67e22',
+};
+const NICHE_COLORS = {
+  'L1': '#f85149', 'L2': '#d29922', 'L3': '#9b59b6',
+  'L4': '#58a6ff', 'L5': '#4db8b8', 'L6': '#3fb950',
+};
+const REL_COLORS = {
+  '师承': '#58a6ff', '部属': '#3fb950', '部将': '#3fb950',
+  '配偶': '#f778ba', '敌对': '#f85149', '从属': '#79c0ff',
+  '并祀': '#d29922', '并称': '#d29922', '同源': '#8b949e',
+  '化身': '#bc8cff', '同神': '#8b949e',
+};
+const TIME_COLORS = {
+  'T创世': '#e0b84a', 'T末世': '#9b59b6', 'T历史': '#58a6ff',
+  'T节令': '#3fb950', '未分类': '#8b949e',
+};
+
+function colorForDim(dim, name) {
+  if (dim === 'faction') return FACTION_COLORS[name] || '#8b949e';
+  if (dim === 'niche') return NICHE_COLORS[name] || '#8b949e';
+  if (dim === 'type') return REL_COLORS[name] || '#8b949e';
+  if (dim === 'time') return TIME_COLORS[name] || '#8b949e';
+  return '#8b949e';
+}
+
+let deityMap = {};
+let relations = [];
+let currentMode = 'faction';
+
+async function bootstrap() {
+  try {
+    const [deities, rels] = await Promise.all([
+      fetch('/data/deities_full.json').then(r => r.json()),
+      fetch('/data/relations_full.json').then(r => r.json()),
+    ]);
+    deities.forEach(d => { deityMap[d.id] = d; });
+    relations = rels;
+    console.log('[matrix] loaded', Object.keys(deityMap).length, relations.length);
+    draw();
+  } catch (e) {
+    console.error('[matrix] 加载失败:', e);
+    document.getElementById('matrix').innerHTML =
+      `<div id="error">加载失败：${e.message}</div>`;
+  }
+}
+
+function getAxes(mode) {
+  if (mode === 'faction') {
+    const order = ['佛', '道', '冥', '民间', '精怪', '上古'];
+    return {
+      rows: order, cols: order,
+      srcOf: d => d.faction || '民间',
+      tgtOf: d => d.faction || '民间',
+      dim: 'faction', colDim: 'faction',
+    };
+  }
+  if (mode === 'niche') {
+    const order = ['L1', 'L2', 'L3', 'L4', 'L5', 'L6'];
+    return {
+      rows: order, cols: order,
+      srcOf: d => (d.ecological_niche || [])[0] || '未分类',
+      tgtOf: d => (d.ecological_niche || [])[0] || '未分类',
+      dim: 'niche', colDim: 'niche',
+    };
+  }
+  if (mode === 'type') {
+    return { isTypeMatrix: true };
+  }
+  if (mode === 'faction-time') {
+    const factions = ['佛', '道', '冥', '民间', '精怪', '上古'];
+    const times = ['T创世', 'T历史', 'T节令', 'T末世', '未分类'];
+    return {
+      rows: factions, cols: times,
+      srcOf: d => d.faction || '民间',
+      tgtOf: d => (d.time_tags || [])[0] || '未分类',
+      dim: 'faction', colDim: 'time',
+    };
+  }
+  if (mode === 'source') {
+    const order = ['B', 'D', 'M', 'Y', 'H', 'J', '搜'];
+    return {
+      rows: order, cols: order,
+      srcOf: d => (d.sources || [])[0] || '未分类',
+      tgtOf: d => (d.sources || [])[0] || '未分类',
+      dim: 'faction', colDim: 'faction',
+    };
+  }
+  return null;
+}
+
+function buildMatrix(mode) {
+  const axes = getAxes(mode);
+
+  if (axes.isTypeMatrix) {
+    const typeSet = new Set(relations.map(r => r.type));
+    const order = ['师承', '部属', '部将', '配偶', '敌对', '从属',
+                   '并祀', '化身', '同源', '同神']
+                  .filter(t => typeSet.has(t));
+    const m = {};
+    order.forEach(r => {
+      m[r] = {};
+      order.forEach(c => { m[r][c] = 0; });
+    });
+    // 同一神涉及的关系类型 → 该神作为源/目标的所有类型两两 +1
+    const byDeity = {};
+    for (const r of relations) {
+      (byDeity[r.source] = byDeity[r.source] || new Set()).add(r.type);
+      (byDeity[r.target] = byDeity[r.target] || new Set()).add(r.type);
+    }
+    for (const types of Object.values(byDeity)) {
+      const ts = [...types].filter(t => order.includes(t));
+      for (let i = 0; i < ts.length; i++) {
+        for (let j = 0; j < ts.length; j++) {
+          m[ts[i]][ts[j]]++;
+        }
+      }
+    }
+    return { matrix: m, rows: order, cols: order, axes };
+  }
+
+  const m = {};
+  axes.rows.forEach(r => {
+    m[r] = {};
+    axes.cols.forEach(c => { m[r][c] = 0; });
+  });
+
+  for (const r of relations) {
+    const s = deityMap[r.source];
+    const t = deityMap[r.target];
+    if (!s || !t) continue;
+    const rk = axes.srcOf(s);
+    const ck = axes.tgtOf(t);
+    if (m[rk] && m[rk][ck] !== undefined) m[rk][ck]++;
+  }
+
+  return { matrix: m, rows: axes.rows, cols: axes.cols, axes };
+}
+
+function draw() {
+  const mode = currentMode;
+  const { matrix, rows, cols, axes } = buildMatrix(mode);
+  const container = document.getElementById('matrix');
+  container.innerHTML = '';
+
+  const allVals = rows.flatMap(r => cols.map(c => matrix[r][c]));
+  const maxVal = Math.max(1, ...allVals);
+  const logMax = Math.log(maxVal + 1);
+
+  function colorOf(v) {
+    if (v === 0) return 'transparent';
+    const t = Math.log(v + 1) / logMax;
+    const alpha = 0.15 + t * 0.75;
+    return `rgba(31,111,235,${alpha.toFixed(3)})`;
+  }
+
+  const CELL = 56;
+  const LABEL_W = 88;
+  const LABEL_H = 40;
+  const PAD_L = 16;
+  const PAD_T = 16;
+  const PAD_R = 16;
+  const PAD_B = 16;
+
+  const W = PAD_L + LABEL_W + cols.length * CELL + PAD_R;
+  const H = PAD_T + LABEL_H + rows.length * CELL + PAD_B;
+
+  const svg = d3.select('#matrix').append('svg')
+    .attr('width', W).attr('height', H);
+
+  const gridG = svg.append('g')
+    .attr('transform', `translate(${PAD_L + LABEL_W},${PAD_T + LABEL_H})`);
+
+  // 列标题
+  cols.forEach((c, j) => {
+    svg.append('text')
+      .attr('x', PAD_L + LABEL_W + j * CELL + CELL / 2)
+      .attr('y', PAD_T + LABEL_H - 8)
+      .attr('text-anchor', 'middle')
+      .attr('font-size', 12)
+      .attr('fill', colorForDim(axes.colDim || axes.dim, c))
+      .text(c);
+  });
+
+  // 行标题
+  rows.forEach((r, i) => {
+    svg.append('text')
+      .attr('x', PAD_L + LABEL_W - 8)
+      .attr('y', PAD_T + LABEL_H + i * CELL + CELL / 2)
+      .attr('text-anchor', 'end')
+      .attr('dominant-baseline', 'middle')
+      .attr('font-size', 12)
+      .attr('fill', colorForDim(axes.dim, r))
+      .text(r);
+  });
+
+  // 单元格
+  const cellsData = [];
+  rows.forEach((r, i) => {
+    cols.forEach((c, j) => {
+      cellsData.push({ r, c, i, j, v: matrix[r][c] });
+    });
+  });
+
+  gridG.selectAll('rect.cell')
+    .data(cellsData)
+    .enter().append('rect')
+    .attr('class', 'cell')
+    .attr('x', d => d.j * CELL)
+    .attr('y', d => d.i * CELL)
+    .attr('width', CELL - 1)
+    .attr('height', CELL - 1)
+    .attr('rx', 3)
+    .attr('fill', d => colorOf(d.v))
+    .attr('stroke', '#30363d')
+    .attr('stroke-width', 0.5)
+    .on('mouseenter', (ev, d) => {
+      showTip(ev, `${d.r} → ${d.c}<br>关系数: <b>${d.v}</b>`);
+      d3.select('#hl-row').attr('display', null)
+        .attr('transform', `translate(0,${d.i * CELL})`);
+      d3.select('#hl-col').attr('display', null)
+        .attr('transform', `translate(${d.j * CELL},0)`);
+    })
+    .on('mousemove', moveTip)
+    .on('mouseleave', () => {
+      hideTip();
+      d3.select('#hl-row').attr('display', 'none');
+      d3.select('#hl-col').attr('display', 'none');
+    });
+
+  // 单元格文字
+  gridG.selectAll('text.cell-text')
+    .data(cellsData)
+    .enter().append('text')
+    .attr('class', 'cell-text')
+    .attr('x', d => d.j * CELL + CELL / 2)
+    .attr('y', d => d.i * CELL + CELL / 2)
+    .attr('font-size', 11)
+    .attr('fill', d => d.v > 0 ? '#e6edf3' : 'transparent')
+    .text(d => d.v > 0 ? d.v : '');
+
+  // 对角线框
+  if (rows.length === cols.length && rows.every((r, i) => r === cols[i])) {
+    gridG.append('rect')
+      .attr('class', 'diag')
+      .attr('x', -2).attr('y', -2)
+      .attr('width', rows.length * CELL + 3)
+      .attr('height', rows.length * CELL + 3)
+      .attr('rx', 4);
+  }
+
+  // 高亮层（必须在 cell 之上，所以后加）
+  gridG.append('rect').attr('id', 'hl-row')
+    .attr('class', 'row-hl')
+    .attr('x', -2).attr('y', -2)
+    .attr('width', cols.length * CELL + 3)
+    .attr('height', CELL).attr('display', 'none');
+  gridG.append('rect').attr('id', 'hl-col')
+    .attr('class', 'col-hl')
+    .attr('x', -2).attr('y', -2)
+    .attr('width', CELL)
+    .attr('height', rows.length * CELL + 3).attr('display', 'none');
+
+  // 轴标题
+  svg.append('text').attr('class', 'axis-title')
+    .attr('x', PAD_L + LABEL_W + cols.length * CELL / 2)
+    .attr('y', 12).text('目标维度');
+
+  svg.append('text').attr('class', 'axis-title')
+    .attr('transform',
+      `translate(14,${PAD_T + LABEL_H + rows.length * CELL / 2}) rotate(-90)`)
+    .text('源维度');
+
+  // 图例
+  const legendEl = document.getElementById('legend-scale');
+  const steps = 8;
+  let legendHtml = '';
+  for (let k = 0; k < steps; k++) {
+    const t = k / (steps - 1);
+    const v = Math.round(Math.exp(t * logMax) - 1);
+    legendHtml += `<div class="legend-swatch" style="background:${colorOf(v)}"></div>`;
+  }
+  legendEl.innerHTML = legendHtml;
+  document.getElementById('legend-range').textContent = ` 0 → ${maxVal}`;
+
+  const total = allVals.reduce((a, b) => a + b, 0);
+  const nonzero = allVals.filter(v => v > 0).length;
+  document.getElementById('stat').textContent =
+    `总关系数：${total} ｜ 非零单元格：${nonzero}/${rows.length * cols.length}`;
+}
+
+const tip = document.getElementById('tip');
+function showTip(ev, html) {
+  tip.innerHTML = html;
+  tip.style.display = 'block';
+  moveTip(ev);
+}
+function moveTip(ev) {
+  tip.style.left = (ev.clientX + 14) + 'px';
+  tip.style.top = (ev.clientY + 14) + 'px';
+}
+function hideTip() { tip.style.display = 'none'; }
+
+document.querySelectorAll('.mode').forEach(btn => {
+  btn.onclick = () => {
+    document.querySelectorAll('.mode').forEach(b => b.classList.remove('on'));
+    btn.classList.add('on');
+    currentMode = btn.dataset.mode;
+    draw();
+  };
+});
+
+bootstrap();
+</script>
+</body>
+</html>

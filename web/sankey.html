@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>神话人物图谱 · Sankey 流量图</title>
+<script src="https://cdn.bootcdn.net/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script src="https://cdn.bootcdn.net/ajax/libs/d3-sankey/0.12.3/d3-sankey.min.js"></script>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, "Microsoft YaHei", sans-serif;
+         background: #0d1117; color: #e6edf3; padding: 24px; }
+  h1 { font-size: 22px; margin-bottom: 4px; }
+  .links { margin: 4px 0 20px; font-size: 13px; }
+  .links a { color: #58a6ff; text-decoration: none; margin-right: 12px; }
+  .links a:hover { text-decoration: underline; }
+  .controls { display: flex; gap: 12px; align-items: center;
+              margin: 16px 0 20px; flex-wrap: wrap; font-size: 13px; }
+  .controls label { color: #8b949e; }
+  .controls select, .controls button {
+    background: #161b22; color: #e6edf3; border: 1px solid #30363d;
+    padding: 6px 10px; border-radius: 6px; font-size: 13px; cursor: pointer;
+  }
+  .controls button:hover { border-color: #58a6ff; }
+  #sankey { width: 100%; background: #161b22; border: 1px solid #30363d;
+            border-radius: 8px; padding: 16px; }
+  svg { display: block; }
+  .node-rect { stroke: #0d1117; stroke-width: 1; cursor: pointer; }
+  .node-rect:hover { stroke: #58a6ff; stroke-width: 2; }
+  .node-label { font-size: 11px; fill: #e6edf3;
+                pointer-events: none; user-select: none; }
+  .link { fill: none; stroke-opacity: 0.45; }
+  .link:hover { stroke-opacity: 0.85; }
+  .col-title { font-size: 13px; fill: #8b949e; font-weight: 600;
+               text-anchor: middle; letter-spacing: 1px; }
+  #tip { position: fixed; pointer-events: none; background: #1f6feb;
+         color: #fff; padding: 4px 8px; border-radius: 4px;
+         font-size: 12px; display: none; z-index: 999; }
+  .mode-chips { display: flex; gap: 6px; }
+  .mode-chips button.on { background: #1f6feb; border-color: #1f6feb; }
+</style>
+</head>
+<body>
+<h1>神话人物图谱 · Sankey 流量图</h1>
+<div class="links">
+  <a href="/">← 返回图谱</a>
+  <a href="/stats.html">→ 数据统计</a>
+  <a href="/relations.html">→ 关系权重</a>
+  <a href="/matrix.html">→ 关系矩阵</a>
+</div>
+<div class="controls">
+  <label>三轴：</label>
+  <div class="mode-chips">
+    <button class="mode" data-mode="faction-niche-time">阵营 → 生态位 → 时间</button>
+    <button class="mode" data-mode="faction-source-niche">阵营 → 来源 → 生态位</button>
+    <button class="mode" data-mode="time-faction-niche">时间 → 阵营 → 生态位</button>
+  </div>
+  <label>最小流量：</label>
+  <select id="min-flow">
+    <option value="1">1</option>
+    <option value="3" selected>3</option>
+    <option value="5">5</option>
+    <option value="10">10</option>
+    <option value="20">20</option>
+  </select>
+</div>
+<div id="sankey"></div>
+<div id="tip"></div>
+<script>
+const FACTION_COLORS = {
+  '佛': '#e0b84a', '道': '#4db8b8', '冥': '#9b59b6',
+  '民间': '#58a6ff', '精怪': '#3fb950', '上古': '#e67e22',
+};
+const NICHE_COLORS = {
+  'L1': '#f85149', 'L2': '#d29922', 'L3': '#9b59b6',
+  'L4': '#58a6ff', 'L5': '#4db8b8', 'L6': '#3fb950',
+};
+const TIME_COLORS = {
+  'T创世': '#e0b84a', 'T末世': '#9b59b6', 'T历史': '#58a6ff',
+  'T节令': '#3fb950', '未分类': '#8b949e',
+};
+function colorForAxis(col, name) {
+  if (col === 0) return FACTION_COLORS[name] || '#8b949e';
+  if (col === 1) return NICHE_COLORS[name] || '#8b949e';
+  if (col === 2) return TIME_COLORS[name] || '#8b949e';
+  return '#8b949e';
+}
+let deities = [];
+let currentMode = 'faction-niche-time';
+async function loadData() {
+  deities = await fetch('/data/deities_full.json').then(r => r.json());
+  console.log('[sankey] ' + deities.length + ' 条');
+  draw();
+}
+function firstOr(arr, def) {
+  if (!arr || !arr.length) return def;
+  return arr[0];
+}
+function buildGraph(mode, minFlow) {
+  const pick = {
+    'faction-niche-time': [
+      d => d.faction || '民间',
+      d => firstOr(d.ecological_niche, '未分类'),
+      d => firstOr(d.time_tags, '未分类'),
+    ],
+    'faction-source-niche': [
+      d => d.faction || '民间',
+      d => firstOr(d.sources, '未分类'),
+      d => firstOr(d.ecological_niche, '未分类'),
+    ],
+    'time-faction-niche': [
+      d => firstOr(d.time_tags, '未分类'),
+      d => d.faction || '民间',
+      d => firstOr(d.ecological_niche, '未分类'),
+    ],
+  }[mode];
+  const nodeKey = (col, name) => 'c' + col + '|' + name;
+  const nodes = new Map();
+  const linkMap = new Map();
+  const getNode = (col, name) => {
+    const k = nodeKey(col, name);
+    if (!nodes.has(k)) nodes.set(k, { id: k, col, name, value: 0 });
+    return nodes.get(k);
+  };
+  const addLink = (col, sName, tName) => {
+    const k = col + '|' + sName + '->' + tName;
+    if (!linkMap.has(k)) {
+      linkMap.set(k, {
+        source: nodeKey(col, sName),
+        target: nodeKey(col + 1, tName),
+        col, value: 0, sourceName: sName,
+      });
+    }
+    linkMap.get(k).value += 1;
+  };
+  for (const d of deities) {
+    const a = pick[0](d), b = pick[1](d), c = pick[2](d);
+    if (!a || !b || !c) continue;
+    getNode(0, a).value += 1;
+    getNode(1, b).value += 1;
+    getNode(2, c).value += 1;
+    addLink(0, a, b);
+    addLink(1, b, c);
+  }
+  const links = [...linkMap.values()].filter(l => l.value >= minFlow);
+  const used = new Set();
+  for (const l of links) { used.add(l.source); used.add(l.target); }
+  const finalNodes = [...nodes.values()].filter(n => used.has(n.id));
+  return { nodes: finalNodes, links };
+}
+function draw() {
+  const minFlow = parseInt(document.getElementById('min-flow').value, 10);
+  const g = buildGraph(currentMode, minFlow);
+  const container = document.getElementById('sankey');
+  container.innerHTML = '';
+  const W = container.clientWidth - 32;
+  const H = Math.max(600, window.innerHeight - 200);
+  const margin = { top: 40, right: 130, bottom: 20, left: 130 };
+  const svg = d3.select('#sankey').append('svg')
+    .attr('width', W).attr('height', H)
+    .attr('viewBox', '0 0 ' + W + ' ' + H);
+  const titles = {
+    'faction-niche-time': ['阵营', '生态位', '时间'],
+    'faction-source-niche': ['阵营', '来源', '生态位'],
+    'time-faction-niche': ['时间', '阵营', '生态位'],
+  }[currentMode];
+  for (let i = 0; i < 3; i++) {
+    const x = margin.left + (i + 0.5) * (W - margin.left - margin.right) / 3;
+    svg.append('text').attr('class', 'col-title')
+      .attr('x', x).attr('y', 20).text(titles[i]);
+  }
+  const sankey = d3.sankey()
+    .nodeId(d => d.id)
+    .nodeWidth(18)
+    .nodePadding(10)
+    .nodeAlign((n) => n.col)
+    .extent([[margin.left, margin.top], [W - margin.right, H - margin.bottom]]);
+  try {
+    const graph = sankey({
+      nodes: g.nodes.map(d => ({ ...d })),
+      links: g.links.map(d => ({ ...d })),
+    });
+    svg.append('g')
+      .selectAll('path')
+      .data(graph.links)
+      .enter()
+      .append('path')
+      .attr('class', 'link')
+      .attr('d', d3.sankeyLinkHorizontal())
+      .attr('stroke', d => colorForAxis(d.col, d.sourceName))
+      .attr('stroke-width', d => Math.max(1, d.width))
+      .on('mouseenter', (ev, d) => {
+        showTip(ev, d.source.name + ' → ' + d.target.name + '<br>流量: ' + d.value);
+      })
+      .on('mousemove', (ev) => moveTip(ev))
+      .on('mouseleave', hideTip);
+    const nodeG = svg.append('g').selectAll('g')
+      .data(graph.nodes).enter().append('g');
+    nodeG.append('rect')
+      .attr('class', 'node-rect')
+      .attr('x', d => d.x0).attr('y', d => d.y0)
+      .attr('width', d => d.x1 - d.x0)
+      .attr('height', d => Math.max(1, d.y1 - d.y0))
+      .attr('fill', d => colorForAxis(d.col, d.name))
+      .on('mouseenter', (ev, d) => {
+        showTip(ev, d.name + '<br>流量: ' + d.value);
+      })
+      .on('mousemove', (ev) => moveTip(ev))
+      .on('mouseleave', hideTip);
+    nodeG.append('text')
+      .attr('class', 'node-label')
+      .attr('x', d => d.col === 0 ? d.x0 - 4 : d.x1 + 4)
+      .attr('y', d => (d.y0 + d.y1) / 2)
+      .attr('dy', '0.35em')
+      .attr('text-anchor', d => d.col === 0 ? 'end' : 'start')
+      .text(d => d.name + ' (' + d.value + ')');
+  } catch (e) {
+    console.error('[sankey] 布局失败:', e);
+    container.innerHTML = '<p style="color:#f85149;">布局失败：' + e.message + '</p>';
+  }
+}
+const tip = document.getElementById('tip');
+function showTip(ev, html) {
+  tip.innerHTML = html;
+  tip.style.display = 'block';
+  moveTip(ev);
+}
+function moveTip(ev) {
+  tip.style.left = (ev.clientX + 12) + 'px';
+  tip.style.top = (ev.clientY + 12) + 'px';
+}
+function hideTip() { tip.style.display = 'none'; }
+document.querySelectorAll('.mode').forEach(btn => {
+  btn.onclick = () => {
+    document.querySelectorAll('.mode').forEach(b => b.classList.remove('on'));
+    btn.classList.add('on');
+    currentMode = btn.dataset.mode;
+    draw();
+  };
+});
+document.getElementById('min-flow').onchange = draw;
+window.addEventListener('resize', () => {
+  clearTimeout(window._rz);
+  window._rz = setTimeout(draw, 200);
+});
+document.querySelector('.mode[data-mode="faction-niche-time"]').classList.add('on');
+loadData();
+</script>
+</body>
+</html>

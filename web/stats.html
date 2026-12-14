@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>神话人物图谱 · 数据统计</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, "Microsoft YaHei", sans-serif;
+         background: #0d1117; color: #e6edf3; padding: 24px; }
+  h1 { font-size: 22px; margin-bottom: 4px; }
+  h2 { font-size: 16px; margin: 24px 0 12px; color: #8b949e;
+       text-transform: uppercase; letter-spacing: 1px; }
+  .top { display: flex; gap: 12px; flex-wrap: wrap; margin: 16px 0 24px; }
+  .card { background: #161b22; border: 1px solid #30363d;
+          border-radius: 8px; padding: 16px 20px; min-width: 140px; }
+  .card .num { font-size: 28px; font-weight: 600; color: #58a6ff; }
+  .card .label { font-size: 12px; color: #8b949e; margin-top: 4px; }
+
+  .bar-row { display: flex; align-items: center; margin-bottom: 6px;
+             font-size: 13px; }
+  .bar-label { width: 120px; color: #8b949e; }
+  .bar-track { flex: 1; background: #21262d; height: 20px;
+               border-radius: 4px; overflow: hidden; position: relative; }
+  .bar-fill { height: 100%; background: #1f6feb; transition: width .3s; }
+  .bar-num { width: 60px; text-align: right; color: #8b949e;
+             padding-left: 8px; }
+
+  .bar-fill.faction-佛 { background: #e0b84a; }
+  .bar-fill.faction-道 { background: #4db8b8; }
+  .bar-fill.faction-冥 { background: #9b59b6; }
+  .bar-fill.faction-民间 { background: #58a6ff; }
+  .bar-fill.faction-精怪 { background: #3fb950; }
+  .bar-fill.faction-上古 { background: #e67e22; }
+
+  a { color: #58a6ff; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+</style>
+</head>
+<body>
+
+<h1>神话人物图谱 · 数据统计</h1>
+<p style="color:#8b949e;font-size:13px;margin-top:4px;">
+  <a href="/">← 返回图谱</a>
+  <a href="/sankey.html">→ Sankey</a>
+  <a href="/relations.html">→ 关系权重</a>
+  <a href="/matrix.html">→ 关系矩阵</a>
+</p>
+
+<div class="top" id="top-cards"></div>
+
+<h2>阵营分布</h2>
+<div id="faction-bars"></div>
+
+<h2>生态位分布</h2>
+<div id="niche-bars"></div>
+
+<h2>来源分布</h2>
+<div id="source-bars"></div>
+
+<h2>文献 TOP 30</h2>
+<div id="doc-bars"></div>
+
+<h2>功能分布</h2>
+<div id="func-bars"></div>
+
+<script>
+async function bootstrap() {
+  const deities = await fetch('/data/deities_full.json').then(r => r.json());
+  const relations = await fetch('/data/relations_full.json').then(r => r.json());
+
+  // 顶部卡片
+  const cards = [
+    { num: deities.length, label: '神明总数' },
+    { num: relations.length, label: '关系总数' },
+    { num: new Set(deities.map(d => d.faction)).size, label: '阵营' },
+    { num: new Set(deities.flatMap(d => d.ecological_niche)).size, label: '生态位' },
+    { num: new Set(deities.flatMap(d => d.documentary_basis)).size, label: '文献' },
+  ];
+  document.getElementById('top-cards').innerHTML = cards.map(c =>
+    `<div class="card"><div class="num">${c.num}</div>
+     <div class="label">${c.label}</div></div>`).join('');
+
+  // 阵营
+  renderBars('faction-bars', countBy(deities, d => d.faction), true);
+
+  // 生态位
+  renderBars('niche-bars', countByMulti(deities, d => d.ecological_niche));
+
+  // 来源
+  renderBars('source-bars', countByMulti(deities, d => d.sources));
+
+  // 文献
+  const docs = countByMulti(deities, d => d.documentary_basis);
+  renderBars('doc-bars', docs.slice(0, 30));
+
+  // 功能
+  const funcs = countByMulti(deities, d => d.functions);
+  renderBars('func-bars', funcs.slice(0, 30));
+}
+
+function countBy(arr, keyFn) {
+  const c = {};
+  for (const x of arr) {
+    const k = keyFn(x) || '未分类';
+    c[k] = (c[k] || 0) + 1;
+  }
+  return Object.entries(c).sort((a, b) => b[1] - a[1]);
+}
+
+function countByMulti(arr, keyFn) {
+  const c = {};
+  for (const x of arr) {
+    for (const k of (keyFn(x) || [])) {
+      if (k && k !== '—') c[k] = (c[k] || 0) + 1;
+    }
+  }
+  return Object.entries(c).sort((a, b) => b[1] - a[1]);
+}
+
+function renderBars(elId, data, isFaction = false) {
+  const el = document.getElementById(elId);
+  if (!data.length) { el.innerHTML = '<p style="color:#8b949e">无数据</p>'; return; }
+  const max = data[0][1];
+  el.innerHTML = data.map(([k, v]) => {
+    const pct = (v / max * 100).toFixed(1);
+    const cls = isFaction ? `faction-${k}` : '';
+    return `<div class="bar-row">
+      <div class="bar-label">${k}</div>
+      <div class="bar-track"><div class="bar-fill ${cls}" style="width:${pct}%"></div></div>
+      <div class="bar-num">${v}</div>
+    </div>`;
+  }).join('');
+}
+
+bootstrap();
+</script>
+</body>
+</html>

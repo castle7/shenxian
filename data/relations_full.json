@@ -1,0 +1,7722 @@
+[
+  {
+    "source": "S001",
+    "type": "从属",
+    "target": "S280"
+  },
+  {
+    "source": "S002",
+    "type": "并祀",
+    "target": "S074"
+  },
+  {
+    "source": "S003",
+    "type": "从属",
+    "target": "S280"
+  },
+  {
+    "source": "S006",
+    "type": "敌对",
+    "target": "S074"
+  },
+  {
+    "source": "S011",
+    "type": "敌对",
+    "target": "S1000"
+  },
+  {
+    "source": "S011",
+    "type": "部将",
+    "target": "S015"
+  },
+  {
+    "source": "S013",
+    "type": "师承",
+    "target": "S306"
+  },
+  {
+    "source": "S015",
+    "type": "部将",
+    "target": "S011"
+  },
+  {
+    "source": "S016",
+    "type": "部将",
+    "target": "S011"
+  },
+  {
+    "source": "S020",
+    "type": "部属",
+    "target": "S023"
+  },
+  {
+    "source": "S021",
+    "type": "并祀",
+    "target": "S020"
+  },
+  {
+    "source": "S022",
+    "type": "部属",
+    "target": "S023"
+  },
+  {
+    "source": "S024",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S024",
+    "type": "从属",
+    "target": "S028"
+  },
+  {
+    "source": "S028",
+    "type": "部属",
+    "target": "S023"
+  },
+  {
+    "source": "S029",
+    "type": "从属",
+    "target": "S022"
+  },
+  {
+    "source": "S030",
+    "type": "从属",
+    "target": "S029"
+  },
+  {
+    "source": "S042",
+    "type": "从属",
+    "target": "S194"
+  },
+  {
+    "source": "S046",
+    "type": "从属",
+    "target": "S022"
+  },
+  {
+    "source": "S047",
+    "type": "部将",
+    "target": "S298"
+  },
+  {
+    "source": "S047",
+    "type": "部将",
+    "target": "S299"
+  },
+  {
+    "source": "S050",
+    "type": "从属",
+    "target": "S280"
+  },
+  {
+    "source": "S050",
+    "type": "师承",
+    "target": "S068"
+  },
+  {
+    "source": "S061",
+    "type": "师承",
+    "target": "S337"
+  },
+  {
+    "source": "S061",
+    "type": "并祀",
+    "target": "S336"
+  },
+  {
+    "source": "S062",
+    "type": "师承",
+    "target": "S050"
+  },
+  {
+    "source": "S062",
+    "type": "部属",
+    "target": "S669"
+  },
+  {
+    "source": "S062",
+    "type": "部属",
+    "target": "S670"
+  },
+  {
+    "source": "S065",
+    "type": "配偶",
+    "target": "S069"
+  },
+  {
+    "source": "S066",
+    "type": "师承",
+    "target": "S216"
+  },
+  {
+    "source": "S066",
+    "type": "配偶",
+    "target": "S735"
+  },
+  {
+    "source": "S067",
+    "type": "师承",
+    "target": "S722"
+  },
+  {
+    "source": "S068",
+    "type": "师承",
+    "target": "S050"
+  },
+  {
+    "source": "S069",
+    "type": "师承",
+    "target": "S337"
+  },
+  {
+    "source": "S069",
+    "type": "配偶",
+    "target": "S065"
+  },
+  {
+    "source": "S070",
+    "type": "从属",
+    "target": "S065"
+  },
+  {
+    "source": "S071",
+    "type": "部属",
+    "target": "S422"
+  },
+  {
+    "source": "S072",
+    "type": "部属",
+    "target": "S074"
+  },
+  {
+    "source": "S073",
+    "type": "部属",
+    "target": "S074"
+  },
+  {
+    "source": "S074",
+    "type": "师承",
+    "target": "S072"
+  },
+  {
+    "source": "S074",
+    "type": "师承",
+    "target": "S073"
+  },
+  {
+    "source": "S074",
+    "type": "配偶",
+    "target": "S360"
+  },
+  {
+    "source": "S080",
+    "type": "从属",
+    "target": "S041"
+  },
+  {
+    "source": "S087",
+    "type": "师承",
+    "target": "S208"
+  },
+  {
+    "source": "S092",
+    "type": "师承",
+    "target": "S050"
+  },
+  {
+    "source": "S099",
+    "type": "师承",
+    "target": "S068"
+  },
+  {
+    "source": "S100",
+    "type": "师承",
+    "target": "S050"
+  },
+  {
+    "source": "S101",
+    "type": "从属",
+    "target": "S300"
+  },
+  {
+    "source": "S104",
+    "type": "并祀",
+    "target": "S105"
+  },
+  {
+    "source": "S105",
+    "type": "并祀",
+    "target": "S104"
+  },
+  {
+    "source": "S115",
+    "type": "同源",
+    "target": "S208"
+  },
+  {
+    "source": "S117",
+    "type": "部属",
+    "target": "S142"
+  },
+  {
+    "source": "S123",
+    "type": "部属",
+    "target": "S422"
+  },
+  {
+    "source": "S127",
+    "type": "部属",
+    "target": "S143"
+  },
+  {
+    "source": "S129",
+    "type": "配偶",
+    "target": "S130"
+  },
+  {
+    "source": "S130",
+    "type": "配偶",
+    "target": "S129"
+  },
+  {
+    "source": "S131",
+    "type": "师承",
+    "target": "S337"
+  },
+  {
+    "source": "S131",
+    "type": "部属",
+    "target": "S225"
+  },
+  {
+    "source": "S136",
+    "type": "部属",
+    "target": "S138"
+  },
+  {
+    "source": "S137",
+    "type": "师承",
+    "target": "S138"
+  },
+  {
+    "source": "S138",
+    "type": "部属",
+    "target": "S137"
+  },
+  {
+    "source": "S142",
+    "type": "从属",
+    "target": "S117"
+  },
+  {
+    "source": "S143",
+    "type": "师承",
+    "target": "S065"
+  },
+  {
+    "source": "S143",
+    "type": "部属",
+    "target": "S144"
+  },
+  {
+    "source": "S143",
+    "type": "部属",
+    "target": "S145"
+  },
+  {
+    "source": "S144",
+    "type": "师承",
+    "target": "S143"
+  },
+  {
+    "source": "S144",
+    "type": "部属",
+    "target": "S143"
+  },
+  {
+    "source": "S145",
+    "type": "师承",
+    "target": "S143"
+  },
+  {
+    "source": "S145",
+    "type": "部属",
+    "target": "S143"
+  },
+  {
+    "source": "S152",
+    "type": "并祀",
+    "target": "S1587"
+  },
+  {
+    "source": "S154",
+    "type": "部属",
+    "target": "S155"
+  },
+  {
+    "source": "S155",
+    "type": "部属",
+    "target": "S154"
+  },
+  {
+    "source": "S174",
+    "type": "化身",
+    "target": "S040"
+  },
+  {
+    "source": "S180",
+    "type": "从属",
+    "target": "S194"
+  },
+  {
+    "source": "S182",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S183",
+    "type": "并祀",
+    "target": "S047"
+  },
+  {
+    "source": "S193",
+    "type": "从属",
+    "target": "S192"
+  },
+  {
+    "source": "S195",
+    "type": "配偶",
+    "target": "S096"
+  },
+  {
+    "source": "S208",
+    "type": "部属",
+    "target": "S087"
+  },
+  {
+    "source": "S214",
+    "type": "部属",
+    "target": "S215"
+  },
+  {
+    "source": "S215",
+    "type": "师承",
+    "target": "S214"
+  },
+  {
+    "source": "S215",
+    "type": "部属",
+    "target": "S216"
+  },
+  {
+    "source": "S216",
+    "type": "师承",
+    "target": "S215"
+  },
+  {
+    "source": "S216",
+    "type": "部属",
+    "target": "S066"
+  },
+  {
+    "source": "S217",
+    "type": "部属",
+    "target": "S768"
+  },
+  {
+    "source": "S217",
+    "type": "部属",
+    "target": "S771"
+  },
+  {
+    "source": "S218",
+    "type": "师承",
+    "target": "S770"
+  },
+  {
+    "source": "S219",
+    "type": "部属",
+    "target": "S750"
+  },
+  {
+    "source": "S220",
+    "type": "师承",
+    "target": "S754"
+  },
+  {
+    "source": "S223",
+    "type": "部属",
+    "target": "S224"
+  },
+  {
+    "source": "S224",
+    "type": "师承",
+    "target": "S131"
+  },
+  {
+    "source": "S224",
+    "type": "部属",
+    "target": "S408"
+  },
+  {
+    "source": "S225",
+    "type": "师承",
+    "target": "S131"
+  },
+  {
+    "source": "S225",
+    "type": "部属",
+    "target": "S226"
+  },
+  {
+    "source": "S225",
+    "type": "部属",
+    "target": "S228"
+  },
+  {
+    "source": "S225",
+    "type": "部属",
+    "target": "S413"
+  },
+  {
+    "source": "S225",
+    "type": "部属",
+    "target": "S414"
+  },
+  {
+    "source": "S225",
+    "type": "部属",
+    "target": "S415"
+  },
+  {
+    "source": "S225",
+    "type": "部属",
+    "target": "S416"
+  },
+  {
+    "source": "S225",
+    "type": "部属",
+    "target": "S417"
+  },
+  {
+    "source": "S226",
+    "type": "师承",
+    "target": "S225"
+  },
+  {
+    "source": "S227",
+    "type": "师承",
+    "target": "S410"
+  },
+  {
+    "source": "S228",
+    "type": "师承",
+    "target": "S225"
+  },
+  {
+    "source": "S228",
+    "type": "配偶",
+    "target": "S413"
+  },
+  {
+    "source": "S281",
+    "type": "从属",
+    "target": "S280"
+  },
+  {
+    "source": "S283",
+    "type": "部属",
+    "target": "S290"
+  },
+  {
+    "source": "S284",
+    "type": "从属",
+    "target": "S281"
+  },
+  {
+    "source": "S289",
+    "type": "部属",
+    "target": "S107"
+  },
+  {
+    "source": "S290",
+    "type": "从属",
+    "target": "S281"
+  },
+  {
+    "source": "S291",
+    "type": "从属",
+    "target": "S281"
+  },
+  {
+    "source": "S295",
+    "type": "敌对",
+    "target": "S010"
+  },
+  {
+    "source": "S298",
+    "type": "从属",
+    "target": "S047"
+  },
+  {
+    "source": "S298",
+    "type": "部将",
+    "target": "S047"
+  },
+  {
+    "source": "S299",
+    "type": "从属",
+    "target": "S047"
+  },
+  {
+    "source": "S299",
+    "type": "部将",
+    "target": "S047"
+  },
+  {
+    "source": "S300",
+    "type": "从属",
+    "target": "S101"
+  },
+  {
+    "source": "S306",
+    "type": "师承",
+    "target": "S307"
+  },
+  {
+    "source": "S306",
+    "type": "部属",
+    "target": "S013"
+  },
+  {
+    "source": "S307",
+    "type": "部属",
+    "target": "S306"
+  },
+  {
+    "source": "S309",
+    "type": "部将",
+    "target": "S011"
+  },
+  {
+    "source": "S310",
+    "type": "从属",
+    "target": "S291"
+  },
+  {
+    "source": "S311",
+    "type": "从属",
+    "target": "S291"
+  },
+  {
+    "source": "S312",
+    "type": "从属",
+    "target": "S291"
+  },
+  {
+    "source": "S313",
+    "type": "部将",
+    "target": "S011"
+  },
+  {
+    "source": "S321",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S322",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S323",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S324",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S325",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S337",
+    "type": "师承",
+    "target": "S069"
+  },
+  {
+    "source": "S337",
+    "type": "并祀",
+    "target": "S336"
+  },
+  {
+    "source": "S337",
+    "type": "部属",
+    "target": "S061"
+  },
+  {
+    "source": "S337",
+    "type": "部属",
+    "target": "S131"
+  },
+  {
+    "source": "S339",
+    "type": "师承",
+    "target": "S050"
+  },
+  {
+    "source": "S339",
+    "type": "并祀",
+    "target": "S336"
+  },
+  {
+    "source": "S340",
+    "type": "师承",
+    "target": "S338"
+  },
+  {
+    "source": "S340",
+    "type": "并祀",
+    "target": "S336"
+  },
+  {
+    "source": "S341",
+    "type": "师承",
+    "target": "S338"
+  },
+  {
+    "source": "S341",
+    "type": "并祀",
+    "target": "S336"
+  },
+  {
+    "source": "S342",
+    "type": "师承",
+    "target": "S337"
+  },
+  {
+    "source": "S342",
+    "type": "并祀",
+    "target": "S336"
+  },
+  {
+    "source": "S343",
+    "type": "师承",
+    "target": "S338"
+  },
+  {
+    "source": "S343",
+    "type": "并祀",
+    "target": "S336"
+  },
+  {
+    "source": "S344",
+    "type": "并祀",
+    "target": "S336"
+  },
+  {
+    "source": "S347",
+    "type": "师承",
+    "target": "S225"
+  },
+  {
+    "source": "S355",
+    "type": "从属",
+    "target": "S354"
+  },
+  {
+    "source": "S356",
+    "type": "从属",
+    "target": "S354"
+  },
+  {
+    "source": "S357",
+    "type": "部将",
+    "target": "S010"
+  },
+  {
+    "source": "S358",
+    "type": "部将",
+    "target": "S010"
+  },
+  {
+    "source": "S360",
+    "type": "配偶",
+    "target": "S074"
+  },
+  {
+    "source": "S372",
+    "type": "从属",
+    "target": "S047"
+  },
+  {
+    "source": "S372",
+    "type": "部将",
+    "target": "S047"
+  },
+  {
+    "source": "S373",
+    "type": "部属",
+    "target": "S041"
+  },
+  {
+    "source": "S374",
+    "type": "部属",
+    "target": "S041"
+  },
+  {
+    "source": "S375",
+    "type": "部属",
+    "target": "S041"
+  },
+  {
+    "source": "S408",
+    "type": "从属",
+    "target": "S224"
+  },
+  {
+    "source": "S410",
+    "type": "从属",
+    "target": "S224"
+  },
+  {
+    "source": "S413",
+    "type": "师承",
+    "target": "S225"
+  },
+  {
+    "source": "S414",
+    "type": "师承",
+    "target": "S225"
+  },
+  {
+    "source": "S415",
+    "type": "师承",
+    "target": "S225"
+  },
+  {
+    "source": "S416",
+    "type": "师承",
+    "target": "S225"
+  },
+  {
+    "source": "S417",
+    "type": "师承",
+    "target": "S225"
+  },
+  {
+    "source": "S471",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S472",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S473",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S474",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S475",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S476",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S477",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S478",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S479",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S480",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S481",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S482",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S483",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S484",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S485",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S486",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S487",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S488",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S489",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S490",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S491",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S492",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S493",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S494",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S495",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S496",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S497",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S498",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S499",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S503",
+    "type": "从属",
+    "target": "S117"
+  },
+  {
+    "source": "S504",
+    "type": "从属",
+    "target": "S288"
+  },
+  {
+    "source": "S515",
+    "type": "从属",
+    "target": "S117"
+  },
+  {
+    "source": "S516",
+    "type": "从属",
+    "target": "S505"
+  },
+  {
+    "source": "S517",
+    "type": "配偶",
+    "target": "S518"
+  },
+  {
+    "source": "S518",
+    "type": "配偶",
+    "target": "S517"
+  },
+  {
+    "source": "S519",
+    "type": "从属",
+    "target": "S107"
+  },
+  {
+    "source": "S520",
+    "type": "从属",
+    "target": "S106"
+  },
+  {
+    "source": "S521",
+    "type": "从属",
+    "target": "S106"
+  },
+  {
+    "source": "S526",
+    "type": "配偶",
+    "target": "S527"
+  },
+  {
+    "source": "S527",
+    "type": "配偶",
+    "target": "S526"
+  },
+  {
+    "source": "S528",
+    "type": "从属",
+    "target": "S109"
+  },
+  {
+    "source": "S538",
+    "type": "从属",
+    "target": "S022"
+  },
+  {
+    "source": "S540",
+    "type": "从属",
+    "target": "S117"
+  },
+  {
+    "source": "S543",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S554",
+    "type": "从属",
+    "target": "S040"
+  },
+  {
+    "source": "S561",
+    "type": "从属",
+    "target": "S117"
+  },
+  {
+    "source": "S562",
+    "type": "从属",
+    "target": "S104"
+  },
+  {
+    "source": "S563",
+    "type": "配偶",
+    "target": "S561"
+  },
+  {
+    "source": "S564",
+    "type": "从属",
+    "target": "S103"
+  },
+  {
+    "source": "S567",
+    "type": "部属",
+    "target": "S585"
+  },
+  {
+    "source": "S585",
+    "type": "师承",
+    "target": "S567"
+  },
+  {
+    "source": "S610",
+    "type": "师承",
+    "target": "S065"
+  },
+  {
+    "source": "S613",
+    "type": "并祀",
+    "target": "S614"
+  },
+  {
+    "source": "S614",
+    "type": "并祀",
+    "target": "S613"
+  },
+  {
+    "source": "S662",
+    "type": "部属",
+    "target": "S663"
+  },
+  {
+    "source": "S663",
+    "type": "部属",
+    "target": "S662"
+  },
+  {
+    "source": "S664",
+    "type": "并祀",
+    "target": "S665"
+  },
+  {
+    "source": "S665",
+    "type": "并祀",
+    "target": "S664"
+  },
+  {
+    "source": "S666",
+    "type": "师承",
+    "target": "S667"
+  },
+  {
+    "source": "S667",
+    "type": "部属",
+    "target": "S666"
+  },
+  {
+    "source": "S669",
+    "type": "师承",
+    "target": "S062"
+  },
+  {
+    "source": "S669",
+    "type": "并祀",
+    "target": "S062"
+  },
+  {
+    "source": "S670",
+    "type": "师承",
+    "target": "S062"
+  },
+  {
+    "source": "S670",
+    "type": "并祀",
+    "target": "S062"
+  },
+  {
+    "source": "S672",
+    "type": "师承",
+    "target": "S673"
+  },
+  {
+    "source": "S672",
+    "type": "并祀",
+    "target": "S2450"
+  },
+  {
+    "source": "S673",
+    "type": "师承",
+    "target": "S672"
+  },
+  {
+    "source": "S674",
+    "type": "师承",
+    "target": "S062"
+  },
+  {
+    "source": "S677",
+    "type": "师承",
+    "target": "S062"
+  },
+  {
+    "source": "S693",
+    "type": "师承",
+    "target": "S694"
+  },
+  {
+    "source": "S705",
+    "type": "并祀",
+    "target": "S706"
+  },
+  {
+    "source": "S706",
+    "type": "并祀",
+    "target": "S705"
+  },
+  {
+    "source": "S711",
+    "type": "部属",
+    "target": "S337"
+  },
+  {
+    "source": "S719",
+    "type": "部属",
+    "target": "S720"
+  },
+  {
+    "source": "S720",
+    "type": "部属",
+    "target": "S719"
+  },
+  {
+    "source": "S721",
+    "type": "部属",
+    "target": "S722"
+  },
+  {
+    "source": "S722",
+    "type": "师承",
+    "target": "S721"
+  },
+  {
+    "source": "S722",
+    "type": "部属",
+    "target": "S067"
+  },
+  {
+    "source": "S723",
+    "type": "师承",
+    "target": "S724"
+  },
+  {
+    "source": "S724",
+    "type": "部属",
+    "target": "S723"
+  },
+  {
+    "source": "S727",
+    "type": "师承",
+    "target": "S067"
+  },
+  {
+    "source": "S727",
+    "type": "并祀",
+    "target": "S067"
+  },
+  {
+    "source": "S728",
+    "type": "师承",
+    "target": "S067"
+  },
+  {
+    "source": "S728",
+    "type": "并祀",
+    "target": "S067"
+  },
+  {
+    "source": "S729",
+    "type": "师承",
+    "target": "S067"
+  },
+  {
+    "source": "S729",
+    "type": "并祀",
+    "target": "S067"
+  },
+  {
+    "source": "S730",
+    "type": "并祀",
+    "target": "S067"
+  },
+  {
+    "source": "S730",
+    "type": "部属",
+    "target": "S067"
+  },
+  {
+    "source": "S731",
+    "type": "配偶",
+    "target": "S732"
+  },
+  {
+    "source": "S732",
+    "type": "配偶",
+    "target": "S731"
+  },
+  {
+    "source": "S734",
+    "type": "部属",
+    "target": "S066"
+  },
+  {
+    "source": "S734",
+    "type": "部属",
+    "target": "S735"
+  },
+  {
+    "source": "S735",
+    "type": "部属",
+    "target": "S734"
+  },
+  {
+    "source": "S735",
+    "type": "配偶",
+    "target": "S066"
+  },
+  {
+    "source": "S736",
+    "type": "并祀",
+    "target": "S737"
+  },
+  {
+    "source": "S737",
+    "type": "并祀",
+    "target": "S736"
+  },
+  {
+    "source": "S742",
+    "type": "并祀",
+    "target": "S067"
+  },
+  {
+    "source": "S742",
+    "type": "部属",
+    "target": "S067"
+  },
+  {
+    "source": "S743",
+    "type": "并祀",
+    "target": "S067"
+  },
+  {
+    "source": "S743",
+    "type": "部属",
+    "target": "S742"
+  },
+  {
+    "source": "S744",
+    "type": "并祀",
+    "target": "S067"
+  },
+  {
+    "source": "S744",
+    "type": "部属",
+    "target": "S743"
+  },
+  {
+    "source": "S745",
+    "type": "配偶",
+    "target": "S746"
+  },
+  {
+    "source": "S746",
+    "type": "配偶",
+    "target": "S745"
+  },
+  {
+    "source": "S747",
+    "type": "师承",
+    "target": "S745"
+  },
+  {
+    "source": "S749",
+    "type": "师承",
+    "target": "S214"
+  },
+  {
+    "source": "S749",
+    "type": "师承",
+    "target": "S698"
+  },
+  {
+    "source": "S750",
+    "type": "部属",
+    "target": "S751"
+  },
+  {
+    "source": "S751",
+    "type": "师承",
+    "target": "S750"
+  },
+  {
+    "source": "S753",
+    "type": "师承",
+    "target": "S754"
+  },
+  {
+    "source": "S753",
+    "type": "并祀",
+    "target": "S754"
+  },
+  {
+    "source": "S754",
+    "type": "师承",
+    "target": "S753"
+  },
+  {
+    "source": "S754",
+    "type": "并祀",
+    "target": "S753"
+  },
+  {
+    "source": "S756",
+    "type": "师承",
+    "target": "S757"
+  },
+  {
+    "source": "S757",
+    "type": "部属",
+    "target": "S756"
+  },
+  {
+    "source": "S761",
+    "type": "部属",
+    "target": "S762"
+  },
+  {
+    "source": "S762",
+    "type": "部属",
+    "target": "S761"
+  },
+  {
+    "source": "S768",
+    "type": "师承",
+    "target": "S217"
+  },
+  {
+    "source": "S770",
+    "type": "部属",
+    "target": "S218"
+  },
+  {
+    "source": "S771",
+    "type": "师承",
+    "target": "S218"
+  },
+  {
+    "source": "S773",
+    "type": "师承",
+    "target": "S217"
+  },
+  {
+    "source": "S778",
+    "type": "配偶",
+    "target": "S779"
+  },
+  {
+    "source": "S779",
+    "type": "从属",
+    "target": "S040"
+  },
+  {
+    "source": "S779",
+    "type": "配偶",
+    "target": "S778"
+  },
+  {
+    "source": "S783",
+    "type": "师承",
+    "target": "S065"
+  },
+  {
+    "source": "S785",
+    "type": "师承",
+    "target": "S786"
+  },
+  {
+    "source": "S786",
+    "type": "部属",
+    "target": "S785"
+  },
+  {
+    "source": "S800",
+    "type": "部属",
+    "target": "S801"
+  },
+  {
+    "source": "S801",
+    "type": "部属",
+    "target": "S800"
+  },
+  {
+    "source": "S918",
+    "type": "师承",
+    "target": "S227"
+  },
+  {
+    "source": "S993",
+    "type": "部属",
+    "target": "S168"
+  },
+  {
+    "source": "S1000",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1005",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1006",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1007",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1008",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1017",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1039",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1040",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1041",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1042",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1043",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1044",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1045",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1046",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1047",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1048",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1049",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1050",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1051",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1052",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1053",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1054",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1055",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1056",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1057",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1058",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1059",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1060",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1061",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1062",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1063",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1064",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1065",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1066",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1067",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1069",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1071",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1073",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1079",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1081",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1082",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1083",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1087",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1088",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1089",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1090",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1091",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1092",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1093",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1094",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1095",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1096",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1097",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1098",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1099",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1100",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1105",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1106",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1107",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1108",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1110",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1112",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1113",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1114",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1116",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1119",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1120",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1121",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1122",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1123",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1124",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1125",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1126",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1127",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1128",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1129",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1130",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1131",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1132",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1133",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1134",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1136",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1137",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1138",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1139",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1140",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1141",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1142",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1143",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1144",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1145",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1146",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1147",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1148",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1149",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1315",
+    "type": "化身",
+    "target": "S040"
+  },
+  {
+    "source": "S1316",
+    "type": "化身",
+    "target": "S040"
+  },
+  {
+    "source": "S1317",
+    "type": "化身",
+    "target": "S040"
+  },
+  {
+    "source": "S1318",
+    "type": "化身",
+    "target": "S040"
+  },
+  {
+    "source": "S1319",
+    "type": "化身",
+    "target": "S040"
+  },
+  {
+    "source": "S1320",
+    "type": "化身",
+    "target": "S040"
+  },
+  {
+    "source": "S1321",
+    "type": "化身",
+    "target": "S040"
+  },
+  {
+    "source": "S1322",
+    "type": "化身",
+    "target": "S040"
+  },
+  {
+    "source": "S1323",
+    "type": "化身",
+    "target": "S040"
+  },
+  {
+    "source": "S1324",
+    "type": "化身",
+    "target": "S040"
+  },
+  {
+    "source": "S1325",
+    "type": "化身",
+    "target": "S040"
+  },
+  {
+    "source": "S1326",
+    "type": "化身",
+    "target": "S040"
+  },
+  {
+    "source": "S1327",
+    "type": "从属",
+    "target": "S040"
+  },
+  {
+    "source": "S1330",
+    "type": "从属",
+    "target": "S1329"
+  },
+  {
+    "source": "S1331",
+    "type": "从属",
+    "target": "S1329"
+  },
+  {
+    "source": "S1332",
+    "type": "从属",
+    "target": "S1329"
+  },
+  {
+    "source": "S1333",
+    "type": "从属",
+    "target": "S1329"
+  },
+  {
+    "source": "S1334",
+    "type": "从属",
+    "target": "S1329"
+  },
+  {
+    "source": "S1335",
+    "type": "从属",
+    "target": "S1329"
+  },
+  {
+    "source": "S1336",
+    "type": "从属",
+    "target": "S1329"
+  },
+  {
+    "source": "S1337",
+    "type": "从属",
+    "target": "S1329"
+  },
+  {
+    "source": "S1338",
+    "type": "从属",
+    "target": "S1329"
+  },
+  {
+    "source": "S1339",
+    "type": "从属",
+    "target": "S1329"
+  },
+  {
+    "source": "S1340",
+    "type": "从属",
+    "target": "S1329"
+  },
+  {
+    "source": "S1341",
+    "type": "从属",
+    "target": "S1329"
+  },
+  {
+    "source": "S1342",
+    "type": "从属",
+    "target": "S1329"
+  },
+  {
+    "source": "S1343",
+    "type": "从属",
+    "target": "S1329"
+  },
+  {
+    "source": "S1344",
+    "type": "从属",
+    "target": "S1329"
+  },
+  {
+    "source": "S1346",
+    "type": "从属",
+    "target": "S1353"
+  },
+  {
+    "source": "S1347",
+    "type": "从属",
+    "target": "S1353"
+  },
+  {
+    "source": "S1348",
+    "type": "从属",
+    "target": "S1353"
+  },
+  {
+    "source": "S1349",
+    "type": "从属",
+    "target": "S1353"
+  },
+  {
+    "source": "S1350",
+    "type": "从属",
+    "target": "S1353"
+  },
+  {
+    "source": "S1351",
+    "type": "从属",
+    "target": "S1353"
+  },
+  {
+    "source": "S1352",
+    "type": "从属",
+    "target": "S1353"
+  },
+  {
+    "source": "S1354",
+    "type": "从属",
+    "target": "S004"
+  },
+  {
+    "source": "S1355",
+    "type": "从属",
+    "target": "S004"
+  },
+  {
+    "source": "S1356",
+    "type": "从属",
+    "target": "S004"
+  },
+  {
+    "source": "S1357",
+    "type": "从属",
+    "target": "S1355"
+  },
+  {
+    "source": "S1358",
+    "type": "从属",
+    "target": "S1355"
+  },
+  {
+    "source": "S1359",
+    "type": "从属",
+    "target": "S1355"
+  },
+  {
+    "source": "S1360",
+    "type": "从属",
+    "target": "S1355"
+  },
+  {
+    "source": "S1361",
+    "type": "从属",
+    "target": "S1355"
+  },
+  {
+    "source": "S1362",
+    "type": "从属",
+    "target": "S1355"
+  },
+  {
+    "source": "S1363",
+    "type": "从属",
+    "target": "S1355"
+  },
+  {
+    "source": "S1364",
+    "type": "从属",
+    "target": "S1355"
+  },
+  {
+    "source": "S1365",
+    "type": "从属",
+    "target": "S1355"
+  },
+  {
+    "source": "S1366",
+    "type": "从属",
+    "target": "S1355"
+  },
+  {
+    "source": "S1367",
+    "type": "从属",
+    "target": "S1355"
+  },
+  {
+    "source": "S1368",
+    "type": "从属",
+    "target": "S1355"
+  },
+  {
+    "source": "S1369",
+    "type": "从属",
+    "target": "S1355"
+  },
+  {
+    "source": "S1370",
+    "type": "从属",
+    "target": "S1355"
+  },
+  {
+    "source": "S1371",
+    "type": "从属",
+    "target": "S1355"
+  },
+  {
+    "source": "S1372",
+    "type": "从属",
+    "target": "S1355"
+  },
+  {
+    "source": "S1373",
+    "type": "从属",
+    "target": "S1355"
+  },
+  {
+    "source": "S1374",
+    "type": "从属",
+    "target": "S1355"
+  },
+  {
+    "source": "S1387",
+    "type": "并祀",
+    "target": "S1553"
+  },
+  {
+    "source": "S1439",
+    "type": "从属",
+    "target": "S194"
+  },
+  {
+    "source": "S1440",
+    "type": "从属",
+    "target": "S194"
+  },
+  {
+    "source": "S1441",
+    "type": "从属",
+    "target": "S194"
+  },
+  {
+    "source": "S1461",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1462",
+    "type": "从属",
+    "target": "S022"
+  },
+  {
+    "source": "S1463",
+    "type": "从属",
+    "target": "S1462"
+  },
+  {
+    "source": "S1464",
+    "type": "从属",
+    "target": "S1462"
+  },
+  {
+    "source": "S1465",
+    "type": "从属",
+    "target": "S1462"
+  },
+  {
+    "source": "S1466",
+    "type": "从属",
+    "target": "S1462"
+  },
+  {
+    "source": "S1467",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1468",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1469",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1470",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1471",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1472",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1473",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1474",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1475",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1477",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1478",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1479",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1480",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1481",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1482",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1483",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1484",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1485",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1486",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1487",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1488",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1490",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1491",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1492",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1493",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1494",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1495",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1496",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1497",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1498",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1499",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1500",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1501",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1502",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1503",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1504",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1505",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1506",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1507",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1508",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1509",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1510",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1511",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1512",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1513",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1514",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1515",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1516",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1519",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1520",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1521",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1522",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1523",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1524",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1525",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1526",
+    "type": "从属",
+    "target": "S074"
+  },
+  {
+    "source": "S1527",
+    "type": "从属",
+    "target": "S074"
+  },
+  {
+    "source": "S1528",
+    "type": "从属",
+    "target": "S1527"
+  },
+  {
+    "source": "S1529",
+    "type": "从属",
+    "target": "S1526"
+  },
+  {
+    "source": "S1530",
+    "type": "从属",
+    "target": "S281"
+  },
+  {
+    "source": "S1531",
+    "type": "从属",
+    "target": "S289"
+  },
+  {
+    "source": "S1532",
+    "type": "从属",
+    "target": "S067"
+  },
+  {
+    "source": "S1533",
+    "type": "从属",
+    "target": "S117"
+  },
+  {
+    "source": "S1534",
+    "type": "从属",
+    "target": "S1618"
+  },
+  {
+    "source": "S1535",
+    "type": "从属",
+    "target": "S044"
+  },
+  {
+    "source": "S1536",
+    "type": "从属",
+    "target": "S050"
+  },
+  {
+    "source": "S1537",
+    "type": "从属",
+    "target": "S194"
+  },
+  {
+    "source": "S1538",
+    "type": "从属",
+    "target": "S079"
+  },
+  {
+    "source": "S1540",
+    "type": "从属",
+    "target": "S359"
+  },
+  {
+    "source": "S1545",
+    "type": "从属",
+    "target": "S048"
+  },
+  {
+    "source": "S1546",
+    "type": "从属",
+    "target": "S041"
+  },
+  {
+    "source": "S1547",
+    "type": "从属",
+    "target": "S048"
+  },
+  {
+    "source": "S1548",
+    "type": "从属",
+    "target": "S048"
+  },
+  {
+    "source": "S1549",
+    "type": "从属",
+    "target": "S048"
+  },
+  {
+    "source": "S1550",
+    "type": "并祀",
+    "target": "S040"
+  },
+  {
+    "source": "S1550",
+    "type": "并祀",
+    "target": "S092"
+  },
+  {
+    "source": "S1553",
+    "type": "并祀",
+    "target": "S1554"
+  },
+  {
+    "source": "S1554",
+    "type": "师承",
+    "target": "S1553"
+  },
+  {
+    "source": "S1554",
+    "type": "并祀",
+    "target": "S1387"
+  },
+  {
+    "source": "S1555",
+    "type": "师承",
+    "target": "S1387"
+  },
+  {
+    "source": "S1555",
+    "type": "师承",
+    "target": "S1553"
+  },
+  {
+    "source": "S1556",
+    "type": "从属",
+    "target": "S1386"
+  },
+  {
+    "source": "S1557",
+    "type": "从属",
+    "target": "S1383"
+  },
+  {
+    "source": "S1558",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1559",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1559",
+    "type": "同源",
+    "target": "S1491"
+  },
+  {
+    "source": "S1560",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1561",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1562",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1562",
+    "type": "并祀",
+    "target": "S179"
+  },
+  {
+    "source": "S1563",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1565",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1566",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1567",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1568",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1569",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1570",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1571",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1572",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1573",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1574",
+    "type": "从属",
+    "target": "S027"
+  },
+  {
+    "source": "S1575",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1576",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S1577",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S1578",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S1579",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S1580",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S1581",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1582",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1583",
+    "type": "从属",
+    "target": "S028"
+  },
+  {
+    "source": "S1584",
+    "type": "从属",
+    "target": "S025"
+  },
+  {
+    "source": "S1585",
+    "type": "从属",
+    "target": "S025"
+  },
+  {
+    "source": "S1586",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1587",
+    "type": "并祀",
+    "target": "S1588"
+  },
+  {
+    "source": "S1588",
+    "type": "并祀",
+    "target": "S1587"
+  },
+  {
+    "source": "S1590",
+    "type": "从属",
+    "target": "S041"
+  },
+  {
+    "source": "S1591",
+    "type": "从属",
+    "target": "S041"
+  },
+  {
+    "source": "S1592",
+    "type": "并祀",
+    "target": "S1593"
+  },
+  {
+    "source": "S1593",
+    "type": "并祀",
+    "target": "S1592"
+  },
+  {
+    "source": "S1595",
+    "type": "从属",
+    "target": "S1557"
+  },
+  {
+    "source": "S1597",
+    "type": "从属",
+    "target": "S022"
+  },
+  {
+    "source": "S1599",
+    "type": "从属",
+    "target": "S029"
+  },
+  {
+    "source": "S1600",
+    "type": "从属",
+    "target": "S306"
+  },
+  {
+    "source": "S1601",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1602",
+    "type": "从属",
+    "target": "S030"
+  },
+  {
+    "source": "S1603",
+    "type": "并祀",
+    "target": "S192"
+  },
+  {
+    "source": "S1604",
+    "type": "从属",
+    "target": "S195"
+  },
+  {
+    "source": "S1605",
+    "type": "从属",
+    "target": "S195"
+  },
+  {
+    "source": "S1607",
+    "type": "并祀",
+    "target": "S001"
+  },
+  {
+    "source": "S1608",
+    "type": "并祀",
+    "target": "S288"
+  },
+  {
+    "source": "S1609",
+    "type": "并祀",
+    "target": "S192"
+  },
+  {
+    "source": "S1610",
+    "type": "并祀",
+    "target": "S065"
+  },
+  {
+    "source": "S1611",
+    "type": "并祀",
+    "target": "S022"
+  },
+  {
+    "source": "S1612",
+    "type": "并祀",
+    "target": "S024"
+  },
+  {
+    "source": "S1613",
+    "type": "并祀",
+    "target": "S544"
+  },
+  {
+    "source": "S1614",
+    "type": "并祀",
+    "target": "S288"
+  },
+  {
+    "source": "S1615",
+    "type": "并祀",
+    "target": "S517"
+  },
+  {
+    "source": "S1616",
+    "type": "并祀",
+    "target": "S289"
+  },
+  {
+    "source": "S1617",
+    "type": "从属",
+    "target": "S280"
+  },
+  {
+    "source": "S1618",
+    "type": "从属",
+    "target": "S281"
+  },
+  {
+    "source": "S1618",
+    "type": "从属",
+    "target": "S521"
+  },
+  {
+    "source": "S1619",
+    "type": "并祀",
+    "target": "S022"
+  },
+  {
+    "source": "S1620",
+    "type": "并祀",
+    "target": "S022"
+  },
+  {
+    "source": "S1621",
+    "type": "并祀",
+    "target": "S022"
+  },
+  {
+    "source": "S1622",
+    "type": "并祀",
+    "target": "S022"
+  },
+  {
+    "source": "S1623",
+    "type": "从属",
+    "target": "S289"
+  },
+  {
+    "source": "S1624",
+    "type": "从属",
+    "target": "S289"
+  },
+  {
+    "source": "S1625",
+    "type": "从属",
+    "target": "S289"
+  },
+  {
+    "source": "S1626",
+    "type": "从属",
+    "target": "S289"
+  },
+  {
+    "source": "S1627",
+    "type": "从属",
+    "target": "S289"
+  },
+  {
+    "source": "S1628",
+    "type": "从属",
+    "target": "S300"
+  },
+  {
+    "source": "S1629",
+    "type": "从属",
+    "target": "S300"
+  },
+  {
+    "source": "S1630",
+    "type": "从属",
+    "target": "S300"
+  },
+  {
+    "source": "S1631",
+    "type": "从属",
+    "target": "S300"
+  },
+  {
+    "source": "S1632",
+    "type": "从属",
+    "target": "S004"
+  },
+  {
+    "source": "S1633",
+    "type": "从属",
+    "target": "S004"
+  },
+  {
+    "source": "S1634",
+    "type": "并祀",
+    "target": "S1550"
+  },
+  {
+    "source": "S1635",
+    "type": "并祀",
+    "target": "S1417"
+  },
+  {
+    "source": "S1636",
+    "type": "并祀",
+    "target": "S040"
+  },
+  {
+    "source": "S1637",
+    "type": "并祀",
+    "target": "S040"
+  },
+  {
+    "source": "S1642",
+    "type": "并祀",
+    "target": "S1550"
+  },
+  {
+    "source": "S1643",
+    "type": "从属",
+    "target": "S1329"
+  },
+  {
+    "source": "S1645",
+    "type": "并祀",
+    "target": "S1636"
+  },
+  {
+    "source": "S1646",
+    "type": "并祀",
+    "target": "S1307"
+  },
+  {
+    "source": "S1647",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1648",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1649",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1650",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1651",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1652",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1653",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1654",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1656",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1667",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1668",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1669",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1670",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1671",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1672",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1673",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1674",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1675",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1676",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1677",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1678",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1679",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1680",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1681",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1682",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1683",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1684",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1685",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1686",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1689",
+    "type": "并祀",
+    "target": "S566"
+  },
+  {
+    "source": "S1690",
+    "type": "并祀",
+    "target": "S566"
+  },
+  {
+    "source": "S1691",
+    "type": "从属",
+    "target": "S359"
+  },
+  {
+    "source": "S1692",
+    "type": "并祀",
+    "target": "S544"
+  },
+  {
+    "source": "S1693",
+    "type": "从属",
+    "target": "S163"
+  },
+  {
+    "source": "S1696",
+    "type": "从属",
+    "target": "S041"
+  },
+  {
+    "source": "S1697",
+    "type": "从属",
+    "target": "S041"
+  },
+  {
+    "source": "S1698",
+    "type": "从属",
+    "target": "S010"
+  },
+  {
+    "source": "S1706",
+    "type": "并祀",
+    "target": "S164"
+  },
+  {
+    "source": "S1713",
+    "type": "并祀",
+    "target": "S163"
+  },
+  {
+    "source": "S1716",
+    "type": "从属",
+    "target": "S359"
+  },
+  {
+    "source": "S1717",
+    "type": "并祀",
+    "target": "S1607"
+  },
+  {
+    "source": "S1718",
+    "type": "并祀",
+    "target": "S192"
+  },
+  {
+    "source": "S1719",
+    "type": "并祀",
+    "target": "S561"
+  },
+  {
+    "source": "S1720",
+    "type": "并祀",
+    "target": "S527"
+  },
+  {
+    "source": "S1721",
+    "type": "并祀",
+    "target": "S361"
+  },
+  {
+    "source": "S1722",
+    "type": "并祀",
+    "target": "S566"
+  },
+  {
+    "source": "S1723",
+    "type": "并祀",
+    "target": "S170"
+  },
+  {
+    "source": "S1724",
+    "type": "并祀",
+    "target": "S1604"
+  },
+  {
+    "source": "S1725",
+    "type": "并祀",
+    "target": "S195"
+  },
+  {
+    "source": "S1726",
+    "type": "并祀",
+    "target": "S564"
+  },
+  {
+    "source": "S1727",
+    "type": "并祀",
+    "target": "S562"
+  },
+  {
+    "source": "S1728",
+    "type": "并祀",
+    "target": "S022"
+  },
+  {
+    "source": "S1729",
+    "type": "并祀",
+    "target": "S170"
+  },
+  {
+    "source": "S1730",
+    "type": "并祀",
+    "target": "S526"
+  },
+  {
+    "source": "S1731",
+    "type": "并祀",
+    "target": "S526"
+  },
+  {
+    "source": "S1732",
+    "type": "并祀",
+    "target": "S546"
+  },
+  {
+    "source": "S1733",
+    "type": "并祀",
+    "target": "S172"
+  },
+  {
+    "source": "S1734",
+    "type": "并祀",
+    "target": "S192"
+  },
+  {
+    "source": "S1735",
+    "type": "并祀",
+    "target": "S1411"
+  },
+  {
+    "source": "S1736",
+    "type": "并祀",
+    "target": "S1411"
+  },
+  {
+    "source": "S1737",
+    "type": "并祀",
+    "target": "S003"
+  },
+  {
+    "source": "S1738",
+    "type": "并祀",
+    "target": "S1685"
+  },
+  {
+    "source": "S1739",
+    "type": "并祀",
+    "target": "S044"
+  },
+  {
+    "source": "S1740",
+    "type": "并祀",
+    "target": "S004"
+  },
+  {
+    "source": "S1741",
+    "type": "从属",
+    "target": "S280"
+  },
+  {
+    "source": "S1742",
+    "type": "从属",
+    "target": "S281"
+  },
+  {
+    "source": "S1743",
+    "type": "从属",
+    "target": "S289"
+  },
+  {
+    "source": "S1744",
+    "type": "从属",
+    "target": "S281"
+  },
+  {
+    "source": "S1745",
+    "type": "从属",
+    "target": "S289"
+  },
+  {
+    "source": "S1746",
+    "type": "从属",
+    "target": "S281"
+  },
+  {
+    "source": "S1747",
+    "type": "从属",
+    "target": "S300"
+  },
+  {
+    "source": "S1748",
+    "type": "从属",
+    "target": "S044"
+  },
+  {
+    "source": "S1749",
+    "type": "从属",
+    "target": "S281"
+  },
+  {
+    "source": "S1750",
+    "type": "从属",
+    "target": "S044"
+  },
+  {
+    "source": "S1751",
+    "type": "从属",
+    "target": "S044"
+  },
+  {
+    "source": "S1752",
+    "type": "从属",
+    "target": "S044"
+  },
+  {
+    "source": "S1753",
+    "type": "从属",
+    "target": "S044"
+  },
+  {
+    "source": "S1754",
+    "type": "从属",
+    "target": "S521"
+  },
+  {
+    "source": "S1755",
+    "type": "从属",
+    "target": "S521"
+  },
+  {
+    "source": "S1756",
+    "type": "从属",
+    "target": "S521"
+  },
+  {
+    "source": "S1758",
+    "type": "从属",
+    "target": "S284"
+  },
+  {
+    "source": "S1759",
+    "type": "从属",
+    "target": "S284"
+  },
+  {
+    "source": "S1760",
+    "type": "从属",
+    "target": "S300"
+  },
+  {
+    "source": "S1761",
+    "type": "从属",
+    "target": "S004"
+  },
+  {
+    "source": "S1762",
+    "type": "从属",
+    "target": "S1761"
+  },
+  {
+    "source": "S1763",
+    "type": "从属",
+    "target": "S1761"
+  },
+  {
+    "source": "S1764",
+    "type": "从属",
+    "target": "S1761"
+  },
+  {
+    "source": "S1765",
+    "type": "从属",
+    "target": "S1761"
+  },
+  {
+    "source": "S1766",
+    "type": "从属",
+    "target": "S1761"
+  },
+  {
+    "source": "S1767",
+    "type": "从属",
+    "target": "S1761"
+  },
+  {
+    "source": "S1768",
+    "type": "从属",
+    "target": "S004"
+  },
+  {
+    "source": "S1769",
+    "type": "从属",
+    "target": "S004"
+  },
+  {
+    "source": "S1770",
+    "type": "并祀",
+    "target": "S1645"
+  },
+  {
+    "source": "S1771",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1772",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1773",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1774",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1775",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1776",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1777",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1778",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1779",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1780",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1787",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1788",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1789",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1790",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1791",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1797",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1798",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1799",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1800",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1801",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1803",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1805",
+    "type": "从属",
+    "target": "S027"
+  },
+  {
+    "source": "S1806",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1807",
+    "type": "从属",
+    "target": "S041"
+  },
+  {
+    "source": "S1808",
+    "type": "从属",
+    "target": "S041"
+  },
+  {
+    "source": "S1810",
+    "type": "并祀",
+    "target": "S010"
+  },
+  {
+    "source": "S1811",
+    "type": "部将",
+    "target": "S047"
+  },
+  {
+    "source": "S1812",
+    "type": "部将",
+    "target": "S047"
+  },
+  {
+    "source": "S1813",
+    "type": "从属",
+    "target": "S175"
+  },
+  {
+    "source": "S1814",
+    "type": "并祀",
+    "target": "S177"
+  },
+  {
+    "source": "S1816",
+    "type": "并祀",
+    "target": "S353"
+  },
+  {
+    "source": "S1827",
+    "type": "并祀",
+    "target": "S1607"
+  },
+  {
+    "source": "S1828",
+    "type": "并祀",
+    "target": "S1609"
+  },
+  {
+    "source": "S1829",
+    "type": "并祀",
+    "target": "S1610"
+  },
+  {
+    "source": "S1830",
+    "type": "并祀",
+    "target": "S1611"
+  },
+  {
+    "source": "S1831",
+    "type": "并祀",
+    "target": "S1612"
+  },
+  {
+    "source": "S1832",
+    "type": "并祀",
+    "target": "S1612"
+  },
+  {
+    "source": "S1833",
+    "type": "并祀",
+    "target": "S1613"
+  },
+  {
+    "source": "S1834",
+    "type": "并祀",
+    "target": "S1615"
+  },
+  {
+    "source": "S1835",
+    "type": "并祀",
+    "target": "S1616"
+  },
+  {
+    "source": "S1836",
+    "type": "并祀",
+    "target": "S523"
+  },
+  {
+    "source": "S1837",
+    "type": "并祀",
+    "target": "S526"
+  },
+  {
+    "source": "S1838",
+    "type": "并祀",
+    "target": "S042"
+  },
+  {
+    "source": "S1839",
+    "type": "从属",
+    "target": "S195"
+  },
+  {
+    "source": "S1840",
+    "type": "从属",
+    "target": "S195"
+  },
+  {
+    "source": "S1841",
+    "type": "从属",
+    "target": "S195"
+  },
+  {
+    "source": "S1842",
+    "type": "从属",
+    "target": "S195"
+  },
+  {
+    "source": "S1843",
+    "type": "并祀",
+    "target": "S195"
+  },
+  {
+    "source": "S1844",
+    "type": "从属",
+    "target": "S280"
+  },
+  {
+    "source": "S1845",
+    "type": "并祀",
+    "target": "S022"
+  },
+  {
+    "source": "S1846",
+    "type": "并祀",
+    "target": "S170"
+  },
+  {
+    "source": "S1849",
+    "type": "从属",
+    "target": "S280"
+  },
+  {
+    "source": "S1852",
+    "type": "并祀",
+    "target": "S003"
+  },
+  {
+    "source": "S1853",
+    "type": "并祀",
+    "target": "S050"
+  },
+  {
+    "source": "S1855",
+    "type": "并祀",
+    "target": "S283"
+  },
+  {
+    "source": "S1856",
+    "type": "并祀",
+    "target": "S284"
+  },
+  {
+    "source": "S1857",
+    "type": "并祀",
+    "target": "S195"
+  },
+  {
+    "source": "S1867",
+    "type": "从属",
+    "target": "S004"
+  },
+  {
+    "source": "S1879",
+    "type": "从属",
+    "target": "S004"
+  },
+  {
+    "source": "S1882",
+    "type": "并祀",
+    "target": "S040"
+  },
+  {
+    "source": "S1887",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1888",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1889",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1890",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1891",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1892",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1893",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1894",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1895",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1896",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S1897",
+    "type": "从属",
+    "target": "S1595"
+  },
+  {
+    "source": "S1898",
+    "type": "从属",
+    "target": "S1596"
+  },
+  {
+    "source": "S1899",
+    "type": "从属",
+    "target": "S1597"
+  },
+  {
+    "source": "S1900",
+    "type": "从属",
+    "target": "S1598"
+  },
+  {
+    "source": "S1901",
+    "type": "从属",
+    "target": "S1599"
+  },
+  {
+    "source": "S1902",
+    "type": "从属",
+    "target": "S1600"
+  },
+  {
+    "source": "S1903",
+    "type": "从属",
+    "target": "S1601"
+  },
+  {
+    "source": "S1904",
+    "type": "从属",
+    "target": "S1602"
+  },
+  {
+    "source": "S1905",
+    "type": "从属",
+    "target": "S1603"
+  },
+  {
+    "source": "S1906",
+    "type": "从属",
+    "target": "S1604"
+  },
+  {
+    "source": "S1907",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S1908",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S1909",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S1910",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S1911",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S1912",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S1913",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S1914",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S1915",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S1916",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S1917",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S1918",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S1919",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S1920",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S1921",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S1922",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S1923",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S1924",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S1925",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S1926",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S1927",
+    "type": "从属",
+    "target": "S288"
+  },
+  {
+    "source": "S1928",
+    "type": "从属",
+    "target": "S288"
+  },
+  {
+    "source": "S1929",
+    "type": "从属",
+    "target": "S288"
+  },
+  {
+    "source": "S1930",
+    "type": "从属",
+    "target": "S288"
+  },
+  {
+    "source": "S1931",
+    "type": "从属",
+    "target": "S354"
+  },
+  {
+    "source": "S1932",
+    "type": "从属",
+    "target": "S355"
+  },
+  {
+    "source": "S1933",
+    "type": "从属",
+    "target": "S356"
+  },
+  {
+    "source": "S1934",
+    "type": "从属",
+    "target": "S041"
+  },
+  {
+    "source": "S1935",
+    "type": "从属",
+    "target": "S1591"
+  },
+  {
+    "source": "S1936",
+    "type": "从属",
+    "target": "S041"
+  },
+  {
+    "source": "S1937",
+    "type": "从属",
+    "target": "S041"
+  },
+  {
+    "source": "S1938",
+    "type": "从属",
+    "target": "S041"
+  },
+  {
+    "source": "S1939",
+    "type": "从属",
+    "target": "S1938"
+  },
+  {
+    "source": "S1940",
+    "type": "从属",
+    "target": "S1938"
+  },
+  {
+    "source": "S1941",
+    "type": "从属",
+    "target": "S1938"
+  },
+  {
+    "source": "S1942",
+    "type": "从属",
+    "target": "S1938"
+  },
+  {
+    "source": "S1943",
+    "type": "从属",
+    "target": "S1938"
+  },
+  {
+    "source": "S1944",
+    "type": "从属",
+    "target": "S194"
+  },
+  {
+    "source": "S1945",
+    "type": "从属",
+    "target": "S043"
+  },
+  {
+    "source": "S1946",
+    "type": "从属",
+    "target": "S042"
+  },
+  {
+    "source": "S1947",
+    "type": "并祀",
+    "target": "S1839"
+  },
+  {
+    "source": "S1948",
+    "type": "并祀",
+    "target": "S527"
+  },
+  {
+    "source": "S1949",
+    "type": "并祀",
+    "target": "S1840"
+  },
+  {
+    "source": "S1950",
+    "type": "并祀",
+    "target": "S195"
+  },
+  {
+    "source": "S1951",
+    "type": "并祀",
+    "target": "S1841"
+  },
+  {
+    "source": "S1952",
+    "type": "并祀",
+    "target": "S526"
+  },
+  {
+    "source": "S1953",
+    "type": "并祀",
+    "target": "S1842"
+  },
+  {
+    "source": "S1954",
+    "type": "并祀",
+    "target": "S003"
+  },
+  {
+    "source": "S1955",
+    "type": "并祀",
+    "target": "S195"
+  },
+  {
+    "source": "S1956",
+    "type": "并祀",
+    "target": "S195"
+  },
+  {
+    "source": "S1957",
+    "type": "并祀",
+    "target": "S1611"
+  },
+  {
+    "source": "S1960",
+    "type": "并祀",
+    "target": "S288"
+  },
+  {
+    "source": "S1961",
+    "type": "并祀",
+    "target": "S1740"
+  },
+  {
+    "source": "S1962",
+    "type": "并祀",
+    "target": "S042"
+  },
+  {
+    "source": "S1963",
+    "type": "并祀",
+    "target": "S1607"
+  },
+  {
+    "source": "S1965",
+    "type": "并祀",
+    "target": "S1607"
+  },
+  {
+    "source": "S1966",
+    "type": "并祀",
+    "target": "S527"
+  },
+  {
+    "source": "S1967",
+    "type": "从属",
+    "target": "S280"
+  },
+  {
+    "source": "S1968",
+    "type": "从属",
+    "target": "S281"
+  },
+  {
+    "source": "S1969",
+    "type": "从属",
+    "target": "S1617"
+  },
+  {
+    "source": "S1970",
+    "type": "从属",
+    "target": "S283"
+  },
+  {
+    "source": "S1971",
+    "type": "从属",
+    "target": "S1758"
+  },
+  {
+    "source": "S1971",
+    "type": "从属",
+    "target": "S284"
+  },
+  {
+    "source": "S1972",
+    "type": "从属",
+    "target": "S195"
+  },
+  {
+    "source": "S1973",
+    "type": "从属",
+    "target": "S290"
+  },
+  {
+    "source": "S1974",
+    "type": "从属",
+    "target": "S152"
+  },
+  {
+    "source": "S1975",
+    "type": "从属",
+    "target": "S069"
+  },
+  {
+    "source": "S1976",
+    "type": "从属",
+    "target": "S065"
+  },
+  {
+    "source": "S1977",
+    "type": "从属",
+    "target": "S1618"
+  },
+  {
+    "source": "S1978",
+    "type": "从属",
+    "target": "S1628"
+  },
+  {
+    "source": "S1979",
+    "type": "从属",
+    "target": "S1629"
+  },
+  {
+    "source": "S1980",
+    "type": "从属",
+    "target": "S1630"
+  },
+  {
+    "source": "S1981",
+    "type": "从属",
+    "target": "S1631"
+  },
+  {
+    "source": "S1982",
+    "type": "从属",
+    "target": "S300"
+  },
+  {
+    "source": "S1983",
+    "type": "从属",
+    "target": "S1531"
+  },
+  {
+    "source": "S1984",
+    "type": "从属",
+    "target": "S1535"
+  },
+  {
+    "source": "S1985",
+    "type": "从属",
+    "target": "S521"
+  },
+  {
+    "source": "S1986",
+    "type": "从属",
+    "target": "S1534"
+  },
+  {
+    "source": "S1987",
+    "type": "从属",
+    "target": "S1761"
+  },
+  {
+    "source": "S1988",
+    "type": "从属",
+    "target": "S1768"
+  },
+  {
+    "source": "S1989",
+    "type": "从属",
+    "target": "S1769"
+  },
+  {
+    "source": "S1990",
+    "type": "从属",
+    "target": "S1770"
+  },
+  {
+    "source": "S1991",
+    "type": "从属",
+    "target": "S1636"
+  },
+  {
+    "source": "S1992",
+    "type": "从属",
+    "target": "S1637"
+  },
+  {
+    "source": "S1993",
+    "type": "从属",
+    "target": "S040"
+  },
+  {
+    "source": "S1994",
+    "type": "从属",
+    "target": "S020"
+  },
+  {
+    "source": "S1995",
+    "type": "从属",
+    "target": "S1312"
+  },
+  {
+    "source": "S1996",
+    "type": "从属",
+    "target": "S1641"
+  },
+  {
+    "source": "S1997",
+    "type": "从属",
+    "target": "S1642"
+  },
+  {
+    "source": "S1998",
+    "type": "从属",
+    "target": "S1643"
+  },
+  {
+    "source": "S1999",
+    "type": "从属",
+    "target": "S010"
+  },
+  {
+    "source": "S2000",
+    "type": "从属",
+    "target": "S012"
+  },
+  {
+    "source": "S2001",
+    "type": "从属",
+    "target": "S1329"
+  },
+  {
+    "source": "S2002",
+    "type": "从属",
+    "target": "S1345"
+  },
+  {
+    "source": "S2003",
+    "type": "从属",
+    "target": "S1354"
+  },
+  {
+    "source": "S2004",
+    "type": "从属",
+    "target": "S1355"
+  },
+  {
+    "source": "S2005",
+    "type": "从属",
+    "target": "S1356"
+  },
+  {
+    "source": "S2006",
+    "type": "从属",
+    "target": "S1353"
+  },
+  {
+    "source": "S2007",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2008",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2009",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2010",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2011",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2012",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2013",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2014",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2015",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2016",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2017",
+    "type": "从属",
+    "target": "S050"
+  },
+  {
+    "source": "S2018",
+    "type": "从属",
+    "target": "S050"
+  },
+  {
+    "source": "S2019",
+    "type": "从属",
+    "target": "S050"
+  },
+  {
+    "source": "S2020",
+    "type": "从属",
+    "target": "S050"
+  },
+  {
+    "source": "S2021",
+    "type": "从属",
+    "target": "S050"
+  },
+  {
+    "source": "S2022",
+    "type": "从属",
+    "target": "S050"
+  },
+  {
+    "source": "S2023",
+    "type": "从属",
+    "target": "S050"
+  },
+  {
+    "source": "S2024",
+    "type": "从属",
+    "target": "S050"
+  },
+  {
+    "source": "S2025",
+    "type": "从属",
+    "target": "S050"
+  },
+  {
+    "source": "S2026",
+    "type": "从属",
+    "target": "S050"
+  },
+  {
+    "source": "S2027",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S2028",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S2029",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S2030",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S2031",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S2032",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S2033",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S2034",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S2035",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S2036",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S2037",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S2038",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S2039",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S2040",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S2041",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S2042",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S2043",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S2044",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S2045",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S2046",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S2047",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S2048",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S2049",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S2050",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S2051",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S2052",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S2053",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S2054",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S2055",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S2056",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S2057",
+    "type": "从属",
+    "target": "S1548"
+  },
+  {
+    "source": "S2058",
+    "type": "从属",
+    "target": "S1597"
+  },
+  {
+    "source": "S2059",
+    "type": "从属",
+    "target": "S1597"
+  },
+  {
+    "source": "S2060",
+    "type": "从属",
+    "target": "S1597"
+  },
+  {
+    "source": "S2061",
+    "type": "从属",
+    "target": "S1597"
+  },
+  {
+    "source": "S2062",
+    "type": "从属",
+    "target": "S1597"
+  },
+  {
+    "source": "S2063",
+    "type": "从属",
+    "target": "S1597"
+  },
+  {
+    "source": "S2064",
+    "type": "从属",
+    "target": "S1597"
+  },
+  {
+    "source": "S2065",
+    "type": "从属",
+    "target": "S1597"
+  },
+  {
+    "source": "S2066",
+    "type": "从属",
+    "target": "S1597"
+  },
+  {
+    "source": "S2067",
+    "type": "从属",
+    "target": "S1597"
+  },
+  {
+    "source": "S2068",
+    "type": "从属",
+    "target": "S1597"
+  },
+  {
+    "source": "S2069",
+    "type": "从属",
+    "target": "S1598"
+  },
+  {
+    "source": "S2071",
+    "type": "配偶",
+    "target": "S1599"
+  },
+  {
+    "source": "S2072",
+    "type": "从属",
+    "target": "S1597"
+  },
+  {
+    "source": "S2073",
+    "type": "从属",
+    "target": "S1597"
+  },
+  {
+    "source": "S2074",
+    "type": "配偶",
+    "target": "S1599"
+  },
+  {
+    "source": "S2075",
+    "type": "配偶",
+    "target": "S1600"
+  },
+  {
+    "source": "S2076",
+    "type": "配偶",
+    "target": "S1601"
+  },
+  {
+    "source": "S2077",
+    "type": "配偶",
+    "target": "S1602"
+  },
+  {
+    "source": "S2078",
+    "type": "配偶",
+    "target": "S1603"
+  },
+  {
+    "source": "S2079",
+    "type": "配偶",
+    "target": "S1604"
+  },
+  {
+    "source": "S2080",
+    "type": "配偶",
+    "target": "S1605"
+  },
+  {
+    "source": "S2081",
+    "type": "从属",
+    "target": "S550"
+  },
+  {
+    "source": "S2082",
+    "type": "从属",
+    "target": "S1814"
+  },
+  {
+    "source": "S2083",
+    "type": "从属",
+    "target": "S174"
+  },
+  {
+    "source": "S2084",
+    "type": "从属",
+    "target": "S353"
+  },
+  {
+    "source": "S2085",
+    "type": "从属",
+    "target": "S048"
+  },
+  {
+    "source": "S2086",
+    "type": "从属",
+    "target": "S167"
+  },
+  {
+    "source": "S2088",
+    "type": "并祀",
+    "target": "S065"
+  },
+  {
+    "source": "S2089",
+    "type": "并祀",
+    "target": "S1957"
+  },
+  {
+    "source": "S2090",
+    "type": "并祀",
+    "target": "S022"
+  },
+  {
+    "source": "S2091",
+    "type": "并祀",
+    "target": "S024"
+  },
+  {
+    "source": "S2092",
+    "type": "并祀",
+    "target": "S544"
+  },
+  {
+    "source": "S2093",
+    "type": "并祀",
+    "target": "S288"
+  },
+  {
+    "source": "S2094",
+    "type": "并祀",
+    "target": "S517"
+  },
+  {
+    "source": "S2095",
+    "type": "并祀",
+    "target": "S289"
+  },
+  {
+    "source": "S2096",
+    "type": "并祀",
+    "target": "S288"
+  },
+  {
+    "source": "S2097",
+    "type": "并祀",
+    "target": "S004"
+  },
+  {
+    "source": "S2098",
+    "type": "并祀",
+    "target": "S042"
+  },
+  {
+    "source": "S2107",
+    "type": "从属",
+    "target": "S1749"
+  },
+  {
+    "source": "S2108",
+    "type": "从属",
+    "target": "S1750"
+  },
+  {
+    "source": "S2109",
+    "type": "从属",
+    "target": "S1751"
+  },
+  {
+    "source": "S2110",
+    "type": "从属",
+    "target": "S1752"
+  },
+  {
+    "source": "S2111",
+    "type": "从属",
+    "target": "S1753"
+  },
+  {
+    "source": "S2112",
+    "type": "从属",
+    "target": "S1754"
+  },
+  {
+    "source": "S2113",
+    "type": "从属",
+    "target": "S1755"
+  },
+  {
+    "source": "S2114",
+    "type": "从属",
+    "target": "S1756"
+  },
+  {
+    "source": "S2115",
+    "type": "从属",
+    "target": "S1618"
+  },
+  {
+    "source": "S2117",
+    "type": "从属",
+    "target": "S1759"
+  },
+  {
+    "source": "S2118",
+    "type": "从属",
+    "target": "S1760"
+  },
+  {
+    "source": "S2119",
+    "type": "从属",
+    "target": "S1745"
+  },
+  {
+    "source": "S2120",
+    "type": "从属",
+    "target": "S1743"
+  },
+  {
+    "source": "S2121",
+    "type": "从属",
+    "target": "S1742"
+  },
+  {
+    "source": "S2122",
+    "type": "从属",
+    "target": "S1744"
+  },
+  {
+    "source": "S2123",
+    "type": "从属",
+    "target": "S1746"
+  },
+  {
+    "source": "S2124",
+    "type": "从属",
+    "target": "S1747"
+  },
+  {
+    "source": "S2125",
+    "type": "从属",
+    "target": "S1748"
+  },
+  {
+    "source": "S2141",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2142",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2143",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2144",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2145",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2146",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2147",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S2148",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S2149",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S2150",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S2151",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S2152",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S2153",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S2154",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S2155",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S2156",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S2157",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S2158",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S2159",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S2160",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S2161",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S2162",
+    "type": "从属",
+    "target": "S028"
+  },
+  {
+    "source": "S2164",
+    "type": "从属",
+    "target": "S028"
+  },
+  {
+    "source": "S2165",
+    "type": "从属",
+    "target": "S028"
+  },
+  {
+    "source": "S2166",
+    "type": "从属",
+    "target": "S028"
+  },
+  {
+    "source": "S2167",
+    "type": "从属",
+    "target": "S026"
+  },
+  {
+    "source": "S2168",
+    "type": "从属",
+    "target": "S026"
+  },
+  {
+    "source": "S2170",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S2173",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S2175",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S2176",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S2177",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S2178",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S2179",
+    "type": "从属",
+    "target": "S028"
+  },
+  {
+    "source": "S2180",
+    "type": "从属",
+    "target": "S025"
+  },
+  {
+    "source": "S2181",
+    "type": "从属",
+    "target": "S025"
+  },
+  {
+    "source": "S2182",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S2183",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S2184",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S2185",
+    "type": "从属",
+    "target": "S027"
+  },
+  {
+    "source": "S2186",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S2187",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S2188",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S2189",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S2190",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S2191",
+    "type": "从属",
+    "target": "S172"
+  },
+  {
+    "source": "S2192",
+    "type": "从属",
+    "target": "S512"
+  },
+  {
+    "source": "S2194",
+    "type": "从属",
+    "target": "S022"
+  },
+  {
+    "source": "S2198",
+    "type": "从属",
+    "target": "S2194"
+  },
+  {
+    "source": "S2202",
+    "type": "从属",
+    "target": "S171"
+  },
+  {
+    "source": "S2203",
+    "type": "从属",
+    "target": "S170"
+  },
+  {
+    "source": "S2204",
+    "type": "从属",
+    "target": "S170"
+  },
+  {
+    "source": "S2205",
+    "type": "从属",
+    "target": "S170"
+  },
+  {
+    "source": "S2208",
+    "type": "从属",
+    "target": "S566"
+  },
+  {
+    "source": "S2209",
+    "type": "从属",
+    "target": "S566"
+  },
+  {
+    "source": "S2223",
+    "type": "并祀",
+    "target": "S170"
+  },
+  {
+    "source": "S2242",
+    "type": "并祀",
+    "target": "S1535"
+  },
+  {
+    "source": "S2243",
+    "type": "并祀",
+    "target": "S1535"
+  },
+  {
+    "source": "S2245",
+    "type": "并祀",
+    "target": "S521"
+  },
+  {
+    "source": "S2246",
+    "type": "从属",
+    "target": "S300"
+  },
+  {
+    "source": "S2254",
+    "type": "并祀",
+    "target": "S1746"
+  },
+  {
+    "source": "S2261",
+    "type": "并祀",
+    "target": "S1353"
+  },
+  {
+    "source": "S2282",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2283",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2284",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2285",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2287",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2288",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2289",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2290",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2291",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2292",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2293",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2294",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2295",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2296",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2298",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2299",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2300",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2301",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2302",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2303",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2304",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2305",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2306",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2307",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2308",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2309",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2310",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2311",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2312",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2313",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2314",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2315",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2316",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2317",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2318",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2319",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2320",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2321",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2322",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2323",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2324",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2325",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2326",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2327",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2328",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2329",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2330",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2331",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2332",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2333",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2334",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2335",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2336",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2337",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2338",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2339",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2340",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2341",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2342",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2343",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2344",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2345",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2346",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2347",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2348",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2349",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2350",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2351",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2352",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2353",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2354",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2355",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2356",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2357",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2358",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2359",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2360",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2361",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2362",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2363",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2364",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2365",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2366",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2367",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2368",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2369",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2370",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2371",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2372",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2373",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2374",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2375",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2376",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2377",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2378",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2379",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2380",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2381",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2382",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2383",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2384",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2385",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2386",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2407",
+    "type": "从属",
+    "target": "S143"
+  },
+  {
+    "source": "S2408",
+    "type": "从属",
+    "target": "S143"
+  },
+  {
+    "source": "S2409",
+    "type": "从属",
+    "target": "S029"
+  },
+  {
+    "source": "S2412",
+    "type": "配偶",
+    "target": "S2413"
+  },
+  {
+    "source": "S2413",
+    "type": "配偶",
+    "target": "S2412"
+  },
+  {
+    "source": "S2422",
+    "type": "师承",
+    "target": "S123"
+  },
+  {
+    "source": "S2450",
+    "type": "并祀",
+    "target": "S672"
+  },
+  {
+    "source": "S2547",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S2548",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S2549",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S2550",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S2551",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S2552",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S2553",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S2554",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S2555",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S2556",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S2557",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S2558",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S2559",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S2560",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S2561",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S2562",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S2563",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S2564",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S2565",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S2566",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S2567",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S2568",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S2569",
+    "type": "从属",
+    "target": "S2568"
+  },
+  {
+    "source": "S2570",
+    "type": "从属",
+    "target": "S2568"
+  },
+  {
+    "source": "S2571",
+    "type": "从属",
+    "target": "S2568"
+  },
+  {
+    "source": "S2572",
+    "type": "从属",
+    "target": "S2568"
+  },
+  {
+    "source": "S2573",
+    "type": "从属",
+    "target": "S2568"
+  },
+  {
+    "source": "S2574",
+    "type": "从属",
+    "target": "S2568"
+  },
+  {
+    "source": "S2575",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S2576",
+    "type": "从属",
+    "target": "S027"
+  },
+  {
+    "source": "S2577",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S2581",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S2582",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S2587",
+    "type": "并祀",
+    "target": "S544"
+  },
+  {
+    "source": "S2588",
+    "type": "并祀",
+    "target": "S550"
+  },
+  {
+    "source": "S2589",
+    "type": "并祀",
+    "target": "S550"
+  },
+  {
+    "source": "S2590",
+    "type": "并祀",
+    "target": "S1538"
+  },
+  {
+    "source": "S2591",
+    "type": "并祀",
+    "target": "S565"
+  },
+  {
+    "source": "S2596",
+    "type": "并祀",
+    "target": "S1605"
+  },
+  {
+    "source": "S2597",
+    "type": "并祀",
+    "target": "S1604"
+  },
+  {
+    "source": "S2598",
+    "type": "并祀",
+    "target": "S172"
+  },
+  {
+    "source": "S2599",
+    "type": "并祀",
+    "target": "S170"
+  },
+  {
+    "source": "S2600",
+    "type": "并祀",
+    "target": "S170"
+  },
+  {
+    "source": "S2601",
+    "type": "并祀",
+    "target": "S171"
+  },
+  {
+    "source": "S2602",
+    "type": "并祀",
+    "target": "S562"
+  },
+  {
+    "source": "S2603",
+    "type": "并祀",
+    "target": "S564"
+  },
+  {
+    "source": "S2604",
+    "type": "并祀",
+    "target": "S561"
+  },
+  {
+    "source": "S2605",
+    "type": "并祀",
+    "target": "S563"
+  },
+  {
+    "source": "S2606",
+    "type": "并祀",
+    "target": "S1410"
+  },
+  {
+    "source": "S2607",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2608",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2609",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2610",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2611",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2612",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2613",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2614",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2615",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2616",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2617",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2618",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2619",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2620",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2621",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2622",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2623",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2624",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2625",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2626",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2627",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S2628",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S2629",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S2630",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S2631",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S2632",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S2633",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S2634",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S2635",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S2636",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S2637",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S2638",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S2639",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S2640",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S2641",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S2642",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S2643",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S2644",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S2645",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S2646",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S2647",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S2648",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S2649",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S2650",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S2651",
+    "type": "从属",
+    "target": "S194"
+  },
+  {
+    "source": "S2652",
+    "type": "从属",
+    "target": "S1439"
+  },
+  {
+    "source": "S2653",
+    "type": "从属",
+    "target": "S180"
+  },
+  {
+    "source": "S2654",
+    "type": "从属",
+    "target": "S042"
+  },
+  {
+    "source": "S2655",
+    "type": "从属",
+    "target": "S043"
+  },
+  {
+    "source": "S2656",
+    "type": "从属",
+    "target": "S1441"
+  },
+  {
+    "source": "S2657",
+    "type": "从属",
+    "target": "S1440"
+  },
+  {
+    "source": "S2658",
+    "type": "从属",
+    "target": "S1537"
+  },
+  {
+    "source": "S2659",
+    "type": "从属",
+    "target": "S179"
+  },
+  {
+    "source": "S2660",
+    "type": "从属",
+    "target": "S181"
+  },
+  {
+    "source": "S2661",
+    "type": "从属",
+    "target": "S182"
+  },
+  {
+    "source": "S2662",
+    "type": "从属",
+    "target": "S183"
+  },
+  {
+    "source": "S2663",
+    "type": "从属",
+    "target": "S184"
+  },
+  {
+    "source": "S2664",
+    "type": "从属",
+    "target": "S1399"
+  },
+  {
+    "source": "S2665",
+    "type": "从属",
+    "target": "S1402"
+  },
+  {
+    "source": "S2666",
+    "type": "从属",
+    "target": "S1404"
+  },
+  {
+    "source": "S2667",
+    "type": "从属",
+    "target": "S1405"
+  },
+  {
+    "source": "S2668",
+    "type": "从属",
+    "target": "S546"
+  },
+  {
+    "source": "S2671",
+    "type": "并祀",
+    "target": "S1839"
+  },
+  {
+    "source": "S2672",
+    "type": "并祀",
+    "target": "S192"
+  },
+  {
+    "source": "S2673",
+    "type": "并祀",
+    "target": "S561"
+  },
+  {
+    "source": "S2675",
+    "type": "并祀",
+    "target": "S022"
+  },
+  {
+    "source": "S2676",
+    "type": "并祀",
+    "target": "S361"
+  },
+  {
+    "source": "S2677",
+    "type": "并祀",
+    "target": "S1840"
+  },
+  {
+    "source": "S2678",
+    "type": "并祀",
+    "target": "S170"
+  },
+  {
+    "source": "S2679",
+    "type": "并祀",
+    "target": "S1604"
+  },
+  {
+    "source": "S2681",
+    "type": "并祀",
+    "target": "S564"
+  },
+  {
+    "source": "S2682",
+    "type": "并祀",
+    "target": "S562"
+  },
+  {
+    "source": "S2683",
+    "type": "并祀",
+    "target": "S1841"
+  },
+  {
+    "source": "S2684",
+    "type": "并祀",
+    "target": "S170"
+  },
+  {
+    "source": "S2685",
+    "type": "并祀",
+    "target": "S526"
+  },
+  {
+    "source": "S2687",
+    "type": "并祀",
+    "target": "S546"
+  },
+  {
+    "source": "S2688",
+    "type": "并祀",
+    "target": "S172"
+  },
+  {
+    "source": "S2689",
+    "type": "并祀",
+    "target": "S1842"
+  },
+  {
+    "source": "S2690",
+    "type": "并祀",
+    "target": "S1411"
+  },
+  {
+    "source": "S2691",
+    "type": "并祀",
+    "target": "S1411"
+  },
+  {
+    "source": "S2693",
+    "type": "并祀",
+    "target": "S1685"
+  },
+  {
+    "source": "S2694",
+    "type": "并祀",
+    "target": "S044"
+  },
+  {
+    "source": "S2697",
+    "type": "从属",
+    "target": "S1617"
+  },
+  {
+    "source": "S2701",
+    "type": "从属",
+    "target": "S290"
+  },
+  {
+    "source": "S2702",
+    "type": "从属",
+    "target": "S152"
+  },
+  {
+    "source": "S2735",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2736",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2737",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2738",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2739",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2740",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2741",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2742",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2743",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2744",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2745",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2746",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2907",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2908",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2909",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2910",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2911",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2912",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2913",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2914",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2915",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2916",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2917",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2918",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2919",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2920",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2921",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2922",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2923",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2924",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2925",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2926",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2927",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2928",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2929",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2930",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2931",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2932",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2933",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2934",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2935",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2936",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S2937",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S2938",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S2939",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S2940",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S2941",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S2942",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S2943",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S2944",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S2945",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S2946",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S2947",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S2948",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S2949",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S2950",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S2951",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S2952",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S2953",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S2954",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S2955",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S2956",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S2957",
+    "type": "从属",
+    "target": "S172"
+  },
+  {
+    "source": "S2958",
+    "type": "从属",
+    "target": "S171"
+  },
+  {
+    "source": "S2959",
+    "type": "从属",
+    "target": "S172"
+  },
+  {
+    "source": "S2960",
+    "type": "并祀",
+    "target": "S1604"
+  },
+  {
+    "source": "S2961",
+    "type": "并祀",
+    "target": "S550"
+  },
+  {
+    "source": "S2964",
+    "type": "并祀",
+    "target": "S1540"
+  },
+  {
+    "source": "S2965",
+    "type": "并祀",
+    "target": "S164"
+  },
+  {
+    "source": "S2966",
+    "type": "并祀",
+    "target": "S165"
+  },
+  {
+    "source": "S2967",
+    "type": "并祀",
+    "target": "S1704"
+  },
+  {
+    "source": "S2968",
+    "type": "并祀",
+    "target": "S1705"
+  },
+  {
+    "source": "S2970",
+    "type": "并祀",
+    "target": "S594"
+  },
+  {
+    "source": "S2972",
+    "type": "并祀",
+    "target": "S1152"
+  },
+  {
+    "source": "S2975",
+    "type": "并祀",
+    "target": "S161"
+  },
+  {
+    "source": "S2976",
+    "type": "并祀",
+    "target": "S162"
+  },
+  {
+    "source": "S2977",
+    "type": "并祀",
+    "target": "S1839"
+  },
+  {
+    "source": "S2978",
+    "type": "并祀",
+    "target": "S192"
+  },
+  {
+    "source": "S2979",
+    "type": "并祀",
+    "target": "S561"
+  },
+  {
+    "source": "S2980",
+    "type": "并祀",
+    "target": "S527"
+  },
+  {
+    "source": "S2981",
+    "type": "并祀",
+    "target": "S022"
+  },
+  {
+    "source": "S2982",
+    "type": "并祀",
+    "target": "S361"
+  },
+  {
+    "source": "S2983",
+    "type": "并祀",
+    "target": "S1840"
+  },
+  {
+    "source": "S2984",
+    "type": "并祀",
+    "target": "S170"
+  },
+  {
+    "source": "S2985",
+    "type": "并祀",
+    "target": "S1604"
+  },
+  {
+    "source": "S2986",
+    "type": "并祀",
+    "target": "S195"
+  },
+  {
+    "source": "S2987",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S2988",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S2989",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S2990",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S2991",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S2992",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S2993",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S2994",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S2995",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S2996",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S2997",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S2998",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S2999",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S3000",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S3001",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S3002",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S3003",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S3004",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S3005",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S3006",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S3087",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S3088",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S3089",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S3090",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S3091",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S3092",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S3093",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S3094",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S3095",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S3096",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S3097",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S3098",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S3099",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S3100",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S3101",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S3102",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S3103",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S3104",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S3105",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S3106",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S3107",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S3108",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S3109",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S3110",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S3111",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S3112",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S3113",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S3114",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S3115",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S3116",
+    "type": "从属",
+    "target": "S1575"
+  },
+  {
+    "source": "S3117",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S3118",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S3119",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S3120",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S3121",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S3122",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S3123",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S3124",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S3125",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S3126",
+    "type": "从属",
+    "target": "S023"
+  },
+  {
+    "source": "S3127",
+    "type": "并祀",
+    "target": "S163"
+  },
+  {
+    "source": "S3128",
+    "type": "并祀",
+    "target": "S1540"
+  },
+  {
+    "source": "S3131",
+    "type": "并祀",
+    "target": "S1687"
+  },
+  {
+    "source": "S3132",
+    "type": "并祀",
+    "target": "S1689"
+  },
+  {
+    "source": "S3133",
+    "type": "并祀",
+    "target": "S1688"
+  },
+  {
+    "source": "S3134",
+    "type": "并祀",
+    "target": "S1690"
+  },
+  {
+    "source": "S3135",
+    "type": "并祀",
+    "target": "S1691"
+  },
+  {
+    "source": "S3136",
+    "type": "并祀",
+    "target": "S359"
+  },
+  {
+    "source": "S3137",
+    "type": "并祀",
+    "target": "S1716"
+  },
+  {
+    "source": "S3138",
+    "type": "并祀",
+    "target": "S1693"
+  },
+  {
+    "source": "S3139",
+    "type": "并祀",
+    "target": "S1694"
+  },
+  {
+    "source": "S3140",
+    "type": "并祀",
+    "target": "S1695"
+  },
+  {
+    "source": "S3141",
+    "type": "并祀",
+    "target": "S1696"
+  },
+  {
+    "source": "S3142",
+    "type": "并祀",
+    "target": "S1697"
+  },
+  {
+    "source": "S3143",
+    "type": "并祀",
+    "target": "S1698"
+  },
+  {
+    "source": "S3147",
+    "type": "并祀",
+    "target": "S1707"
+  },
+  {
+    "source": "S3148",
+    "type": "并祀",
+    "target": "S1708"
+  },
+  {
+    "source": "S3149",
+    "type": "并祀",
+    "target": "S1709"
+  },
+  {
+    "source": "S3150",
+    "type": "并祀",
+    "target": "S1710"
+  },
+  {
+    "source": "S3151",
+    "type": "并祀",
+    "target": "S1711"
+  },
+  {
+    "source": "S3152",
+    "type": "并祀",
+    "target": "S1712"
+  },
+  {
+    "source": "S3153",
+    "type": "并祀",
+    "target": "S1607"
+  },
+  {
+    "source": "S3154",
+    "type": "并祀",
+    "target": "S1609"
+  },
+  {
+    "source": "S3155",
+    "type": "并祀",
+    "target": "S1610"
+  },
+  {
+    "source": "S3156",
+    "type": "并祀",
+    "target": "S1611"
+  },
+  {
+    "source": "S3157",
+    "type": "并祀",
+    "target": "S1612"
+  },
+  {
+    "source": "S3158",
+    "type": "并祀",
+    "target": "S1612"
+  },
+  {
+    "source": "S3159",
+    "type": "并祀",
+    "target": "S1613"
+  },
+  {
+    "source": "S3160",
+    "type": "并祀",
+    "target": "S1615"
+  },
+  {
+    "source": "S3161",
+    "type": "并祀",
+    "target": "S1616"
+  },
+  {
+    "source": "S3162",
+    "type": "并祀",
+    "target": "S523"
+  },
+  {
+    "source": "S3163",
+    "type": "并祀",
+    "target": "S526"
+  },
+  {
+    "source": "S3164",
+    "type": "并祀",
+    "target": "S042"
+  },
+  {
+    "source": "S3165",
+    "type": "并祀",
+    "target": "S1741"
+  },
+  {
+    "source": "S3166",
+    "type": "并祀",
+    "target": "S1742"
+  },
+  {
+    "source": "S3167",
+    "type": "并祀",
+    "target": "S1743"
+  },
+  {
+    "source": "S3168",
+    "type": "并祀",
+    "target": "S1744"
+  },
+  {
+    "source": "S3169",
+    "type": "并祀",
+    "target": "S1745"
+  },
+  {
+    "source": "S3170",
+    "type": "并祀",
+    "target": "S1746"
+  },
+  {
+    "source": "S3171",
+    "type": "并祀",
+    "target": "S2246"
+  },
+  {
+    "source": "S3172",
+    "type": "并祀",
+    "target": "S1747"
+  },
+  {
+    "source": "S3173",
+    "type": "并祀",
+    "target": "S1749"
+  },
+  {
+    "source": "S3174",
+    "type": "并祀",
+    "target": "S1750"
+  },
+  {
+    "source": "S3175",
+    "type": "并祀",
+    "target": "S1751"
+  },
+  {
+    "source": "S3176",
+    "type": "并祀",
+    "target": "S1752"
+  },
+  {
+    "source": "S3177",
+    "type": "并祀",
+    "target": "S1753"
+  },
+  {
+    "source": "S3178",
+    "type": "并祀",
+    "target": "S1754"
+  },
+  {
+    "source": "S3179",
+    "type": "并祀",
+    "target": "S1755"
+  },
+  {
+    "source": "S3180",
+    "type": "并祀",
+    "target": "S1756"
+  },
+  {
+    "source": "S3181",
+    "type": "并祀",
+    "target": "S1618"
+  },
+  {
+    "source": "S3182",
+    "type": "并祀",
+    "target": "S1758"
+  },
+  {
+    "source": "S3183",
+    "type": "并祀",
+    "target": "S1759"
+  },
+  {
+    "source": "S3184",
+    "type": "并祀",
+    "target": "S1761"
+  },
+  {
+    "source": "S3185",
+    "type": "并祀",
+    "target": "S1768"
+  },
+  {
+    "source": "S3186",
+    "type": "并祀",
+    "target": "S1769"
+  },
+  {
+    "source": "S3187",
+    "type": "并祀",
+    "target": "S1770"
+  },
+  {
+    "source": "S3188",
+    "type": "并祀",
+    "target": "S1354"
+  },
+  {
+    "source": "S3189",
+    "type": "并祀",
+    "target": "S1355"
+  },
+  {
+    "source": "S3190",
+    "type": "并祀",
+    "target": "S1356"
+  },
+  {
+    "source": "S3191",
+    "type": "并祀",
+    "target": "S1353"
+  },
+  {
+    "source": "S3192",
+    "type": "并祀",
+    "target": "S1345"
+  },
+  {
+    "source": "S3193",
+    "type": "并祀",
+    "target": "S1329"
+  },
+  {
+    "source": "S3194",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S3195",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S3196",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S3197",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S3198",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S3199",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S3200",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S3201",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S3202",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S3203",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S3204",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S3205",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S3206",
+    "type": "敌对",
+    "target": "S011"
+  },
+  {
+    "source": "S3207",
+    "type": "并祀",
+    "target": "S2267"
+  },
+  {
+    "source": "S3208",
+    "type": "并祀",
+    "target": "S2268"
+  },
+  {
+    "source": "S3209",
+    "type": "并祀",
+    "target": "S2269"
+  },
+  {
+    "source": "S3210",
+    "type": "并祀",
+    "target": "S2270"
+  },
+  {
+    "source": "S3211",
+    "type": "并祀",
+    "target": "S2271"
+  },
+  {
+    "source": "S3212",
+    "type": "并祀",
+    "target": "S2272"
+  },
+  {
+    "source": "S3213",
+    "type": "并祀",
+    "target": "S2273"
+  },
+  {
+    "source": "S3214",
+    "type": "并祀",
+    "target": "S2274"
+  },
+  {
+    "source": "S3215",
+    "type": "并祀",
+    "target": "S2275"
+  },
+  {
+    "source": "S3216",
+    "type": "并祀",
+    "target": "S2276"
+  },
+  {
+    "source": "S3217",
+    "type": "并祀",
+    "target": "S2277"
+  },
+  {
+    "source": "S3218",
+    "type": "并祀",
+    "target": "S2279"
+  },
+  {
+    "source": "S3219",
+    "type": "并祀",
+    "target": "S2280"
+  },
+  {
+    "source": "S3220",
+    "type": "并祀",
+    "target": "S2281"
+  },
+  {
+    "source": "S3221",
+    "type": "并祀",
+    "target": "S1781"
+  },
+  {
+    "source": "S3222",
+    "type": "并祀",
+    "target": "S1782"
+  },
+  {
+    "source": "S3223",
+    "type": "并祀",
+    "target": "S1783"
+  },
+  {
+    "source": "S3224",
+    "type": "并祀",
+    "target": "S1784"
+  },
+  {
+    "source": "S3225",
+    "type": "并祀",
+    "target": "S1785"
+  },
+  {
+    "source": "S3226",
+    "type": "并祀",
+    "target": "S1786"
+  }
+]
